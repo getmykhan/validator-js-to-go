@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1248215, "source": "src/lib/isRgbColor.js", "source_sha256": "ac4ad141387a5b94673e7d32c6a025f0ee0b7e0b92b59bc0b37742a64e79e932", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1699582, "source": "src/lib/isRgbColor.js", "source_sha256": "87f99a400aaa88aa3e777ac4e27a6f057b69605a00a82718cef8cda25594f08a", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["rgb(0,0,0)"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["rgb(255,255,255)"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["rgba(0,0,0,0)"], "fn": "default"}, "expect": {"ok": true}}
