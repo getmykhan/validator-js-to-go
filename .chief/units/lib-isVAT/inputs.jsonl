@@ -1,0 +1,385 @@
+{"fn": "default", "args": ["ATU12345678", "AT"]}
+{"fn": "default", "args": ["U12345678", "AT"]}
+{"fn": "default", "args": ["AT 12345678", "AT"]}
+{"fn": "default", "args": ["12345678", "AT"]}
+{"fn": "default", "args": ["BE1234567890", "BE"]}
+{"fn": "default", "args": ["1234567890", "BE"]}
+{"fn": "default", "args": ["BE 1234567890", "BE"]}
+{"fn": "default", "args": ["123456789", "BE"]}
+{"fn": "default", "args": ["BG1234567890", "BG"]}
+{"fn": "default", "args": ["1234567890", "BG"]}
+{"fn": "default", "args": ["BG123456789", "BG"]}
+{"fn": "default", "args": ["123456789", "BG"]}
+{"fn": "default", "args": ["BG 1234567890", "BG"]}
+{"fn": "default", "args": ["12345678", "BG"]}
+{"fn": "default", "args": ["HR12345678901", "HR"]}
+{"fn": "default", "args": ["12345678901", "HR"]}
+{"fn": "default", "args": ["HR 12345678901", "HR"]}
+{"fn": "default", "args": ["1234567890", "HR"]}
+{"fn": "default", "args": ["CY123456789", "CY"]}
+{"fn": "default", "args": ["123456789", "CY"]}
+{"fn": "default", "args": ["CY 123456789", "CY"]}
+{"fn": "default", "args": ["12345678", "CY"]}
+{"fn": "default", "args": ["CZ1234567890", "CZ"]}
+{"fn": "default", "args": ["CZ123456789", "CZ"]}
+{"fn": "default", "args": ["CZ12345678", "CZ"]}
+{"fn": "default", "args": ["1234567890", "CZ"]}
+{"fn": "default", "args": ["123456789", "CZ"]}
+{"fn": "default", "args": ["12345678", "CZ"]}
+{"fn": "default", "args": ["CZ 123456789", "CZ"]}
+{"fn": "default", "args": ["1234567", "CZ"]}
+{"fn": "default", "args": ["DK12345678", "DK"]}
+{"fn": "default", "args": ["12345678", "DK"]}
+{"fn": "default", "args": ["DK 12345678", "DK"]}
+{"fn": "default", "args": ["1234567", "DK"]}
+{"fn": "default", "args": ["EE123456789", "EE"]}
+{"fn": "default", "args": ["123456789", "EE"]}
+{"fn": "default", "args": ["EE 123456789", "EE"]}
+{"fn": "default", "args": ["12345678", "EE"]}
+{"fn": "default", "args": ["FI12345678", "FI"]}
+{"fn": "default", "args": ["12345678", "FI"]}
+{"fn": "default", "args": ["FI 12345678", "FI"]}
+{"fn": "default", "args": ["1234567", "FI"]}
+{"fn": "default", "args": ["FRAA123456789", "FR"]}
+{"fn": "default", "args": ["FR83404833048", "FR"]}
+{"fn": "default", "args": ["FR40123456789", "FR"]}
+{"fn": "default", "args": ["FRA1123456789", "FR"]}
+{"fn": "default", "args": ["FR1A123456789", "FR"]}
+{"fn": "default", "args": ["FR AA123456789", "FR"]}
+{"fn": "default", "args": ["123456789", "FR"]}
+{"fn": "default", "args": ["FRAA123456789A", "FR"]}
+{"fn": "default", "args": ["FR123456789", "FR"]}
+{"fn": "default", "args": ["FR 83404833048", "FR"]}
+{"fn": "default", "args": ["FRaa123456789", "FR"]}
+{"fn": "default", "args": ["DE123456789", "DE"]}
+{"fn": "default", "args": ["123456789", "DE"]}
+{"fn": "default", "args": ["DE 123456789", "DE"]}
+{"fn": "default", "args": ["12345678", "DE"]}
+{"fn": "default", "args": ["EL123456789", "EL"]}
+{"fn": "default", "args": ["123456789", "EL"]}
+{"fn": "default", "args": ["EL 123456789", "EL"]}
+{"fn": "default", "args": ["12345678", "EL"]}
+{"fn": "default", "args": ["HU12345678", "HU"]}
+{"fn": "default", "args": ["12345678", "HU"]}
+{"fn": "default", "args": ["HU 12345678", "HU"]}
+{"fn": "default", "args": ["1234567", "HU"]}
+{"fn": "default", "args": ["IE1234567AW", "IE"]}
+{"fn": "default", "args": ["1234567AW", "IE"]}
+{"fn": "default", "args": ["IE 1234567", "IE"]}
+{"fn": "default", "args": ["1234567", "IE"]}
+{"fn": "default", "args": ["IT12345678910", "IT"]}
+{"fn": "default", "args": ["12345678910", "IT"]}
+{"fn": "default", "args": ["IT12345678 910", "IT"]}
+{"fn": "default", "args": ["IT 123456789101", "IT"]}
+{"fn": "default", "args": ["IT123456789101", "IT"]}
+{"fn": "default", "args": ["GB12345678910", "IT"]}
+{"fn": "default", "args": ["IT123456789", "IT"]}
+{"fn": "default", "args": ["LV12345678901", "LV"]}
+{"fn": "default", "args": ["12345678901", "LV"]}
+{"fn": "default", "args": ["LV 12345678901", "LV"]}
+{"fn": "default", "args": ["1234567890", "LV"]}
+{"fn": "default", "args": ["LT123456789012", "LT"]}
+{"fn": "default", "args": ["123456789012", "LT"]}
+{"fn": "default", "args": ["LT12345678901", "LT"]}
+{"fn": "default", "args": ["12345678901", "LT"]}
+{"fn": "default", "args": ["LT1234567890", "LT"]}
+{"fn": "default", "args": ["1234567890", "LT"]}
+{"fn": "default", "args": ["LT123456789", "LT"]}
+{"fn": "default", "args": ["123456789", "LT"]}
+{"fn": "default", "args": ["LT 123456789012", "LT"]}
+{"fn": "default", "args": ["12345678", "LT"]}
+{"fn": "default", "args": ["LU12345678", "LU"]}
+{"fn": "default", "args": ["12345678", "LU"]}
+{"fn": "default", "args": ["LU 12345678", "LU"]}
+{"fn": "default", "args": ["1234567", "LU"]}
+{"fn": "default", "args": ["MT12345678", "MT"]}
+{"fn": "default", "args": ["12345678", "MT"]}
+{"fn": "default", "args": ["MT 12345678", "MT"]}
+{"fn": "default", "args": ["1234567", "MT"]}
+{"fn": "default", "args": ["NL123456789B10", "NL"]}
+{"fn": "default", "args": ["123456789B10", "NL"]}
+{"fn": "default", "args": ["NL12345678 910", "NL"]}
+{"fn": "default", "args": ["NL 123456789101", "NL"]}
+{"fn": "default", "args": ["NL123456789B1", "NL"]}
+{"fn": "default", "args": ["GB12345678910", "NL"]}
+{"fn": "default", "args": ["NL123456789", "NL"]}
+{"fn": "default", "args": ["PL1234567890", "PL"]}
+{"fn": "default", "args": ["1234567890", "PL"]}
+{"fn": "default", "args": ["PL123-456-78-90", "PL"]}
+{"fn": "default", "args": ["123-456-78-90", "PL"]}
+{"fn": "default", "args": ["PL123-45-67-890", "PL"]}
+{"fn": "default", "args": ["123-45-67-890", "PL"]}
+{"fn": "default", "args": ["PL 1234567890", "PL"]}
+{"fn": "default", "args": ["123456789", "PL"]}
+{"fn": "default", "args": ["PT123456789", "PT"]}
+{"fn": "default", "args": ["123456789", "PT"]}
+{"fn": "default", "args": ["PT 123456789", "PT"]}
+{"fn": "default", "args": ["000000001", "PT"]}
+{"fn": "default", "args": ["RO1234567890", "RO"]}
+{"fn": "default", "args": ["1234567890", "RO"]}
+{"fn": "default", "args": ["RO12", "RO"]}
+{"fn": "default", "args": ["12", "RO"]}
+{"fn": "default", "args": ["RO 12", "RO"]}
+{"fn": "default", "args": ["1", "RO"]}
+{"fn": "default", "args": ["SK1234567890", "SK"]}
+{"fn": "default", "args": ["1234567890", "SK"]}
+{"fn": "default", "args": ["SK 1234567890", "SK"]}
+{"fn": "default", "args": ["123456789", "SK"]}
+{"fn": "default", "args": ["SI12345678", "SI"]}
+{"fn": "default", "args": ["12345678", "SI"]}
+{"fn": "default", "args": ["SI 12345678", "SI"]}
+{"fn": "default", "args": ["1234567", "SI"]}
+{"fn": "default", "args": ["ESA1234567A", "ES"]}
+{"fn": "default", "args": ["A1234567A", "ES"]}
+{"fn": "default", "args": ["ES 1234567A", "ES"]}
+{"fn": "default", "args": ["123456789", "ES"]}
+{"fn": "default", "args": ["SE123456789012", "SE"]}
+{"fn": "default", "args": ["123456789012", "SE"]}
+{"fn": "default", "args": ["SE 123456789012", "SE"]}
+{"fn": "default", "args": ["12345678901", "SE"]}
+{"fn": "default", "args": ["AL123456789A", "AL"]}
+{"fn": "default", "args": ["123456789A", "AL"]}
+{"fn": "default", "args": ["AL 123456789A", "AL"]}
+{"fn": "default", "args": ["123456789", "AL"]}
+{"fn": "default", "args": ["MK1234567890123", "MK"]}
+{"fn": "default", "args": ["1234567890123", "MK"]}
+{"fn": "default", "args": ["MK 1234567890123", "MK"]}
+{"fn": "default", "args": ["123456789012", "MK"]}
+{"fn": "default", "args": ["AU53004085616", "AU"]}
+{"fn": "default", "args": ["53004085616", "AU"]}
+{"fn": "default", "args": ["AU65613309809", "AU"]}
+{"fn": "default", "args": ["65613309809", "AU"]}
+{"fn": "default", "args": ["AU34118972998", "AU"]}
+{"fn": "default", "args": ["34118972998", "AU"]}
+{"fn": "default", "args": ["AU65613309808", "AU"]}
+{"fn": "default", "args": ["65613309808", "AU"]}
+{"fn": "default", "args": ["AU55613309809", "AU"]}
+{"fn": "default", "args": ["55613309809", "AU"]}
+{"fn": "default", "args": ["AU65613319809", "AU"]}
+{"fn": "default", "args": ["65613319809", "AU"]}
+{"fn": "default", "args": ["AU34117972998", "AU"]}
+{"fn": "default", "args": ["34117972998", "AU"]}
+{"fn": "default", "args": ["AU12345678901", "AU"]}
+{"fn": "default", "args": ["12345678901", "AU"]}
+{"fn": "default", "args": ["AU 12345678901", "AU"]}
+{"fn": "default", "args": ["1234567890", "AU"]}
+{"fn": "default", "args": ["УНП 123456789", "BY"]}
+{"fn": "default", "args": ["123456789", "BY"]}
+{"fn": "default", "args": ["BY 123456789", "BY"]}
+{"fn": "default", "args": ["12345678", "BY"]}
+{"fn": "default", "args": ["CA123456789", "CA"]}
+{"fn": "default", "args": ["123456789", "CA"]}
+{"fn": "default", "args": ["CA 123456789", "CA"]}
+{"fn": "default", "args": ["12345678", "CA"]}
+{"fn": "default", "args": ["IS123456", "IS"]}
+{"fn": "default", "args": ["12345", "IS"]}
+{"fn": "default", "args": ["IS 12345", "IS"]}
+{"fn": "default", "args": ["1234", "IS"]}
+{"fn": "default", "args": ["IN123456789012345", "IN"]}
+{"fn": "default", "args": ["123456789012345", "IN"]}
+{"fn": "default", "args": ["IN 123456789012345", "IN"]}
+{"fn": "default", "args": ["12345678901234", "IN"]}
+{"fn": "default", "args": ["ID123456789012345", "ID"]}
+{"fn": "default", "args": ["123456789012345", "ID"]}
+{"fn": "default", "args": ["ID12.345.678.9-012.345", "ID"]}
+{"fn": "default", "args": ["12.345.678.9-012.345", "ID"]}
+{"fn": "default", "args": ["ID 123456789012345", "ID"]}
+{"fn": "default", "args": ["12345678901234", "ID"]}
+{"fn": "default", "args": ["IL123456789", "IL"]}
+{"fn": "default", "args": ["123456789", "IL"]}
+{"fn": "default", "args": ["IL 123456789", "IL"]}
+{"fn": "default", "args": ["12345678", "IL"]}
+{"fn": "default", "args": ["KZ123456789012", "KZ"]}
+{"fn": "default", "args": ["123456789012", "KZ"]}
+{"fn": "default", "args": ["KZ 123456789012", "KZ"]}
+{"fn": "default", "args": ["12345678", "KZ"]}
+{"fn": "default", "args": ["NZ123456789", "NZ"]}
+{"fn": "default", "args": ["123456789", "NZ"]}
+{"fn": "default", "args": ["NZ 123456789", "NZ"]}
+{"fn": "default", "args": ["12345678", "NZ"]}
+{"fn": "default", "args": ["NG123456789012", "NG"]}
+{"fn": "default", "args": ["123456789012", "NG"]}
+{"fn": "default", "args": ["NG12345678-9012", "NG"]}
+{"fn": "default", "args": ["12345678-9012", "NG"]}
+{"fn": "default", "args": ["NG 123456789012", "NG"]}
+{"fn": "default", "args": ["12345678901", "NG"]}
+{"fn": "default", "args": ["NO123456789MVA", "NO"]}
+{"fn": "default", "args": ["123456789MVA", "NO"]}
+{"fn": "default", "args": ["NO 123456789MVA", "NO"]}
+{"fn": "default", "args": ["123456789", "NO"]}
+{"fn": "default", "args": ["PH123456789012", "PH"]}
+{"fn": "default", "args": ["123456789012", "PH"]}
+{"fn": "default", "args": ["PH123 456 789 012", "PH"]}
+{"fn": "default", "args": ["123 456 789 012", "PH"]}
+{"fn": "default", "args": ["PH 123456789012", "PH"]}
+{"fn": "default", "args": ["12345678901", "PH"]}
+{"fn": "default", "args": ["RU1234567890", "RU"]}
+{"fn": "default", "args": ["1234567890", "RU"]}
+{"fn": "default", "args": ["RU123456789012", "RU"]}
+{"fn": "default", "args": ["123456789012", "RU"]}
+{"fn": "default", "args": ["RU 123456789012", "RU"]}
+{"fn": "default", "args": ["12345678901", "RU"]}
+{"fn": "default", "args": ["SM12345", "SM"]}
+{"fn": "default", "args": ["12345", "SM"]}
+{"fn": "default", "args": ["SM 12345", "SM"]}
+{"fn": "default", "args": ["1234", "SM"]}
+{"fn": "default", "args": ["SA123456789012345", "SA"]}
+{"fn": "default", "args": ["123456789012345", "SA"]}
+{"fn": "default", "args": ["SA 123456789012345", "SA"]}
+{"fn": "default", "args": ["12345678901234", "SA"]}
+{"fn": "default", "args": ["RS123456789", "RS"]}
+{"fn": "default", "args": ["123456789", "RS"]}
+{"fn": "default", "args": ["RS 123456789", "RS"]}
+{"fn": "default", "args": ["12345678", "RS"]}
+{"fn": "default", "args": ["CHE-116.281.710 MWST", "CH"]}
+{"fn": "default", "args": ["CHE-116.281.710 IVA", "CH"]}
+{"fn": "default", "args": ["CHE-116.281.710 TVA", "CH"]}
+{"fn": "default", "args": ["CHE 116 281 710 IVA", "CH"]}
+{"fn": "default", "args": ["CHE-191.398.369MWST", "CH"]}
+{"fn": "default", "args": ["CHE-116281710 MWST", "CH"]}
+{"fn": "default", "args": ["CHE-116281710MWST", "CH"]}
+{"fn": "default", "args": ["CHE105854263MWST", "CH"]}
+{"fn": "default", "args": ["CHE-116.285.524", "CH"]}
+{"fn": "default", "args": ["CHE116281710", "CH"]}
+{"fn": "default", "args": ["116.281.710 TVA", "CH"]}
+{"fn": "default", "args": ["116281710MWST", "CH"]}
+{"fn": "default", "args": ["100.218.485", "CH"]}
+{"fn": "default", "args": ["123456788", "CH"]}
+{"fn": "default", "args": ["CH-116.281.710 MWST", "CH"]}
+{"fn": "default", "args": ["CHE-116.281 MWST", "CH"]}
+{"fn": "default", "args": ["CHE-123.456.789 MWST", "CH"]}
+{"fn": "default", "args": ["CHE-123.356.780 MWST", "CH"]}
+{"fn": "default", "args": ["CH-116.281.710 VAT", "CH"]}
+{"fn": "default", "args": ["CHE-116/281/710 IVA", "CH"]}
+{"fn": "default", "args": ["TR1234567890", "TR"]}
+{"fn": "default", "args": ["1234567890", "TR"]}
+{"fn": "default", "args": ["TR 1234567890", "TR"]}
+{"fn": "default", "args": ["123456789", "TR"]}
+{"fn": "default", "args": ["UA123456789012", "UA"]}
+{"fn": "default", "args": ["123456789012", "UA"]}
+{"fn": "default", "args": ["UA 123456789012", "UA"]}
+{"fn": "default", "args": ["12345678901", "UA"]}
+{"fn": "default", "args": ["GB999 9999 00", "GB"]}
+{"fn": "default", "args": ["GB999 9999 96", "GB"]}
+{"fn": "default", "args": ["GB999999999 999", "GB"]}
+{"fn": "default", "args": ["GBGD000", "GB"]}
+{"fn": "default", "args": ["GBGD499", "GB"]}
+{"fn": "default", "args": ["GBHA500", "GB"]}
+{"fn": "default", "args": ["GBHA999", "GB"]}
+{"fn": "default", "args": ["GB999999900", "GB"]}
+{"fn": "default", "args": ["GB999999996", "GB"]}
+{"fn": "default", "args": ["GB999 9999 97", "GB"]}
+{"fn": "default", "args": ["GB999999999999", "GB"]}
+{"fn": "default", "args": ["GB999999999 9999", "GB"]}
+{"fn": "default", "args": ["GB9999999999 999", "GB"]}
+{"fn": "default", "args": ["GBGD 000", "GB"]}
+{"fn": "default", "args": ["GBGD 499", "GB"]}
+{"fn": "default", "args": ["GBHA 500", "GB"]}
+{"fn": "default", "args": ["GBHA 999", "GB"]}
+{"fn": "default", "args": ["GBGD500", "GB"]}
+{"fn": "default", "args": ["GBGD999", "GB"]}
+{"fn": "default", "args": ["GBHA000", "GB"]}
+{"fn": "default", "args": ["GBHA499", "GB"]}
+{"fn": "default", "args": ["UZ123456789", "UZ"]}
+{"fn": "default", "args": ["123456789", "UZ"]}
+{"fn": "default", "args": ["UZ 123456789", "UZ"]}
+{"fn": "default", "args": ["12345678", "UZ"]}
+{"fn": "default", "args": ["AR12345678901", "AR"]}
+{"fn": "default", "args": ["12345678901", "AR"]}
+{"fn": "default", "args": ["AR 12345678901", "AR"]}
+{"fn": "default", "args": ["1234567890", "AR"]}
+{"fn": "default", "args": ["BO1234567", "BO"]}
+{"fn": "default", "args": ["1234567", "BO"]}
+{"fn": "default", "args": ["BO 1234567", "BO"]}
+{"fn": "default", "args": ["123456", "BO"]}
+{"fn": "default", "args": ["BR12.345.678/9012-34", "BR"]}
+{"fn": "default", "args": ["12.345.678/9012-34", "BR"]}
+{"fn": "default", "args": ["BR123.456.789-01", "BR"]}
+{"fn": "default", "args": ["123.456.789-01", "BR"]}
+{"fn": "default", "args": ["BR 12.345.678/9012-34", "BR"]}
+{"fn": "default", "args": ["12345678901234", "BR"]}
+{"fn": "default", "args": ["CL12345678-9", "CL"]}
+{"fn": "default", "args": ["12345678-9", "CL"]}
+{"fn": "default", "args": ["CL 12345678-9", "CL"]}
+{"fn": "default", "args": ["12345678", "CL"]}
+{"fn": "default", "args": ["CO1234567890", "CO"]}
+{"fn": "default", "args": ["1234567890", "CO"]}
+{"fn": "default", "args": ["CO 1234567890", "CO"]}
+{"fn": "default", "args": ["123456789", "CO"]}
+{"fn": "default", "args": ["CR123456789012", "CR"]}
+{"fn": "default", "args": ["123456789012", "CR"]}
+{"fn": "default", "args": ["CR123456789", "CR"]}
+{"fn": "default", "args": ["123456789", "CR"]}
+{"fn": "default", "args": ["CR 123456789", "CR"]}
+{"fn": "default", "args": ["12345678", "CR"]}
+{"fn": "default", "args": ["EC1234567890123", "EC"]}
+{"fn": "default", "args": ["1234567890123", "EC"]}
+{"fn": "default", "args": ["EC 1234567890123", "EC"]}
+{"fn": "default", "args": ["123456789012", "EC"]}
+{"fn": "default", "args": ["SV1234-567890-123-1", "SV"]}
+{"fn": "default", "args": ["1234-567890-123-1", "SV"]}
+{"fn": "default", "args": ["SV 1234-567890-123-1", "SV"]}
+{"fn": "default", "args": ["1234567890123", "SV"]}
+{"fn": "default", "args": ["GT1234567-8", "GT"]}
+{"fn": "default", "args": ["1234567-8", "GT"]}
+{"fn": "default", "args": ["GT 1234567-8", "GT"]}
+{"fn": "default", "args": ["1234567", "GT"]}
+{"fn": "default", "args": ["HN", "HN"]}
+{"fn": "default", "args": ["HN ", "HN"]}
+{"fn": "default", "args": ["MXABCD123456EFG", "MX"]}
+{"fn": "default", "args": ["ABCD123456EFG", "MX"]}
+{"fn": "default", "args": ["MXABC123456DEF", "MX"]}
+{"fn": "default", "args": ["ABC123456DEF", "MX"]}
+{"fn": "default", "args": ["MX ABC123456EFG", "MX"]}
+{"fn": "default", "args": ["123456", "MX"]}
+{"fn": "default", "args": ["NI123-456789-0123A", "NI"]}
+{"fn": "default", "args": ["123-456789-0123A", "NI"]}
+{"fn": "default", "args": ["NI 123-456789-0123A", "NI"]}
+{"fn": "default", "args": ["1234567890123", "NI"]}
+{"fn": "default", "args": ["PA", "PA"]}
+{"fn": "default", "args": ["PA ", "PA"]}
+{"fn": "default", "args": ["PY12345678-9", "PY"]}
+{"fn": "default", "args": ["12345678-9", "PY"]}
+{"fn": "default", "args": ["PY123456-7", "PY"]}
+{"fn": "default", "args": ["123456-7", "PY"]}
+{"fn": "default", "args": ["PY 123456-7", "PY"]}
+{"fn": "default", "args": ["123456", "PY"]}
+{"fn": "default", "args": ["PE12345678901", "PE"]}
+{"fn": "default", "args": ["12345678901", "PE"]}
+{"fn": "default", "args": ["PE 12345678901", "PE"]}
+{"fn": "default", "args": ["1234567890", "PE"]}
+{"fn": "default", "args": ["DO12345678901", "DO"]}
+{"fn": "default", "args": ["12345678901", "DO"]}
+{"fn": "default", "args": ["DO123-4567890-1", "DO"]}
+{"fn": "default", "args": ["123-4567890-1", "DO"]}
+{"fn": "default", "args": ["DO123456789", "DO"]}
+{"fn": "default", "args": ["123456789", "DO"]}
+{"fn": "default", "args": ["DO1-23-45678-9", "DO"]}
+{"fn": "default", "args": ["1-23-45678-9", "DO"]}
+{"fn": "default", "args": ["DO 12345678901", "DO"]}
+{"fn": "default", "args": ["1234567890", "DO"]}
+{"fn": "default", "args": ["UY123456789012", "UY"]}
+{"fn": "default", "args": ["123456789012", "UY"]}
+{"fn": "default", "args": ["UY 123456789012", "UY"]}
+{"fn": "default", "args": ["12345678901", "UY"]}
+{"fn": "default", "args": ["VEJ-123456789", "VE"]}
+{"fn": "default", "args": ["J-123456789", "VE"]}
+{"fn": "default", "args": ["VEJ-12345678-9", "VE"]}
+{"fn": "default", "args": ["J-12345678-9", "VE"]}
+{"fn": "default", "args": ["VE J-123456789", "VE"]}
+{"fn": "default", "args": ["12345678", "VE"]}
+{"fn": "default", "args": ["GB999 9999 00", "invalidCountryCode"]}
+{"fn": "default", "args": ["51 824 753 556", "AU"]}
+{"fn": "default", "args": ["51824753556", "AU"]}
+{"fn": "default", "args": ["AU51824753556", "AU"]}
+{"fn": "default", "args": ["01824753556", "AU"]}
+{"fn": "default", "args": ["CHE-116.281.711 MWST", "CH"]}
+{"fn": "default", "args": ["PT501964843", "PT"]}
+{"fn": "default", "args": ["501964843", "PT"]}
+{"fn": "default", "args": ["501964844", "PT"]}
+{"fn": "default", "args": ["GB999 9999 73", "GB"]}
+{"fn": "default", "args": ["GB123 4567 89", "GB"]}
+{"fn": "default", "args": ["FR12345678901", "FR"]}
+{"fn": "default", "args": ["123456789", "XX"]}
+{"fn": "default", "args": [null, "DE"]}
+{"fn": "default", "args": ["123456789", null]}

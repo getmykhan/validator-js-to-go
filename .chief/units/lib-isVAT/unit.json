@@ -1,0 +1,132 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isVAT.js"
+  ],
+  "target": "dest/lib_isvat/lib_isvat.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789ABCDEFGHIJ.- /",
+                "max": 16
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "enum": [
+                "AT",
+                "BE",
+                "BG",
+                "HR",
+                "CY",
+                "CZ",
+                "DK",
+                "EE",
+                "FI",
+                "FR",
+                "DE",
+                "EL",
+                "HU",
+                "IE",
+                "IT",
+                "LV",
+                "LT",
+                "LU",
+                "MT",
+                "NL",
+                "PL",
+                "RO",
+                "SK",
+                "SI",
+                "ES",
+                "SE",
+                "AL",
+                "MK",
+                "BY",
+                "CA",
+                "IS",
+                "IN",
+                "ID",
+                "IL",
+                "KZ",
+                "NZ",
+                "NG",
+                "NO",
+                "PH",
+                "RU",
+                "SM",
+                "SA",
+                "RS",
+                "TR",
+                "UA",
+                "GB",
+                "UZ",
+                "AR",
+                "BO",
+                "BR",
+                "CL",
+                "CO",
+                "CR",
+                "EC",
+                "SV",
+                "GT",
+                "HN",
+                "MX",
+                "NI",
+                "PA",
+                "PY",
+                "PE",
+                "DO",
+                "UY",
+                "VE",
+                "AU",
+                "CH",
+                "PT",
+                "XX",
+                "",
+                "de"
+              ]
+            },
+            "null",
+            {
+              "int": [
+                0,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
