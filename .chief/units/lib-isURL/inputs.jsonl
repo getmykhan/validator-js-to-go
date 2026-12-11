@@ -1,0 +1,255 @@
+{"fn": "default", "args": ["foobar.com"]}
+{"fn": "default", "args": ["www.foobar.com"]}
+{"fn": "default", "args": ["foobar.com/"]}
+{"fn": "default", "args": ["valid.au"]}
+{"fn": "default", "args": ["http://www.foobar.com/"]}
+{"fn": "default", "args": ["HTTP://WWW.FOOBAR.COM/"]}
+{"fn": "default", "args": ["https://www.foobar.com/"]}
+{"fn": "default", "args": ["HTTPS://WWW.FOOBAR.COM/"]}
+{"fn": "default", "args": ["http://www.foobar.com:23/"]}
+{"fn": "default", "args": ["http://www.foobar.com:65535/"]}
+{"fn": "default", "args": ["http://www.foobar.com:5/"]}
+{"fn": "default", "args": ["ftp://www.foobar.com/"]}
+{"fn": "default", "args": ["http://www.foobar.com/~foobar"]}
+{"fn": "default", "args": ["http://user:pass@www.foobar.com/"]}
+{"fn": "default", "args": ["http://user:@www.foobar.com/"]}
+{"fn": "default", "args": ["http://:pass@www.foobar.com/"]}
+{"fn": "default", "args": ["http://user@www.foobar.com"]}
+{"fn": "default", "args": ["http://127.0.0.1/"]}
+{"fn": "default", "args": ["http://10.0.0.0/"]}
+{"fn": "default", "args": ["http://189.123.14.13/"]}
+{"fn": "default", "args": ["http://duckduckgo.com/?q=%2F"]}
+{"fn": "default", "args": ["http://foobar.com/t$-_.+!*'(),"]}
+{"fn": "default", "args": ["http://foobar.com/?foo=bar#baz=qux"]}
+{"fn": "default", "args": ["http://foobar.com?foo=bar"]}
+{"fn": "default", "args": ["http://foobar.com#baz=qux"]}
+{"fn": "default", "args": ["http://www.xn--froschgrn-x9a.net/"]}
+{"fn": "default", "args": ["http://xn--froschgrn-x9a.com/"]}
+{"fn": "default", "args": ["http://foo--bar.com"]}
+{"fn": "default", "args": ["http://høyfjellet.no"]}
+{"fn": "default", "args": ["http://xn--j1aac5a4g.xn--j1amh"]}
+{"fn": "default", "args": ["http://xn------eddceddeftq7bvv7c4ke4c.xn--p1ai"]}
+{"fn": "default", "args": ["http://кулік.укр"]}
+{"fn": "default", "args": ["test.com?ref=http://test2.com"]}
+{"fn": "default", "args": ["http://[FEDC:BA98:7654:3210:FEDC:BA98:7654:3210]:80/index.html"]}
+{"fn": "default", "args": ["http://[1080:0:0:0:8:800:200C:417A]/index.html"]}
+{"fn": "default", "args": ["http://[3ffe:2a00:100:7031::1]"]}
+{"fn": "default", "args": ["http://[1080::8:800:200C:417A]/foo"]}
+{"fn": "default", "args": ["http://[::192.9.5.5]/ipng"]}
+{"fn": "default", "args": ["http://[::FFFF:129.144.52.38]:80/index.html"]}
+{"fn": "default", "args": ["http://[2010:836B:4179::836B:4179]"]}
+{"fn": "default", "args": ["http://example.com/example.json#/foo/bar"]}
+{"fn": "default", "args": ["http://1337.com"]}
+{"fn": "default", "args": ["javascript:%61%6c%65%72%74%28%31%29@example.com"]}
+{"fn": "default", "args": ["http://evil-site.com@example.com/"]}
+{"fn": "default", "args": ["ｊａｖａｓｃｒｉｐｔ:alert(1)@example.com"]}
+{"fn": "default", "args": ["http://localhost:3000/"]}
+{"fn": "default", "args": ["//foobar.com"]}
+{"fn": "default", "args": ["xyz://foobar.com"]}
+{"fn": "default", "args": ["invalid/"]}
+{"fn": "default", "args": ["invalid.x"]}
+{"fn": "default", "args": ["invalid."]}
+{"fn": "default", "args": [".com"]}
+{"fn": "default", "args": ["http://com/"]}
+{"fn": "default", "args": ["http://300.0.0.1/"]}
+{"fn": "default", "args": ["mailto:foo@bar.com"]}
+{"fn": "default", "args": ["rtmp://foobar.com"]}
+{"fn": "default", "args": ["http://www.xn--.com/"]}
+{"fn": "default", "args": ["http://xn--.com/"]}
+{"fn": "default", "args": ["http://www.foobar.com:0/"]}
+{"fn": "default", "args": ["http://www.foobar.com:70000/"]}
+{"fn": "default", "args": ["http://www.foobar.com:99999/"]}
+{"fn": "default", "args": ["http://www.-foobar.com/"]}
+{"fn": "default", "args": ["http://www.foobar-.com/"]}
+{"fn": "default", "args": ["http://foobar/# lol"]}
+{"fn": "default", "args": ["http://foobar/? lol"]}
+{"fn": "default", "args": ["http://foobar/ lol/"]}
+{"fn": "default", "args": ["http://lol @foobar.com/"]}
+{"fn": "default", "args": ["http://lol:lol @foobar.com/"]}
+{"fn": "default", "args": ["http://lol:lol:lol@foobar.com/"]}
+{"fn": "default", "args": ["http://lol: @foobar.com/"]}
+{"fn": "default", "args": ["http://www.foo_bar.com/"]}
+{"fn": "default", "args": ["http://www.foobar.com/\t"]}
+{"fn": "default", "args": ["http://@foobar.com"]}
+{"fn": "default", "args": ["http://:@foobar.com"]}
+{"fn": "default", "args": ["http://\n@www.foobar.com/"]}
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": ["http://foobar.com/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"]}
+{"fn": "default", "args": ["http://*.foo.com"]}
+{"fn": "default", "args": ["*.foo.com"]}
+{"fn": "default", "args": ["!.foo.com"]}
+{"fn": "default", "args": ["http://example.com."]}
+{"fn": "default", "args": ["http://localhost:61500this is an invalid url!!!!"]}
+{"fn": "default", "args": ["////foobar.com"]}
+{"fn": "default", "args": ["http:////foobar.com"]}
+{"fn": "default", "args": ["https://example.com/foo/<script>alert('XSS')</script>/"]}
+{"fn": "default", "args": ["javascript:alert(1);a=';@example.com/alert(1)'"]}
+{"fn": "default", "args": ["JaVaScRiPt:alert(1)@example.com"]}
+{"fn": "default", "args": ["javascript:/* comment */alert(1)@example.com"]}
+{"fn": "default", "args": ["javascript:var a=1; alert(a);@example.com"]}
+{"fn": "default", "args": ["javascript:alert(1)@user@example.com"]}
+{"fn": "default", "args": ["javascript:alert(1)@example.com?q=safe"]}
+{"fn": "default", "args": ["data:text/html,<script>alert(1)</script>@example.com"]}
+{"fn": "default", "args": ["vbscript:msgbox(\"XSS\")@example.com"]}
+{"fn": "default", "args": ["//evil-site.com/path@example.com"]}
+{"fn": "default", "args": ["rtmp://foobar.com", {"protocols": ["rtmp"]}]}
+{"fn": "default", "args": ["rtmp:foobar.com", {"protocols": ["rtmp"]}]}
+{"fn": "default", "args": ["http://foobar.com", {"protocols": ["rtmp"]}]}
+{"fn": "default", "args": ["tel:+15551234567", {"protocols": ["rtmp"]}]}
+{"fn": "default", "args": ["file://localhost/foo.txt", {"protocols": ["file"], "require_host": false, "require_tld": false}]}
+{"fn": "default", "args": ["file:///foo.txt", {"protocols": ["file"], "require_host": false, "require_tld": false}]}
+{"fn": "default", "args": ["file:///", {"protocols": ["file"], "require_host": false, "require_tld": false}]}
+{"fn": "default", "args": ["http://foobar.com", {"protocols": ["file"], "require_host": false, "require_tld": false}]}
+{"fn": "default", "args": ["file://", {"protocols": ["file"], "require_host": false, "require_tld": false}]}
+{"fn": "default", "args": ["postgres://user:pw@/test", {"protocols": ["postgres"], "require_host": false}]}
+{"fn": "default", "args": ["http://foobar.com", {"protocols": ["postgres"], "require_host": false}]}
+{"fn": "default", "args": ["postgres://", {"protocols": ["postgres"], "require_host": false}]}
+{"fn": "default", "args": ["rtmp://foobar.com", {"require_valid_protocol": false}]}
+{"fn": "default", "args": ["http://foobar.com", {"require_valid_protocol": false}]}
+{"fn": "default", "args": ["test://foobar.com", {"require_valid_protocol": false}]}
+{"fn": "default", "args": ["javascript:alert(1);@example.com", {"require_valid_protocol": false}]}
+{"fn": "default", "args": ["mailto:test@example.com", {"require_valid_protocol": false}]}
+{"fn": "default", "args": ["http://foo_bar.com", {"allow_underscores": true}]}
+{"fn": "default", "args": ["http://pr.example_com.294.example.com/", {"allow_underscores": true}]}
+{"fn": "default", "args": ["http://foo__bar.com", {"allow_underscores": true}]}
+{"fn": "default", "args": ["http://_.example.com", {"allow_underscores": true}]}
+{"fn": "default", "args": ["http://foobar.com/", {"require_tld": false}]}
+{"fn": "default", "args": ["http://foobar/", {"require_tld": false}]}
+{"fn": "default", "args": ["http://localhost/", {"require_tld": false}]}
+{"fn": "default", "args": ["foobar/", {"require_tld": false}]}
+{"fn": "default", "args": ["foobar", {"require_tld": false}]}
+{"fn": "default", "args": ["http://example.com.", {"allow_trailing_dot": true, "require_tld": false}]}
+{"fn": "default", "args": ["foobar.", {"allow_trailing_dot": true, "require_tld": false}]}
+{"fn": "default", "args": ["http://example.com:"]}
+{"fn": "default", "args": ["ftp://example.com:"]}
+{"fn": "default", "args": ["https://example.com:abc"]}
+{"fn": "default", "args": ["sftp://user:pass@terminal.aws.test.nl:/incoming/things.csv", {"protocols": ["sftp"]}]}
+{"fn": "default", "args": ["//foobar.com", {"allow_protocol_relative_urls": true}]}
+{"fn": "default", "args": ["http://foobar.com", {"allow_protocol_relative_urls": true}]}
+{"fn": "default", "args": ["foobar.com", {"allow_protocol_relative_urls": true}]}
+{"fn": "default", "args": ["://foobar.com", {"allow_protocol_relative_urls": true}]}
+{"fn": "default", "args": ["/foobar.com", {"allow_protocol_relative_urls": true}]}
+{"fn": "default", "args": ["////foobar.com", {"allow_protocol_relative_urls": true}]}
+{"fn": "default", "args": ["http:////foobar.com", {"allow_protocol_relative_urls": true}]}
+{"fn": "default", "args": ["http://foobar.com", {"allow_fragments": false}]}
+{"fn": "default", "args": ["foobar.com", {"allow_fragments": false}]}
+{"fn": "default", "args": ["http://foobar.com#part", {"allow_fragments": false}]}
+{"fn": "default", "args": ["foobar.com#part", {"allow_fragments": false}]}
+{"fn": "default", "args": ["http://foobar.com", {"allow_query_components": false}]}
+{"fn": "default", "args": ["foobar.com", {"allow_query_components": false}]}
+{"fn": "default", "args": ["http://foobar.com?foo=bar", {"allow_query_components": false}]}
+{"fn": "default", "args": ["http://foobar.com?foo=bar&bar=foo", {"allow_query_components": false}]}
+{"fn": "default", "args": ["foobar.com?foo=bar", {"allow_query_components": false}]}
+{"fn": "default", "args": ["foobar.com?foo=bar&bar=foo", {"allow_query_components": false}]}
+{"fn": "default", "args": ["http://foobar.com", {"allow_protocol_relative_urls": true, "require_protocol": true}]}
+{"fn": "default", "args": ["//foobar.com", {"allow_protocol_relative_urls": true, "require_protocol": true}]}
+{"fn": "default", "args": ["://foobar.com", {"allow_protocol_relative_urls": true, "require_protocol": true}]}
+{"fn": "default", "args": ["/foobar.com", {"allow_protocol_relative_urls": true, "require_protocol": true}]}
+{"fn": "default", "args": ["foobar.com", {"allow_protocol_relative_urls": true, "require_protocol": true}]}
+{"fn": "default", "args": ["http://foobar.com/", {"require_protocol": true}]}
+{"fn": "default", "args": ["http://localhost/", {"require_protocol": true}]}
+{"fn": "default", "args": ["foobar.com", {"require_protocol": true}]}
+{"fn": "default", "args": ["foobar", {"require_protocol": true}]}
+{"fn": "default", "args": ["user:pw@foobar.com/", {"require_protocol": false}]}
+{"fn": "default", "args": ["user:pw,@foobar.com/", {"require_protocol": false}]}
+{"fn": "default", "args": ["http://user:pw@foobar.com/", {"require_protocol": true}]}
+{"fn": "default", "args": ["https://user:password@example.com", {"require_protocol": true}]}
+{"fn": "default", "args": ["ftp://admin:pass@ftp.example.com/", {"require_protocol": true}]}
+{"fn": "default", "args": ["user:pw@foobar.com/", {"require_protocol": true}]}
+{"fn": "default", "args": ["user:password@example.com", {"require_protocol": true}]}
+{"fn": "default", "args": ["admin:pass@ftp.example.com/", {"require_protocol": true}]}
+{"fn": "default", "args": ["http://example.com", {"require_valid_protocol": true, "protocols": ["http", "https", "ftp"]}]}
+{"fn": "default", "args": ["https://example.com", {"require_valid_protocol": true, "protocols": ["http", "https", "ftp"]}]}
+{"fn": "default", "args": ["ftp://example.com", {"require_valid_protocol": true, "protocols": ["http", "https", "ftp"]}]}
+{"fn": "default", "args": ["javascript:alert(1);@example.com", {"require_valid_protocol": true, "protocols": ["http", "https", "ftp"]}]}
+{"fn": "default", "args": ["data:text/html,<script>alert(1)</script>@example.com", {"require_valid_protocol": true, "protocols": ["http", "https", "ftp"]}]}
+{"fn": "default", "args": ["file:///etc/passwd@example.com", {"require_valid_protocol": true, "protocols": ["http", "https", "ftp"]}]}
+{"fn": "default", "args": ["http://bar.com/", {"host_whitelist": ["foo.com", "bar.com"]}]}
+{"fn": "default", "args": ["http://foo.com/", {"host_whitelist": ["foo.com", "bar.com"]}]}
+{"fn": "default", "args": ["http://foobar.com", {"host_whitelist": ["foo.com", "bar.com"]}]}
+{"fn": "default", "args": ["http://foo.bar.com/", {"host_whitelist": ["foo.com", "bar.com"]}]}
+{"fn": "default", "args": ["http://qux.com", {"host_whitelist": ["foo.com", "bar.com"]}]}
+{"fn": "default", "args": ["http://foobar.com", {"host_blacklist": ["foo.com", "bar.com"]}]}
+{"fn": "default", "args": ["http://foo.bar.com/", {"host_blacklist": ["foo.com", "bar.com"]}]}
+{"fn": "default", "args": ["http://qux.com", {"host_blacklist": ["foo.com", "bar.com"]}]}
+{"fn": "default", "args": ["http://bar.com/", {"host_blacklist": ["foo.com", "bar.com"]}]}
+{"fn": "default", "args": ["http://foo.com/", {"host_blacklist": ["foo.com", "bar.com"]}]}
+{"fn": "default", "args": ["javascript:alert(1);a=';@example.com/alert(1)", {"protocols": ["https"], "host_whitelist": ["example.com"], "require_host": false}]}
+{"fn": "default", "args": ["doe.com", {"disallow_auth": true}]}
+{"fn": "default", "args": ["john@doe.com", {"disallow_auth": true}]}
+{"fn": "default", "args": ["john:john@doe.com", {"disallow_auth": true}]}
+{"fn": "default", "args": ["user@example.com", {"disallow_auth": false}]}
+{"fn": "default", "args": ["user:@example.com", {"disallow_auth": false}]}
+{"fn": "default", "args": ["user:password@example.com", {"disallow_auth": false}]}
+{"fn": "default", "args": ["user:user:password@example.com", {"disallow_auth": false}]}
+{"fn": "default", "args": ["@example.com", {"disallow_auth": false}]}
+{"fn": "default", "args": [":@example.com", {"disallow_auth": false}]}
+{"fn": "default", "args": [":example.com", {"disallow_auth": false}]}
+{"fn": "default", "args": ["http://foobar.com/f", {"validate_length": false}]}
+{"fn": "default", "args": ["http://foobar.com/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff", {"validate_length": false}]}
+{"fn": "default", "args": ["http://foobar.com/12", {"max_allowed_length": 20}]}
+{"fn": "default", "args": ["http://foobar.com/", {"max_allowed_length": 20}]}
+{"fn": "default", "args": ["http://foobar.com/123", {"max_allowed_length": 20}]}
+{"fn": "default", "args": ["http://foobar.com/1234567890", {"max_allowed_length": 20}]}
+{"fn": "default", "args": ["http://user:pass@www.foobar.com:1", {"require_port": true}]}
+{"fn": "default", "args": ["http://user:@www.foobar.com:65535", {"require_port": true}]}
+{"fn": "default", "args": ["http://127.0.0.1:23", {"require_port": true}]}
+{"fn": "default", "args": ["http://10.0.0.0:256", {"require_port": true}]}
+{"fn": "default", "args": ["http://189.123.14.13:256", {"require_port": true}]}
+{"fn": "default", "args": ["http://duckduckgo.com:65535?q=%2F", {"require_port": true}]}
+{"fn": "default", "args": ["http://user:pass@www.foobar.com/", {"require_port": true}]}
+{"fn": "default", "args": ["http://user:@www.foobar.com/", {"require_port": true}]}
+{"fn": "default", "args": ["http://127.0.0.1/", {"require_port": true}]}
+{"fn": "default", "args": ["http://10.0.0.0/", {"require_port": true}]}
+{"fn": "default", "args": ["http://189.123.14.13/", {"require_port": true}]}
+{"fn": "default", "args": ["http://duckduckgo.com/?q=%2F", {"require_port": true}]}
+{"fn": "default", "args": ["http://example.com"]}
+{"fn": "default", "args": ["https://example.com/path?x=1#frag"]}
+{"fn": "default", "args": ["ftp://example.com"]}
+{"fn": "default", "args": ["example.com"]}
+{"fn": "default", "args": ["//example.com"]}
+{"fn": "default", "args": ["http://user:pass@example.com:8080/"]}
+{"fn": "default", "args": ["http://[::1]:80/"]}
+{"fn": "default", "args": ["http://[::1]"]}
+{"fn": "default", "args": ["http://127.0.0.1:99999"]}
+{"fn": "default", "args": ["http://example.com:0"]}
+{"fn": "default", "args": ["http://example.com:80:80"]}
+{"fn": "default", "args": ["mailto:a@b.com"]}
+{"fn": "default", "args": ["javascript:alert(1)"]}
+{"fn": "default", "args": ["http://"]}
+{"fn": "default", "args": ["http:///x"]}
+{"fn": "default", "args": ["http://@example.com"]}
+{"fn": "default", "args": ["http://:@example.com"]}
+{"fn": "default", "args": ["http://u:p:q@example.com"]}
+{"fn": "default", "args": ["http://u@example.com"]}
+{"fn": "default", "args": ["user@example.com"]}
+{"fn": "default", "args": ["x://example.com"]}
+{"fn": "default", "args": ["http://exa mple.com"]}
+{"fn": "default", "args": ["http://localhost"]}
+{"fn": "default", "args": ["http://ex_ample.com"]}
+{"fn": "default", "args": ["HTTP://EXAMPLE.COM"]}
+{"fn": "default", "args": ["http:example.com"]}
+{"fn": "default", "args": ["http:/example.com"]}
+{"fn": "default", "args": ["a:b@example.com/x"]}
+{"fn": "default", "args": ["a:b@example.com"]}
+{"fn": "default", "args": ["http://a.b.c.d.e/x"]}
+{"fn": "default", "args": ["example.com", {"require_protocol": true}]}
+{"fn": "default", "args": ["//example.com", {"allow_protocol_relative_urls": true}]}
+{"fn": "default", "args": ["http://localhost", {"require_tld": false}]}
+{"fn": "default", "args": ["http://example.com.", {"allow_trailing_dot": true}]}
+{"fn": "default", "args": ["http://ex_ample.com", {"allow_underscores": true}]}
+{"fn": "default", "args": ["http://example.com", {"host_whitelist": ["example.com"]}]}
+{"fn": "default", "args": ["http://example.com", {"host_blacklist": ["example.com"]}]}
+{"fn": "default", "args": ["http://example.com", {"host_whitelist": []}]}
+{"fn": "default", "args": ["http://u:p@example.com", {"disallow_auth": true}]}
+{"fn": "default", "args": ["http://example.com/#x", {"allow_fragments": false}]}
+{"fn": "default", "args": ["http://example.com/?x", {"allow_query_components": false}]}
+{"fn": "default", "args": ["http://example.com:80", {"require_port": true}]}
+{"fn": "default", "args": ["http://example.com", {"require_port": true}]}
+{"fn": "default", "args": ["http://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]}
+{"fn": "default", "args": ["http://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", {"validate_length": false}]}
+{"fn": "default", "args": ["ftp://example.com", {"protocols": ["http"]}]}
+{"fn": "default", "args": ["gopher://example.com", {"require_valid_protocol": false}]}
+{"fn": "default", "args": ["/path", {"require_host": false}]}
+{"fn": "default", "args": ["http://", {"require_host": false}]}
+{"fn": "default", "args": ["http://example.com", null]}

@@ -1,0 +1,188 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isURL.js"
+  ],
+  "target": "dest/lib_isurl/lib_isurl.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "htps:/.@exampl:0-9?#&[]%_ \u00fc",
+                "max": 28
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "protocols": {
+                  "list": {
+                    "enum": [
+                      "http",
+                      "https",
+                      "ftp",
+                      "mailto",
+                      "x"
+                    ]
+                  },
+                  "max": 3
+                },
+                "require_tld": "bool",
+                "require_protocol": "bool",
+                "require_host": "bool",
+                "require_port": "bool",
+                "require_valid_protocol": "bool",
+                "allow_underscores": "bool",
+                "allow_trailing_dot": "bool",
+                "allow_protocol_relative_urls": "bool",
+                "allow_fragments": "bool",
+                "allow_query_components": "bool",
+                "disallow_auth": "bool",
+                "validate_length": "bool",
+                "max_allowed_length": {
+                  "int": [
+                    0,
+                    3000
+                  ]
+                },
+                "host_whitelist": {
+                  "oneof": [
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "exampl.co",
+                          "max": 11
+                        }
+                      },
+                      "max": 3
+                    },
+                    {
+                      "const": []
+                    },
+                    "null"
+                  ]
+                },
+                "host_blacklist": {
+                  "oneof": [
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "exampl.co",
+                          "max": 11
+                        }
+                      },
+                      "max": 3
+                    },
+                    {
+                      "const": []
+                    },
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "require_protocol": "bool",
+                "require_valid_protocol": "bool",
+                "protocols": {
+                  "list": {
+                    "enum": [
+                      "http",
+                      "https",
+                      "ftp",
+                      "x"
+                    ]
+                  },
+                  "max": 3
+                }
+              }
+            },
+            {
+              "record": {
+                "allow_protocol_relative_urls": "bool",
+                "require_host": "bool",
+                "require_port": "bool"
+              }
+            },
+            {
+              "record": {
+                "host_whitelist": {
+                  "oneof": [
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "exampl.co",
+                          "max": 11
+                        }
+                      },
+                      "max": 3
+                    },
+                    {
+                      "const": []
+                    },
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "host_blacklist": {
+                  "oneof": [
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "exampl.co",
+                          "max": 11
+                        }
+                      },
+                      "max": 3
+                    },
+                    {
+                      "const": []
+                    },
+                    "null"
+                  ]
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

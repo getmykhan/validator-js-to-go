@@ -1,0 +1,427 @@
+{"$chief": {"elapsed_ns": 3995175, "source": "src/lib/isURL.js", "source_sha256": "589df7a8d2bcc70735328fd3d2ee2dcc7a5794e75a61592b8d7c589172b83e17", "upstream": {"src/lib/isFQDN.js": "a1483091e2c24b1b4d5ba20d94b9b4da0cabcd534aed0ca21c8add35a332cc11", "src/lib/isIP.js": "e444313f16c4b4882ca047747666aa7eff26736b04ed8b38b7bf2744c2aa5a3f", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/checkHost.js": "8ddb0af3390a2f4cfbfe9c4cb6b6c35dd8022d5198b0660092377acf3d597f5a", "src/lib/util/includesString.js": "a003df9152ced62461729ec5d687d4a9814bdf9450c97d5591a0bc6f58cf21d0", "src/lib/util/merge.js": "725d32638397be9df152952d3ca8954ca50d6ac17f4a8a7547b5af34fd633046"}, "version": 1}}
+{"call": {"args": ["foobar.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["www.foobar.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foobar.com/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["valid.au"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://www.foobar.com/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["HTTP://WWW.FOOBAR.COM/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["https://www.foobar.com/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["HTTPS://WWW.FOOBAR.COM/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://www.foobar.com:23/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://www.foobar.com:65535/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://www.foobar.com:5/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ftp://www.foobar.com/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://www.foobar.com/~foobar"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://user:pass@www.foobar.com/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://user:@www.foobar.com/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://:pass@www.foobar.com/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://user@www.foobar.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://127.0.0.1/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://10.0.0.0/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://189.123.14.13/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://duckduckgo.com/?q=%2F"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com/t$-_.+!*'(),"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com/?foo=bar#baz=qux"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com?foo=bar"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com#baz=qux"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://www.xn--froschgrn-x9a.net/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://xn--froschgrn-x9a.com/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foo--bar.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://h\u00f8yfjellet.no"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://xn--j1aac5a4g.xn--j1amh"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://xn------eddceddeftq7bvv7c4ke4c.xn--p1ai"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://\u043a\u0443\u043b\u0456\u043a.\u0443\u043a\u0440"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["test.com?ref=http://test2.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://[FEDC:BA98:7654:3210:FEDC:BA98:7654:3210]:80/index.html"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://[1080:0:0:0:8:800:200C:417A]/index.html"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://[3ffe:2a00:100:7031::1]"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://[1080::8:800:200C:417A]/foo"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://[::192.9.5.5]/ipng"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://[::FFFF:129.144.52.38]:80/index.html"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://[2010:836B:4179::836B:4179]"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://example.com/example.json#/foo/bar"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://1337.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["javascript:%61%6c%65%72%74%28%31%29@example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://evil-site.com@example.com/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\uff4a\uff41\uff56\uff41\uff53\uff43\uff52\uff49\uff50\uff54:alert(1)@example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://localhost:3000/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["//foobar.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["xyz://foobar.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["invalid/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["invalid.x"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["invalid."], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://300.0.0.1/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mailto:foo@bar.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["rtmp://foobar.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://www.xn--.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://xn--.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://www.foobar.com:0/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://www.foobar.com:70000/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://www.foobar.com:99999/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://www.-foobar.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://www.foobar-.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar/# lol"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar/? lol"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar/ lol/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://lol @foobar.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://lol:lol @foobar.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://lol:lol:lol@foobar.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://lol: @foobar.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://www.foo_bar.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://www.foobar.com/\t"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://@foobar.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://:@foobar.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://\n@www.foobar.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar.com/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://*.foo.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["*.foo.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["!.foo.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com."], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://localhost:61500this is an invalid url!!!!"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["////foobar.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http:////foobar.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["https://example.com/foo/<script>alert('XSS')</script>/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["javascript:alert(1);a=';@example.com/alert(1)'"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JaVaScRiPt:alert(1)@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["javascript:/* comment */alert(1)@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["javascript:var a=1; alert(a);@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["javascript:alert(1)@user@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["javascript:alert(1)@example.com?q=safe"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["data:text/html,<script>alert(1)</script>@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["vbscript:msgbox(\"XSS\")@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["//evil-site.com/path@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["rtmp://foobar.com", {"protocols": ["rtmp"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["rtmp:foobar.com", {"protocols": ["rtmp"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com", {"protocols": ["rtmp"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["tel:+15551234567", {"protocols": ["rtmp"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["file://localhost/foo.txt", {"protocols": ["file"], "require_host": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["file:///foo.txt", {"protocols": ["file"], "require_host": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["file:///", {"protocols": ["file"], "require_host": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com", {"protocols": ["file"], "require_host": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["file://", {"protocols": ["file"], "require_host": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["postgres://user:pw@/test", {"protocols": ["postgres"], "require_host": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com", {"protocols": ["postgres"], "require_host": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["postgres://", {"protocols": ["postgres"], "require_host": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["rtmp://foobar.com", {"require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com", {"require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["test://foobar.com", {"require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["javascript:alert(1);@example.com", {"require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["mailto:test@example.com", {"require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foo_bar.com", {"allow_underscores": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://pr.example_com.294.example.com/", {"allow_underscores": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foo__bar.com", {"allow_underscores": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://_.example.com", {"allow_underscores": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com/", {"require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar/", {"require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://localhost/", {"require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foobar/", {"require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foobar", {"require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://example.com.", {"allow_trailing_dot": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foobar.", {"allow_trailing_dot": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://example.com:"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ftp://example.com:"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["https://example.com:abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["sftp://user:pass@terminal.aws.test.nl:/incoming/things.csv", {"protocols": ["sftp"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["//foobar.com", {"allow_protocol_relative_urls": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com", {"allow_protocol_relative_urls": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foobar.com", {"allow_protocol_relative_urls": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["://foobar.com", {"allow_protocol_relative_urls": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/foobar.com", {"allow_protocol_relative_urls": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["////foobar.com", {"allow_protocol_relative_urls": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http:////foobar.com", {"allow_protocol_relative_urls": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar.com", {"allow_fragments": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foobar.com", {"allow_fragments": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com#part", {"allow_fragments": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foobar.com#part", {"allow_fragments": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar.com", {"allow_query_components": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foobar.com", {"allow_query_components": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com?foo=bar", {"allow_query_components": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar.com?foo=bar&bar=foo", {"allow_query_components": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foobar.com?foo=bar", {"allow_query_components": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foobar.com?foo=bar&bar=foo", {"allow_query_components": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar.com", {"allow_protocol_relative_urls": true, "require_protocol": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["//foobar.com", {"allow_protocol_relative_urls": true, "require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["://foobar.com", {"allow_protocol_relative_urls": true, "require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/foobar.com", {"allow_protocol_relative_urls": true, "require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foobar.com", {"allow_protocol_relative_urls": true, "require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar.com/", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://localhost/", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foobar.com", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foobar", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["user:pw@foobar.com/", {"require_protocol": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["user:pw,@foobar.com/", {"require_protocol": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://user:pw@foobar.com/", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["https://user:password@example.com", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ftp://admin:pass@ftp.example.com/", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["user:pw@foobar.com/", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["user:password@example.com", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["admin:pass@ftp.example.com/", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com", {"protocols": ["http", "https", "ftp"], "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["https://example.com", {"protocols": ["http", "https", "ftp"], "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ftp://example.com", {"protocols": ["http", "https", "ftp"], "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["javascript:alert(1);@example.com", {"protocols": ["http", "https", "ftp"], "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["data:text/html,<script>alert(1)</script>@example.com", {"protocols": ["http", "https", "ftp"], "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["file:///etc/passwd@example.com", {"protocols": ["http", "https", "ftp"], "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://bar.com/", {"host_whitelist": ["foo.com", "bar.com"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foo.com/", {"host_whitelist": ["foo.com", "bar.com"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com", {"host_whitelist": ["foo.com", "bar.com"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foo.bar.com/", {"host_whitelist": ["foo.com", "bar.com"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://qux.com", {"host_whitelist": ["foo.com", "bar.com"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar.com", {"host_blacklist": ["foo.com", "bar.com"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foo.bar.com/", {"host_blacklist": ["foo.com", "bar.com"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://qux.com", {"host_blacklist": ["foo.com", "bar.com"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://bar.com/", {"host_blacklist": ["foo.com", "bar.com"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foo.com/", {"host_blacklist": ["foo.com", "bar.com"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["javascript:alert(1);a=';@example.com/alert(1)", {"host_whitelist": ["example.com"], "protocols": ["https"], "require_host": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["doe.com", {"disallow_auth": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["john@doe.com", {"disallow_auth": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["john:john@doe.com", {"disallow_auth": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["user@example.com", {"disallow_auth": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["user:@example.com", {"disallow_auth": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["user:password@example.com", {"disallow_auth": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["user:user:password@example.com", {"disallow_auth": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["@example.com", {"disallow_auth": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [":@example.com", {"disallow_auth": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [":example.com", {"disallow_auth": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar.com/f", {"validate_length": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com/ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff", {"validate_length": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com/12", {"max_allowed_length": 20}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com/", {"max_allowed_length": 20}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://foobar.com/123", {"max_allowed_length": 20}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://foobar.com/1234567890", {"max_allowed_length": 20}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://user:pass@www.foobar.com:1", {"require_port": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://user:@www.foobar.com:65535", {"require_port": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://127.0.0.1:23", {"require_port": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://10.0.0.0:256", {"require_port": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://189.123.14.13:256", {"require_port": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://duckduckgo.com:65535?q=%2F", {"require_port": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://user:pass@www.foobar.com/", {"require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://user:@www.foobar.com/", {"require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://127.0.0.1/", {"require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://10.0.0.0/", {"require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://189.123.14.13/", {"require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://duckduckgo.com/?q=%2F", {"require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["https://example.com/path?x=1#frag"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ftp://example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["//example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://user:pass@example.com:8080/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://[::1]:80/"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://[::1]"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://127.0.0.1:99999"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com:0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com:80:80"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mailto:a@b.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["javascript:alert(1)"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http:///x"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://:@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://u:p:q@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://u@example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["user@example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["x://example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://exa mple.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://localhost"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://ex_ample.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["HTTP://EXAMPLE.COM"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http:example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http:/example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a:b@example.com/x"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["a:b@example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://a.b.c.d.e/x"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["example.com", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["//example.com", {"allow_protocol_relative_urls": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://localhost", {"require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://example.com.", {"allow_trailing_dot": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://ex_ample.com", {"allow_underscores": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://example.com", {"host_whitelist": ["example.com"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://example.com", {"host_blacklist": ["example.com"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://u:p@example.com", {"disallow_auth": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com/#x", {"allow_fragments": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com/?x", {"allow_query_components": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com:80", {"require_port": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://example.com", {"require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", {"validate_length": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ftp://example.com", {"protocols": ["http"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["gopher://example.com", {"require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["/path", {"require_host": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["http://", {"require_host": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["http://example.com", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00b2\u01302", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["&[:pt a/:%_[:", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"host_blacklist": ["expe.maoxac", "lalxappaacl", "xommepcl"]}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"allow_protocol_relative_urls": false, "require_host": true, "require_port": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00c98}'(", {"allow_fragments": false, "allow_protocol_relative_urls": true, "allow_query_components": false, "allow_trailing_dot": false, "allow_underscores": false, "disallow_auth": false, "host_blacklist": null, "host_whitelist": ["mapaoxop"], "max_allowed_length": 2091, "protocols": ["ftp", "mailto"], "require_host": true, "require_port": false, "require_protocol": true, "require_tld": true, "require_valid_protocol": false, "validate_length": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["..h-&a::\u00fcea---tt?:", {"allow_fragments": false, "allow_protocol_relative_urls": true, "allow_query_components": true, "allow_trailing_dot": true, "allow_underscores": true, "disallow_auth": false, "host_blacklist": [], "host_whitelist": ["aeplmap.oe", "mcmxlal."], "max_allowed_length": 1468, "protocols": ["x"], "require_host": true, "require_port": false, "require_protocol": true, "require_tld": true, "require_valid_protocol": false, "validate_length": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["l\u00e9\u00c9`e\u0301", {"allow_fragments": true, "allow_protocol_relative_urls": false, "allow_query_components": true, "allow_trailing_dot": false, "allow_underscores": false, "disallow_auth": false, "host_blacklist": null, "host_whitelist": [], "max_allowed_length": 1508, "protocols": [], "require_host": true, "require_port": false, "require_protocol": false, "require_tld": false, "require_valid_protocol": false, "validate_length": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"protocols": ["x"], "require_protocol": false, "require_valid_protocol": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"protocols": ["https", "x", "x"], "require_protocol": true, "require_valid_protocol": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["a%p9%0].pp", {"host_blacklist": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"protocols": ["http", "http", "ftp"], "require_protocol": true, "require_valid_protocol": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Ll3", {"allow_fragments": true, "allow_protocol_relative_urls": true, "allow_query_components": false, "allow_trailing_dot": true, "allow_underscores": true, "disallow_auth": false, "host_blacklist": ["a", "", "laxx"], "host_whitelist": ["coxeclolo", "aoepa", "eac"], "max_allowed_length": 0, "protocols": ["x"], "require_host": true, "require_port": false, "require_protocol": false, "require_tld": false, "require_valid_protocol": true, "validate_length": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"host_whitelist": ["", "m"]}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6", {"host_whitelist": ["pc.", "a.apmmmlexm"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0%p/telah?: _", {"protocols": [], "require_protocol": false, "require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["I_}\\VA", {"protocols": [], "require_protocol": true, "require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["H", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"protocols": [], "require_protocol": false, "require_valid_protocol": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"host_blacklist": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"allow_fragments": true, "allow_protocol_relative_urls": false, "allow_query_components": true, "allow_trailing_dot": true, "allow_underscores": false, "disallow_auth": true, "host_blacklist": null, "host_whitelist": null, "max_allowed_length": 1341, "protocols": ["ftp", "https", "x"], "require_host": true, "require_port": false, "require_protocol": true, "require_tld": false, "require_valid_protocol": true, "validate_length": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {"allow_protocol_relative_urls": true, "require_host": true, "require_port": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["l]@ea0::&x&p", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["aC%(T ", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3", {"protocols": ["x", "https", "x"], "require_protocol": true, "require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00fc:p-e%hp?p::09@[x[%]\u00fc", {"host_blacklist": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u4e2d!x\ufb01&", {"allow_fragments": false, "allow_protocol_relative_urls": true, "allow_query_components": false, "allow_trailing_dot": false, "allow_underscores": false, "disallow_auth": false, "host_blacklist": null, "host_whitelist": [], "max_allowed_length": 485, "protocols": ["http"], "require_host": true, "require_port": false, "require_protocol": false, "require_tld": true, "require_valid_protocol": false, "validate_length": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"protocols": ["http"], "require_protocol": false, "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"host_whitelist": ["..xmxmcoxl."]}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00c9\u00c9Hhu", {"protocols": ["http", "https", "https"], "require_protocol": false, "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ufb01", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["aa9@ee%:e[\u00fc]p%", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["i", {"protocols": [], "require_protocol": true, "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"host_whitelist": ["pla", "emmm"]}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-.p0ea:%l_?%@[#\u00fc:_/h:9e-/]@%", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["D]\u00b2M\u03a9\t", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%:", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["L", {"allow_fragments": false, "allow_protocol_relative_urls": true, "allow_query_components": false, "allow_trailing_dot": true, "allow_underscores": true, "disallow_auth": false, "host_blacklist": null, "host_whitelist": [], "max_allowed_length": 334, "protocols": ["mailto", "x", "http"], "require_host": true, "require_port": true, "require_protocol": true, "require_tld": true, "require_valid_protocol": false, "validate_length": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".\u00fc&.  e@a@", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"host_whitelist": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"protocols": ["http"], "require_protocol": true, "require_valid_protocol": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00b2", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"host_blacklist": []}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(T$tUz", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"host_blacklist": ["plxc", "", "ama.paea"]}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["hAmd@", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_protocol_relative_urls": true, "require_host": false, "require_port": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"host_whitelist": []}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["teD|fF", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"allow_fragments": true, "allow_protocol_relative_urls": false, "allow_query_components": true, "allow_trailing_dot": true, "allow_underscores": true, "disallow_auth": true, "host_blacklist": [], "host_whitelist": null, "max_allowed_length": 2005, "protocols": ["x"], "require_host": true, "require_port": true, "require_protocol": false, "require_tld": false, "require_valid_protocol": true, "validate_length": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"protocols": ["x"], "require_protocol": false, "require_valid_protocol": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u200b\u00e9\tf", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ufb01", {"protocols": [], "require_protocol": true, "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["E!7kc\ud83d\ude00", {"allow_protocol_relative_urls": true, "require_host": true, "require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["?", {"host_blacklist": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9s", {"allow_fragments": true, "allow_protocol_relative_urls": false, "allow_query_components": false, "allow_trailing_dot": true, "allow_underscores": true, "disallow_auth": true, "host_blacklist": null, "host_whitelist": null, "max_allowed_length": 1938, "protocols": [], "require_host": false, "require_port": true, "require_protocol": false, "require_tld": false, "require_valid_protocol": false, "validate_length": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["._a?s?xsp&9[.9_e___a[-?9ps&0", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["@.px.]_.a\u00fct", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["#e).S\u0130", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["p:t#:h]_", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["bpM3P>", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_protocol_relative_urls": true, "require_host": true, "require_port": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"host_blacklist": ["e"]}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u0131.\u0131\u4e2d\u0663", {"protocols": ["http"], "require_protocol": true, "require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["e+|?", {"host_whitelist": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["t", {"host_whitelist": ["xo.mocamma", ".lc.mxmae", "eo..cllmepc"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u03a9/\ufb01\ufb01\u4e2d", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["/0?e:?p@90]%0a m\u00fcsmala/% lep", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" :tl0%telt\u00fc::.", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8UW%", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["%ex'SM", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"allow_fragments": true, "allow_protocol_relative_urls": false, "allow_query_components": false, "allow_trailing_dot": false, "allow_underscores": true, "disallow_auth": false, "host_blacklist": null, "host_whitelist": null, "max_allowed_length": 1232, "protocols": ["x", "ftp"], "require_host": true, "require_port": false, "require_protocol": false, "require_tld": false, "require_valid_protocol": true, "validate_length": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00b2", {"protocols": ["https", "ftp"], "require_protocol": true, "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["X\ufb01c\u00c9", {"protocols": ["https", "http", "https"], "require_protocol": true, "require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [":p?mpm_et 09x%spam", {"host_whitelist": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [":w=u5p", {"protocols": ["ftp", "https"], "require_protocol": true, "require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"allow_protocol_relative_urls": false, "require_host": false, "require_port": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["l", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"host_blacklist": []}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["JN_>", {"allow_fragments": true, "allow_protocol_relative_urls": false, "allow_query_components": false, "allow_trailing_dot": true, "allow_underscores": false, "disallow_auth": false, "host_blacklist": [], "host_whitelist": null, "max_allowed_length": 1105, "protocols": ["ftp"], "require_host": false, "require_port": true, "require_protocol": true, "require_tld": false, "require_valid_protocol": true, "validate_length": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["#", {"host_blacklist": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"host_whitelist": []}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["./a_9e\u00fc:l-ta#eml", {"allow_fragments": false, "allow_protocol_relative_urls": true, "allow_query_components": false, "allow_trailing_dot": true, "allow_underscores": false, "disallow_auth": false, "host_blacklist": [], "host_whitelist": [], "max_allowed_length": 2178, "protocols": ["https"], "require_host": true, "require_port": true, "require_protocol": true, "require_tld": true, "require_valid_protocol": false, "validate_length": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["x #0@p.-]#e", {"allow_fragments": false, "allow_protocol_relative_urls": false, "allow_query_components": false, "allow_trailing_dot": false, "allow_underscores": false, "disallow_auth": true, "host_blacklist": ["pmaxep"], "host_whitelist": [], "max_allowed_length": 636, "protocols": ["ftp"], "require_host": false, "require_port": false, "require_protocol": false, "require_tld": false, "require_valid_protocol": false, "validate_length": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["nC", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["mxm&t09[/aap%-&:&//t\u00fceae9tp\u00fc", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {"protocols": [], "require_protocol": false, "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" :am ", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["xp/t]m sa?.", {"allow_protocol_relative_urls": true, "require_host": true, "require_port": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["RW3", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"host_blacklist": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00e9\u03a9-T\ufb01H", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"protocols": ["ftp"], "require_protocol": false, "require_valid_protocol": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["( sY", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".", {"allow_fragments": false, "allow_protocol_relative_urls": false, "allow_query_components": false, "allow_trailing_dot": false, "allow_underscores": true, "disallow_auth": false, "host_blacklist": ["c"], "host_whitelist": ["ec", "m.ampap.oco", "xxl..oaap"], "max_allowed_length": 439, "protocols": ["https"], "require_host": true, "require_port": true, "require_protocol": false, "require_tld": true, "require_valid_protocol": false, "validate_length": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["g", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/lpa# tmp%]0peax:&%:.?\u00fc9p%ta", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Dj", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["q", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [">_Ll;", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hzKC^8", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["%@0\u00fc", {"host_blacklist": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["? V):x", {"protocols": [], "require_protocol": false, "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["_#/0/t0:@e[@-htxh", {"allow_protocol_relative_urls": false, "require_host": false, "require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"allow_fragments": false, "allow_protocol_relative_urls": false, "allow_query_components": false, "allow_trailing_dot": false, "allow_underscores": true, "disallow_auth": false, "host_blacklist": null, "host_whitelist": [], "max_allowed_length": 1531, "protocols": ["mailto", "https"], "require_host": false, "require_port": false, "require_protocol": true, "require_tld": false, "require_valid_protocol": true, "validate_length": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["]x-?0l", {"allow_fragments": true, "allow_protocol_relative_urls": false, "allow_query_components": true, "allow_trailing_dot": true, "allow_underscores": false, "disallow_auth": true, "host_blacklist": [".eoe.le.om", "ppple.o..l"], "host_whitelist": ["a"], "max_allowed_length": 423, "protocols": ["x", "ftp", "http"], "require_host": false, "require_port": false, "require_protocol": false, "require_tld": false, "require_valid_protocol": true, "validate_length": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0ps0p:/p[mmp:0t-m", {"protocols": ["ftp"], "require_protocol": true, "require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\t", {"protocols": ["http"], "require_protocol": true, "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_fragments": true, "allow_protocol_relative_urls": true, "allow_query_components": true, "allow_trailing_dot": false, "allow_underscores": false, "disallow_auth": true, "host_blacklist": null, "host_whitelist": [], "max_allowed_length": 0, "protocols": [], "require_host": false, "require_port": false, "require_protocol": true, "require_tld": true, "require_valid_protocol": false, "validate_length": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["zMvCf;", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"n", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["t?s[xaa9pp_m._\u00fcp@e0l:9xps/%t", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u0130y", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"allow_protocol_relative_urls": false, "require_host": false, "require_port": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["]", {"protocols": ["ftp"], "require_protocol": true, "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["&:", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["h9[_p.[[hs9.ep. _p9", {"host_blacklist": ["ccxcxxa.xml", "axmox"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6\u00e9^\u0627", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"host_whitelist": ["pm.o"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"allow_protocol_relative_urls": false, "require_host": true, "require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["i\u0131\ufb01", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [",#23C2", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["<t.h7", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["VxW", {"allow_fragments": false, "allow_protocol_relative_urls": false, "allow_query_components": true, "allow_trailing_dot": false, "allow_underscores": true, "disallow_auth": false, "host_blacklist": null, "host_whitelist": null, "max_allowed_length": 2172, "protocols": ["https"], "require_host": true, "require_port": true, "require_protocol": false, "require_tld": false, "require_valid_protocol": true, "validate_length": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_protocol_relative_urls": false, "require_host": false, "require_port": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["5'4&", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5,uFdq", {"allow_protocol_relative_urls": true, "require_host": false, "require_port": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_fragments": false, "allow_protocol_relative_urls": true, "allow_query_components": true, "allow_trailing_dot": true, "allow_underscores": true, "disallow_auth": false, "host_blacklist": [], "host_whitelist": [], "max_allowed_length": 3000, "protocols": ["http", "x"], "require_host": false, "require_port": false, "require_protocol": true, "require_tld": false, "require_valid_protocol": true, "validate_length": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["m&tl9l]sp]xae", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["!&", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"host_whitelist": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"protocols": [], "require_protocol": false, "require_valid_protocol": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["^", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"host_blacklist": []}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00e9", {"allow_fragments": true, "allow_protocol_relative_urls": true, "allow_query_components": false, "allow_trailing_dot": false, "allow_underscores": true, "disallow_auth": true, "host_blacklist": [], "host_whitelist": [], "max_allowed_length": 1162, "protocols": ["https", "mailto"], "require_host": false, "require_port": false, "require_protocol": false, "require_tld": false, "require_valid_protocol": false, "validate_length": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_fragments": false, "allow_protocol_relative_urls": false, "allow_query_components": false, "allow_trailing_dot": false, "allow_underscores": false, "disallow_auth": false, "host_blacklist": ["mepxmxax.op", "exeo"], "host_whitelist": [], "max_allowed_length": 1, "protocols": ["https", "ftp"], "require_host": true, "require_port": false, "require_protocol": true, "require_tld": false, "require_valid_protocol": true, "validate_length": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"protocols": ["https", "https"], "require_protocol": false, "require_valid_protocol": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"allow_fragments": false, "allow_protocol_relative_urls": true, "allow_query_components": true, "allow_trailing_dot": false, "allow_underscores": false, "disallow_auth": false, "host_blacklist": [], "host_whitelist": [], "max_allowed_length": 0, "protocols": ["ftp", "https"], "require_host": true, "require_port": false, "require_protocol": true, "require_tld": false, "require_valid_protocol": true, "validate_length": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["rd4s%", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_protocol_relative_urls": true, "require_host": true, "require_port": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"allow_fragments": false, "allow_protocol_relative_urls": false, "allow_query_components": false, "allow_trailing_dot": false, "allow_underscores": false, "disallow_auth": false, "host_blacklist": [], "host_whitelist": [], "max_allowed_length": 0, "protocols": ["ftp", "x"], "require_host": false, "require_port": true, "require_protocol": false, "require_tld": false, "require_valid_protocol": false, "validate_length": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\ud83d\ude001\\\u200b`|", {"allow_protocol_relative_urls": false, "require_host": true, "require_port": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["t#eeh_e&t:", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["?a::]@#0\u00fc@.", {"allow_fragments": true, "allow_protocol_relative_urls": true, "allow_query_components": false, "allow_trailing_dot": false, "allow_underscores": false, "disallow_auth": false, "host_blacklist": null, "host_whitelist": null, "max_allowed_length": 2999, "protocols": [], "require_host": true, "require_port": false, "require_protocol": true, "require_tld": false, "require_valid_protocol": false, "validate_length": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_fragments": true, "allow_protocol_relative_urls": false, "allow_query_components": true, "allow_trailing_dot": true, "allow_underscores": false, "disallow_auth": false, "host_blacklist": [], "host_whitelist": null, "max_allowed_length": 0, "protocols": [], "require_host": false, "require_port": true, "require_protocol": true, "require_tld": true, "require_valid_protocol": false, "validate_length": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, {"allow_fragments": false, "allow_protocol_relative_urls": false, "allow_query_components": false, "allow_trailing_dot": true, "allow_underscores": false, "disallow_auth": false, "host_blacklist": [], "host_whitelist": [], "max_allowed_length": 0, "protocols": ["https", "https", "x"], "require_host": true, "require_port": true, "require_protocol": true, "require_tld": false, "require_valid_protocol": false, "validate_length": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {"protocols": ["http", "https"], "require_protocol": true, "require_valid_protocol": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00c91U\ud83d\udc4d\ud83c\udffdwP", {"host_whitelist": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [";[*=", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["&]._-:x /:p: \u00fc/\u00fc", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["?lh\u00fc?#la0:pml xhm0a:_", {"host_whitelist": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"host_blacklist": ["momac..ml"]}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["_", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["t\u00fcsh:0a#sl--?9.a/%%p#0p?:p# ", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u200ba0fl", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\r\n\u00a0\u4e2d-\\f", {"protocols": ["x"], "require_protocol": false, "require_valid_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["D", {"host_blacklist": ["llc.xo", "ama.mappxca", "l.xlppo.x"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ufb01\u00e9&H", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"host_whitelist": ["l", "", "a"]}], "fn": "default"}, "expect": {"err": "TypeError"}}
