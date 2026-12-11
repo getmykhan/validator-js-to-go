@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 3659796, "source": "src/lib/isURL.js", "source_sha256": "0432d40a329e5e9b19120686c0a402cf2604a8ab82fec43839d7355032f1b955", "upstream": {"src/lib/isFQDN.js": "a1483091e2c24b1b4d5ba20d94b9b4da0cabcd534aed0ca21c8add35a332cc11", "src/lib/isIP.js": "e444313f16c4b4882ca047747666aa7eff26736b04ed8b38b7bf2744c2aa5a3f", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/checkHost.js": "8ddb0af3390a2f4cfbfe9c4cb6b6c35dd8022d5198b0660092377acf3d597f5a", "src/lib/util/includesString.js": "a003df9152ced62461729ec5d687d4a9814bdf9450c97d5591a0bc6f58cf21d0", "src/lib/util/merge.js": "725d32638397be9df152952d3ca8954ca50d6ac17f4a8a7547b5af34fd633046"}, "version": 1}}
+{"$chief": {"elapsed_ns": 4436373, "source": "src/lib/isURL.js", "source_sha256": "ea298f4eb3869319e754975e79f961df61f15dc690b4d93e2cc654175d36cf6e", "upstream": {"src/lib/isFQDN.js": "a1483091e2c24b1b4d5ba20d94b9b4da0cabcd534aed0ca21c8add35a332cc11", "src/lib/isIP.js": "e444313f16c4b4882ca047747666aa7eff26736b04ed8b38b7bf2744c2aa5a3f", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/checkHost.js": "8ddb0af3390a2f4cfbfe9c4cb6b6c35dd8022d5198b0660092377acf3d597f5a", "src/lib/util/includesString.js": "a003df9152ced62461729ec5d687d4a9814bdf9450c97d5591a0bc6f58cf21d0", "src/lib/util/merge.js": "725d32638397be9df152952d3ca8954ca50d6ac17f4a8a7547b5af34fd633046"}, "version": 1}}
 {"call": {"args": ["foobar.com"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["www.foobar.com"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["foobar.com/"], "fn": "default"}, "expect": {"ok": true}}
@@ -41,7 +41,7 @@
 {"call": {"args": ["http://[2010:836B:4179::836B:4179]"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["http://example.com/example.json#/foo/bar"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["http://1337.com"], "fn": "default"}, "expect": {"ok": true}}
-{"call": {"args": ["javascript:%61%6c%65%72%74%28%31%29@example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["javascript:%61%6c%65%72%74%28%31%29@example.com"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["http://evil-site.com@example.com/"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\uff4a\uff41\uff56\uff41\uff53\uff43\uff52\uff49\uff50\uff54:alert(1)@example.com"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["http://localhost:3000/"], "fn": "default"}, "expect": {"ok": false}}
@@ -268,6 +268,10 @@
 {"call": {"args": ["javascript:1alert()"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["http:80", {"require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["example.com:8080", {"protocols": ["ftp"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["javascript:%22@a.com#\";alert(origin)//"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["user:%41b@example.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["user:p%zz@example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["user:%41b@example.com", {"require_protocol": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u00b2\u01302", null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["&[:pt a/:%_[:", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null, {"host_blacklist": ["expe.maoxac", "lalxappaacl", "xommepcl"]}], "fn": "default"}, "expect": {"err": "TypeError"}}

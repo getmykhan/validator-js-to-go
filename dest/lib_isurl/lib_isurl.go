@@ -35,6 +35,7 @@ var wrappedIPv6 = jsre.New(`^\[([^\]]+)\](?::([0-9]+))?$`, "")
 var badChars = jsre.New(`[\s<>]`, "")
 var protocolRe = jsre.New(`^([a-z][a-z0-9+\-.]*):`, "i")
 var validAuth = jsre.New(`^[a-zA-Z0-9\-_.%:]*$`, "")
+var encodedContent = jsre.New(`%[0-9a-fA-F]{2}`, "")
 var digits = jsre.New(`^[0-9]+$`, "")
 
 // indexOfIn is `list.indexOf(item) === -1` negated, for whatever type options.protocols is.
@@ -116,7 +117,7 @@ func IsURL(urlArg any, opts ...any) (bool, error) {
 				beforeSlash = afterColon[:i]
 			}
 			if at := strings.Index(beforeSlash, "@"); at != -1 {
-				if validAuth.Test(beforeSlash[:at]) {
+				if validAuth.Test(beforeSlash[:at]) && !encodedContent.Test(beforeSlash[:at]) {
 					if jsopt.Truthy(o["require_protocol"]) {
 						return false, nil
 					}

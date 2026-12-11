@@ -267,3 +267,8 @@
 {"fn": "default", "args": ["javascript:1alert()"]}
 {"fn": "default", "args": ["http:80", {"require_tld": false}]}
 {"fn": "default", "args": ["example.com:8080", {"protocols": ["ftp"]}]}
+{"fn": "default", "args": ["javascript:%61%6c%65%72%74%28%31%29@example.com"]}
+{"fn": "default", "args": ["javascript:%22@a.com#\";alert(origin)//"]}
+{"fn": "default", "args": ["user:%41b@example.com"]}
+{"fn": "default", "args": ["user:p%zz@example.com"]}
+{"fn": "default", "args": ["user:%41b@example.com", {"require_protocol": true}]}
