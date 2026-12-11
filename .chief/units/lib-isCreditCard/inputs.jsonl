@@ -1,0 +1,213 @@
+{"fn": "default", "args": ["375556917985515"]}
+{"fn": "default", "args": ["36050234196908"]}
+{"fn": "default", "args": ["4716461583322103"]}
+{"fn": "default", "args": ["4716-2210-5188-5662"]}
+{"fn": "default", "args": ["4929 7226 5379 7141"]}
+{"fn": "default", "args": ["5398228707871527"]}
+{"fn": "default", "args": ["6283875070985593"]}
+{"fn": "default", "args": ["6263892624162870"]}
+{"fn": "default", "args": ["6234917882863855"]}
+{"fn": "default", "args": ["6234698580215388"]}
+{"fn": "default", "args": ["6226050967750613"]}
+{"fn": "default", "args": ["6246281879460688"]}
+{"fn": "default", "args": ["2222155765072228"]}
+{"fn": "default", "args": ["2225855203075256"]}
+{"fn": "default", "args": ["2720428011723762"]}
+{"fn": "default", "args": ["2718760626256570"]}
+{"fn": "default", "args": ["6765780016990268"]}
+{"fn": "default", "args": ["4716989580001715211"]}
+{"fn": "default", "args": ["8171999927660000"]}
+{"fn": "default", "args": ["8171999900000000021"]}
+{"fn": "default", "args": ["foo"]}
+{"fn": "default", "args": ["5398228707871528"]}
+{"fn": "default", "args": ["2718760626256571"]}
+{"fn": "default", "args": ["2721465526338453"]}
+{"fn": "default", "args": ["2220175103860763"]}
+{"fn": "default", "args": ["375556917985515999999993"]}
+{"fn": "default", "args": ["899999996234917882863855"]}
+{"fn": "default", "args": ["prefix6234917882863855"]}
+{"fn": "default", "args": ["623491788middle2863855"]}
+{"fn": "default", "args": ["6234917882863855suffix"]}
+{"fn": "default", "args": ["4716989580001715213"]}
+{"fn": "default", "args": ["foo", {"provider": "Plorf"}]}
+{"fn": "default", "args": ["375556917985515", {"provider": "Plorf"}]}
+{"fn": "default", "args": ["4716-2210-5188-5662", {"provider": "Plorf"}]}
+{"fn": "default", "args": ["375556917985515999999993", {"provider": "Plorf"}]}
+{"fn": "default", "args": ["6234917882863855suffix", {"provider": "Plorf"}]}
+{"fn": "default", "args": ["375556917985515", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["foo", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["2222155765072228", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["2225855203075256", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["2720428011723762", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["2718760626256570", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["36050234196908", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["375556917985515999999993", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["4716461583322103", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["4716-2210-5188-5662", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["4716989580001715211", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["4929 7226 5379 7141", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["5398228707871527", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["6234917882863855suffix", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["6283875070985593", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["6263892624162870", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["6234917882863855", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["6234698580215388", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["6226050967750613", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["6246281879460688", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["6765780016990268", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["8171999927660000", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["8171999900000000021", {"provider": "AmEx"}]}
+{"fn": "default", "args": ["36050234196908", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["foo", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["2222155765072228", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["2225855203075256", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["2720428011723762", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["2718760626256570", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["375556917985515", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["375556917985515999999993", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["4716461583322103", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["4716-2210-5188-5662", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["4716989580001715211", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["4929 7226 5379 7141", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["5398228707871527", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["6234917882863855suffix", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["6283875070985593", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["6263892624162870", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["6234917882863855", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["6234698580215388", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["6226050967750613", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["6246281879460688", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["6765780016990268", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["8171999927660000", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["8171999900000000021", {"provider": "DinersClub"}]}
+{"fn": "default", "args": ["6011111111111117", {"provider": "Discover"}]}
+{"fn": "default", "args": ["6011000990139424", {"provider": "Discover"}]}
+{"fn": "default", "args": ["foo", {"provider": "Discover"}]}
+{"fn": "default", "args": ["2222155765072228", {"provider": "Discover"}]}
+{"fn": "default", "args": ["2225855203075256", {"provider": "Discover"}]}
+{"fn": "default", "args": ["2720428011723762", {"provider": "Discover"}]}
+{"fn": "default", "args": ["2718760626256570", {"provider": "Discover"}]}
+{"fn": "default", "args": ["36050234196908", {"provider": "Discover"}]}
+{"fn": "default", "args": ["375556917985515", {"provider": "Discover"}]}
+{"fn": "default", "args": ["375556917985515999999993", {"provider": "Discover"}]}
+{"fn": "default", "args": ["4716461583322103", {"provider": "Discover"}]}
+{"fn": "default", "args": ["4716-2210-5188-5662", {"provider": "Discover"}]}
+{"fn": "default", "args": ["4716989580001715211", {"provider": "Discover"}]}
+{"fn": "default", "args": ["4929 7226 5379 7141", {"provider": "Discover"}]}
+{"fn": "default", "args": ["5398228707871527", {"provider": "Discover"}]}
+{"fn": "default", "args": ["6234917882863855suffix", {"provider": "Discover"}]}
+{"fn": "default", "args": ["6283875070985593", {"provider": "Discover"}]}
+{"fn": "default", "args": ["6263892624162870", {"provider": "Discover"}]}
+{"fn": "default", "args": ["6234917882863855", {"provider": "Discover"}]}
+{"fn": "default", "args": ["6234698580215388", {"provider": "Discover"}]}
+{"fn": "default", "args": ["6226050967750613", {"provider": "Discover"}]}
+{"fn": "default", "args": ["6246281879460688", {"provider": "Discover"}]}
+{"fn": "default", "args": ["6765780016990268", {"provider": "Discover"}]}
+{"fn": "default", "args": ["8171999927660000", {"provider": "Discover"}]}
+{"fn": "default", "args": ["8171999900000000021", {"provider": "Discover"}]}
+{"fn": "default", "args": ["3530111333300000", {"provider": "JCB"}]}
+{"fn": "default", "args": ["3566002020360505", {"provider": "JCB"}]}
+{"fn": "default", "args": ["foo", {"provider": "JCB"}]}
+{"fn": "default", "args": ["2222155765072228", {"provider": "JCB"}]}
+{"fn": "default", "args": ["2225855203075256", {"provider": "JCB"}]}
+{"fn": "default", "args": ["2720428011723762", {"provider": "JCB"}]}
+{"fn": "default", "args": ["2718760626256570", {"provider": "JCB"}]}
+{"fn": "default", "args": ["36050234196908", {"provider": "JCB"}]}
+{"fn": "default", "args": ["375556917985515", {"provider": "JCB"}]}
+{"fn": "default", "args": ["375556917985515999999993", {"provider": "JCB"}]}
+{"fn": "default", "args": ["4716461583322103", {"provider": "JCB"}]}
+{"fn": "default", "args": ["4716-2210-5188-5662", {"provider": "JCB"}]}
+{"fn": "default", "args": ["4716989580001715211", {"provider": "JCB"}]}
+{"fn": "default", "args": ["4929 7226 5379 7141", {"provider": "JCB"}]}
+{"fn": "default", "args": ["5398228707871527", {"provider": "JCB"}]}
+{"fn": "default", "args": ["6234917882863855suffix", {"provider": "JCB"}]}
+{"fn": "default", "args": ["6283875070985593", {"provider": "JCB"}]}
+{"fn": "default", "args": ["6263892624162870", {"provider": "JCB"}]}
+{"fn": "default", "args": ["6234917882863855", {"provider": "JCB"}]}
+{"fn": "default", "args": ["6234698580215388", {"provider": "JCB"}]}
+{"fn": "default", "args": ["6226050967750613", {"provider": "JCB"}]}
+{"fn": "default", "args": ["6246281879460688", {"provider": "JCB"}]}
+{"fn": "default", "args": ["6765780016990268", {"provider": "JCB"}]}
+{"fn": "default", "args": ["8171999927660000", {"provider": "JCB"}]}
+{"fn": "default", "args": ["8171999900000000021", {"provider": "JCB"}]}
+{"fn": "default", "args": ["2222155765072228", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["2225855203075256", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["2718760626256570", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["2720428011723762", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["5398228707871527", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["foo", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["36050234196908", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["375556917985515", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["375556917985515999999993", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["4716461583322103", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["4716-2210-5188-5662", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["4716989580001715211", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["4929 7226 5379 7141", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["6234917882863855suffix", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["6283875070985593", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["6263892624162870", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["6234917882863855", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["6234698580215388", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["6226050967750613", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["6246281879460688", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["6765780016990268", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["8171999927660000", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["8171999900000000021", {"provider": "Mastercard"}]}
+{"fn": "default", "args": ["6226050967750613", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["6234917882863855", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["6234698580215388", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["6246281879460688", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["6263892624162870", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["6283875070985593", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["6765780016990268", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["8171999927660000", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["8171999900000000021", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["foo", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["2222155765072228", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["2225855203075256", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["2720428011723762", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["2718760626256570", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["36050234196908", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["375556917985515", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["375556917985515999999993", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["4716461583322103", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["4716-2210-5188-5662", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["4716989580001715211", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["4929 7226 5379 7141", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["5398228707871527", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["6234917882863855suffix", {"provider": "UnionPay"}]}
+{"fn": "default", "args": ["4716-2210-5188-5662", {"provider": "Visa"}]}
+{"fn": "default", "args": ["4716461583322103", {"provider": "Visa"}]}
+{"fn": "default", "args": ["4716989580001715211", {"provider": "Visa"}]}
+{"fn": "default", "args": ["4929 7226 5379 7141", {"provider": "Visa"}]}
+{"fn": "default", "args": ["foo", {"provider": "Visa"}]}
+{"fn": "default", "args": ["2222155765072228", {"provider": "Visa"}]}
+{"fn": "default", "args": ["2225855203075256", {"provider": "Visa"}]}
+{"fn": "default", "args": ["2720428011723762", {"provider": "Visa"}]}
+{"fn": "default", "args": ["2718760626256570", {"provider": "Visa"}]}
+{"fn": "default", "args": ["36050234196908", {"provider": "Visa"}]}
+{"fn": "default", "args": ["375556917985515", {"provider": "Visa"}]}
+{"fn": "default", "args": ["375556917985515999999993", {"provider": "Visa"}]}
+{"fn": "default", "args": ["5398228707871527", {"provider": "Visa"}]}
+{"fn": "default", "args": ["6234917882863855suffix", {"provider": "Visa"}]}
+{"fn": "default", "args": ["6283875070985593", {"provider": "Visa"}]}
+{"fn": "default", "args": ["6263892624162870", {"provider": "Visa"}]}
+{"fn": "default", "args": ["6234917882863855", {"provider": "Visa"}]}
+{"fn": "default", "args": ["6234698580215388", {"provider": "Visa"}]}
+{"fn": "default", "args": ["6226050967750613", {"provider": "Visa"}]}
+{"fn": "default", "args": ["6246281879460688", {"provider": "Visa"}]}
+{"fn": "default", "args": ["6765780016990268", {"provider": "Visa"}]}
+{"fn": "default", "args": ["8171999927660000", {"provider": "Visa"}]}
+{"fn": "default", "args": ["8171999900000000021", {"provider": "Visa"}]}
+{"fn": "default", "args": ["4111111111111111"]}
+{"fn": "default", "args": ["4111-1111-1111-1111", {"provider": "visa"}]}
+{"fn": "default", "args": ["378282246310005", {"provider": "AMEX"}]}
+{"fn": "default", "args": ["378282246310005", {"provider": "visa"}]}
+{"fn": "default", "args": ["5555555555554444"]}
+{"fn": "default", "args": ["6011111111111117"]}
+{"fn": "default", "args": ["3530111333300000"]}
+{"fn": "default", "args": ["6200000000000005"]}
+{"fn": "default", "args": ["30569309025904"]}
+{"fn": "default", "args": ["4111111111111111", {"provider": "nope"}]}
+{"fn": "default", "args": ["4111111111111111", null]}
+{"fn": "default", "args": ["2221000000000009"]}

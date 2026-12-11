@@ -1,0 +1,84 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isCreditCard.js"
+  ],
+  "target": "dest/lib_iscreditcard/lib_iscreditcard.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789- 4",
+                "max": 20
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "provider": {
+                  "oneof": [
+                    {
+                      "enum": [
+                        "amex",
+                        "dinersclub",
+                        "discover",
+                        "jcb",
+                        "mastercard",
+                        "unionpay",
+                        "visa",
+                        "VISA",
+                        "Amex",
+                        "foo",
+                        ""
+                      ]
+                    },
+                    "null",
+                    {
+                      "int": [
+                        0,
+                        2
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
