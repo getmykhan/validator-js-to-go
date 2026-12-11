@@ -1,4 +1,7 @@
-{"$chief": {"elapsed_ns": 165713, "source": "src/lib/equals.js", "source_sha256": "fa37a5bdd55f8fb3d629a24aca6c1ca8be69b21fe8b9725c990db97af9f56b60", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 226085, "source": "src/lib/equals.js", "source_sha256": "fa37a5bdd55f8fb3d629a24aca6c1ca8be69b21fe8b9725c990db97af9f56b60", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"call": {"args": ["abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", "abc"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["NS", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["k)$Vq", 1], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["", null], "fn": "default"}, "expect": {"ok": false}}

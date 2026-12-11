@@ -71,6 +71,10 @@ func arg(a []json.RawMessage, i int) any {
 	return jsValue(decode(a[i]))
 }
 
+// present reports whether the i-th argument was passed at all (JS undefined when it was not).
+// arg returns nil for both undefined and null; use present when the source tells them apart (default parameters, `=== undefined`).
+func present(a []json.RawMessage, i int) bool { return i < len(a) }
+
 // argStr decodes the i-th argument as a string; anything else raises TypeError, like assertString.
 func argStr(a []json.RawMessage, i int) string {
 	v := arg(a, i)
