@@ -1,0 +1,46 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isBase58.js"
+  ],
+  "target": "dest/lib_isbase58/lib_isbase58.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "1AHIJOlmz09",
+                "max": 14
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
