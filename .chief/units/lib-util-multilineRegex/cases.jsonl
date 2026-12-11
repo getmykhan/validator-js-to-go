@@ -1,0 +1,153 @@
+{"$chief": {"elapsed_ns": 514422, "source": "src/lib/util/multilineRegex.js", "source_sha256": "9644da939c65b5e82578c7c540f1d791572e8a304c7196f257ebf30393f28694", "version": 1}}
+{"call": {"args": [[".ba", "(|a"], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["|", "(b*", "ab*"], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b"], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[], "i"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["", "*(("], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", ")"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["+(|"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["*"], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["aa", "", "*."], "m"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["b)(", "b.("], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(b"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", ")"], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["+a", "b+)"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "b+", "*", "+"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[], "g"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["a", "(", "a).", "b"], "gi"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["|*("], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b*", ""], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["*|", "+"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["*.", "(", ".).", "."], "i"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", ".)|", ")+b"], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "", ")*", "a"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["+", "a.)", "", "+*."], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[""], "m"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [[""], ""], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["++", "a", ")", "a"], "i"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["+b(", "", "+(", ""], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["aab", "(", "", "))"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(|(", "))", "ab"], "i"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [[""], "i"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["+a.", "|"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[".."], "m"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [[], "m"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["", "a"], "gi"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [[], "gi"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [[], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["a", "+)*", "", ""], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b|*"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["+", "", ""], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["||)"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b(", "ab", "b)"], "gi"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["+", "(|b", "b", "ab"], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["*", "*.a", ""], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["."], "gi"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["(*|"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["bb", "", ""], ""], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["."], ""], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["", "", "b+|"], "g"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["*", ")", "a()", "|"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["+)", "*|*", "("], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["*bb"], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[")a*", "*", "(", ")"], "i"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["*+(", ".", "", "()*"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(.|"], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(", "."], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(", "+", "+(b"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[")", ")+", "||)", ""], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b+", ".+)", ""], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b(|"], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "a"], "i"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [[], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "**+", "*+*"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["a", "*)", ""], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(|"], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "b", ")(", "*)("], "i"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[")", "**|", "*+("], "i"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b", "(a"], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[".|b", "b", ""], "gi"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["|).", "", ")+b", ""], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["+|"], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b", "))", ")", "a|"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "", "", "|."], ""], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["+(", "b"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[".)", "b"], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "|)(", ""], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[], ""], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["", ".", ".", "b|)"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["|"], "g"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["", "", ""], "gi"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["+)", ".", "b)"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[""], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["ab|", "*(|", ".++", "+|"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "(a|", "", ""], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["."], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[""], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", ""], "m"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [[".b", "*", "a(", "+"], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["*+*", "))+", "+"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[".", "b"], "g"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["a"], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["a.", ""], ""], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [[".", ")"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["("], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["|", "++", "(+", "|"], "i"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["|", "", "+.", ""], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["||)", "("], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(a", "("], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["a)(", "(|", ""], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[")(|", "+*"], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[")|)", "b(", "**", "b+b"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "*", ")(", ""], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["bb", "*+"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["+"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(", "+*a", "*.", ")"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "*|", ""], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["||("], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b", "+b*", "a)|", "(|b"], "i"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[")", "", "("], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[".", "*b"], "gi"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["|*(", "", "|", ""], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(bb", "((*", "", "+"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "*+)"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["a", "|*+", ")"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "(b)", "+", "*(*"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(.)", ")a", "+(", "*."], "i"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["+"], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[".+a"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[".", ".)*", "", "a+"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["+", "*.)", "(|"], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["++"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "*", "|aa"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["|.a", "", "b*", "b"], ""], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["|a", "", "a|", "b"], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["*+", "", "|+a", "bb."], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["a+)", ")("], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[")"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b|*"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["*a", "*(", "+*)", "||"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "ab*"], "g"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [[")b", "|.*", "a"], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["++", "**"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["a", ".", "(.b", ""], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "", "", "|"], "gi"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["b("], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "bb(", "b)+"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["b"], "g"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["b+)", "+bb", "))+"], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(ba", ")"], "m"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [[")ba", "(.*", ""], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[")+)", "", "(", ".|"], "m"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(", "a.+", ")(", "b+b"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["(b*"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["..a", "bb", "."], "i"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["", "(*a", "", "a|+"], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", ""], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["", "b"], "g"], "fn": "default"}, "expect": {"ok": {}}}
+{"call": {"args": [["*("], "gg"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[".", "+).", ""], "z"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[")", "+", "b.a"], "gi"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [["*|+", "a|", ""], "g"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[")", "+)*", "b*|", ""], ""], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": [[""], "g"], "fn": "default"}, "expect": {"ok": {}}}

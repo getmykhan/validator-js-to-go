@@ -1,0 +1,13 @@
+{
+  "kind": "module",
+  "sources": ["src/lib/util/multilineRegex.js"],
+  "target": "dest/lib_util_multilineRegex/lib_util_multilineRegex.go",
+  "api": {
+    "default": {"args": [
+      {"list": {"str": {"chars": "ab()*+|.", "max": 3}}, "max": 4},
+      {"enum": ["", "i", "g", "m", "gi", "z", "gg"]}
+    ]}
+  },
+  "world": {},
+  "notes": ["from chief plan", "a RegExp answer travels as {} (its own enumerable keys), so success answers {}"]
+}
