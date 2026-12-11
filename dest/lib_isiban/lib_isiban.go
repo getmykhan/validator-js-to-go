@@ -53,7 +53,7 @@ var ibanRegexThroughCountryCode = []entry{
 	{"IE", jsre.New(`^(IE[0-9]{2})[A-Z]{4}\d{14}$`, "")},
 	{"IL", jsre.New(`^(IL[0-9]{2})\d{19}$`, "")},
 	{"IQ", jsre.New(`^(IQ[0-9]{2})[A-Z]{4}\d{15}$`, "")},
-	{"IR", jsre.New(`^(IR[0-9]{2})0\d{2}0\d{18}$`, "")},
+	{"IR", jsre.New(`^(IR[0-9]{2})\d{22}$`, "")},
 	{"IS", jsre.New(`^(IS[0-9]{2})\d{22}$`, "")},
 	{"IT", jsre.New(`^(IT[0-9]{2})[A-Z]{1}\d{10}[A-Z0-9]{12}$`, "")},
 	{"JO", jsre.New(`^(JO[0-9]{2})[A-Z]{4}\d{22}$`, "")},

@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1933662, "source": "src/lib/isIBAN.js", "source_sha256": "9c77ee7f009f10a37d6204498e379b91423de007515a4a5f5a21312ce99e030a", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/includesArray.js": "0511359ff41312fdccfeafbe3cac1541a9e52b72d8baa3b7d0a02823c3587059"}, "version": 1}}
+{"$chief": {"elapsed_ns": 2056791, "source": "src/lib/isIBAN.js", "source_sha256": "34bd8eb8cbe3f9b6d06c5a22a03ebd0c25c1a739bc41770d4846d6e55921fcac", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/includesArray.js": "0511359ff41312fdccfeafbe3cac1541a9e52b72d8baa3b7d0a02823c3587059"}, "version": 1}}
 {"call": {"args": ["SC52BAHL01031234567890123456USD"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["LC14BOSL123456789012345678901234"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["MT31MALT01100000000000000000123"], "fn": "default"}, "expect": {"ok": true}}
@@ -106,6 +106,8 @@
 {"call": {"args": ["FR1420041010050500013M02606"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["NO9386011117947"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["BE71096123456769"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["IR576406610070915600106898"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["IR580540105180021273113007"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\u00b2\u01302", {"blacklist": [], "whitelist": ["XX", "XX", "AL"]}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["D", null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [null, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
