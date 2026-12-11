@@ -1,0 +1,115 @@
+{"$chief": {"elapsed_ns": 644958, "source": "src/lib/isAfter.js", "source_sha256": "94627cce46f211fa8ceb729f9a37415453b77644386306d5c2e11d5e2682cea4", "upstream": {"src/lib/toDate.js": "442d3cee56a2d479909ae50fa28d624c5314d149832cfb07942ed9d6c732a3ff", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"call": {"args": ["2100-12-31"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1990-01-01"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-05", "2011-08-04"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2011-08-05", {"comparisonDate": "2011-08-04"}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [null, "2011-08-04T12:30:00+25:00"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"comparisonDate": "2011-08-04T12:30:00 Z"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04T12:30:00+02:00", "2011-08"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [1, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"comparisonDate": "2011-00-10"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"comparisonDate": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04T12:30:00+02:00", 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2100-12-31", "2011-08-04T12:30:00"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2011-08-04", {"comparisonDate": "+002011-08-04"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "2011-08-04T12:30:00-05:30"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["abc", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "-000001-01-01"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-05T12:00:00Z", "2011"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2011-08-04T12:30:00Z", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"comparisonDate": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1990-01-01", {"comparisonDate": "2100-12-31"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "xx"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["abc", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"comparisonDate": 1}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["abc", 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-04T12:30:00+02:00", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"comparisonDate": "+002011-08-04"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2100-12-31", {"comparisonDate": 1}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", {"comparisonDate": "2011-08-04T12:30:00"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"comparisonDate": 2}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1990-01-01", "2011-08-04T24:00:00Z"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2100-12-31", "+002011-08-04"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [0, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "xx"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"comparisonDate": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "2011-08-04T24:00:00Z"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04T12:30:00+02:00", "2100-12-31"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "2100-12-31"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04T12:30:00Z", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-05T12:00:00Z", {"comparisonDate": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-05T12:00:00Z", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"comparisonDate": "xx"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["abc", "2011-08-04T12:30:00.1234567Z"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-04T12:30:00Z", "2011-00-10"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"comparisonDate": 1}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1990-01-01", {"comparisonDate": "2011-00-10"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "+002011-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1990-01-01", 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"comparisonDate": "abc"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2100-12-31", {"comparisonDate": "2011-08-04T25:00:00Z"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2100-12-31", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-05T12:00:00Z", {"comparisonDate": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1990-01-01", {"comparisonDate": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"comparisonDate": "2011-08-04T25:00:00Z"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2100-12-31", ""], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1990-01-01", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"comparisonDate": 2}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04T12:30:00+02:00", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-04T12:30:00Z", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", {"comparisonDate": "2011-08-04T12:30:00Z"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"comparisonDate": "2011-08-04T12:30:00Z"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"comparisonDate": 0}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "abc"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-05T12:00:00Z", 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2100-12-31", {"comparisonDate": null}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1990-01-01", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["abc", "2011-08"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-05T12:00:00Z", "+002011-08-04"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [1, {"comparisonDate": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", "abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "2011-08-04T12:30:00Z"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["abc", {"comparisonDate": "2011-08-04T24:00:00Z"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-04", "2011-08-04T12:30:00.1234567Z"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"comparisonDate": 0}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["abc", "2011-08-04T12:30:00+25:00"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1990-01-01", {"comparisonDate": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["abc", "2011-08-04T25:00:00Z"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1990-01-01", "2011-08-04T12:30:00Z"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-04T12:30:00Z", {"comparisonDate": "2011-08-04T12:30:00Z"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"comparisonDate": "+002011-08-04"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "1990-01-01"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", {"comparisonDate": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-04T12:30:00Z", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", "2011-08-04T12:30:00+25:00"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "2011-08-04T25:00:00Z"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "2011-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1990-01-01", {"comparisonDate": 1}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", "-000001-01-01"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2011-08-04T12:30:00+02:00", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-04T12:30:00Z", {"comparisonDate": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "2011-08-04T12:30:00"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04T12:30:00Z", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"comparisonDate": "xx"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 1], "fn": "default"}, "expect": {"err": "TypeError"}}

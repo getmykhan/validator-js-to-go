@@ -1,0 +1,4 @@
+{"fn": "default", "args": ["2100-12-31"]}
+{"fn": "default", "args": ["1990-01-01"]}
+{"fn": "default", "args": ["2011-08-05", "2011-08-04"]}
+{"fn": "default", "args": ["2011-08-05", {"comparisonDate": "2011-08-04"}]}
