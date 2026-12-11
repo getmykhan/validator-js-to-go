@@ -1,0 +1,4 @@
+{"fn": "default", "args": ["abc", "a"]}
+{"fn": "default", "args": ["abc"]}
+{"fn": "default", "args": ["undefined and null", "null"]}
+{"fn": "default", "args": ["a1b2", "0-9"]}

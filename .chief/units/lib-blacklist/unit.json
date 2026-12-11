@@ -1,0 +1,78 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/blacklist.js"
+  ],
+  "target": "dest/lib_blacklist/lib_blacklist.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "abc012 x\n",
+                "max": 8
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "a-c0-9\\s^x",
+                "max": 4
+              }
+            },
+            {
+              "str": {
+                "chars": "ab",
+                "max": 2
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            },
+            {
+              "list": {
+                "str": {
+                  "chars": "ab",
+                  "max": 1
+                }
+              },
+              "max": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
