@@ -1,0 +1,107 @@
+{"fn": "default", "args": ["SC52BAHL01031234567890123456USD"]}
+{"fn": "default", "args": ["LC14BOSL123456789012345678901234"]}
+{"fn": "default", "args": ["MT31MALT01100000000000000000123"]}
+{"fn": "default", "args": ["SV43ACAT00000000000000123123"]}
+{"fn": "default", "args": ["EG800002000156789012345180002"]}
+{"fn": "default", "args": ["BE71 0961 2345 6769"]}
+{"fn": "default", "args": ["FR76 3000 6000 0112 3456 7890 189"]}
+{"fn": "default", "args": ["DE91 1000 0000 0123 4567 89"]}
+{"fn": "default", "args": ["GR96 0810 0010 0000 0123 4567 890"]}
+{"fn": "default", "args": ["RO09 BCYP 0000 0012 3456 7890"]}
+{"fn": "default", "args": ["SA44 2000 0001 2345 6789 1234"]}
+{"fn": "default", "args": ["ES79 2100 0813 6101 2345 6789"]}
+{"fn": "default", "args": ["CH56 0483 5012 3456 7800 9"]}
+{"fn": "default", "args": ["GB98 MIDL 0700 9312 3456 78"]}
+{"fn": "default", "args": ["IL170108000000012612345"]}
+{"fn": "default", "args": ["IT60X0542811101000000123456"]}
+{"fn": "default", "args": ["JO71CBJO0000000000001234567890"]}
+{"fn": "default", "args": ["TR320010009999901234567890"]}
+{"fn": "default", "args": ["BR1500000000000010932840814P2"]}
+{"fn": "default", "args": ["LB92000700000000123123456123"]}
+{"fn": "default", "args": ["IR200170000000339545727003"]}
+{"fn": "default", "args": ["MZ97123412341234123412341"]}
+{"fn": "default", "args": ["MA64011519000001205000534921"]}
+{"fn": "default", "args": ["VG96VPVG0000012345678901"]}
+{"fn": "default", "args": ["DZ580002100001113000000570"]}
+{"fn": "default", "args": ["IE29AIBK93115212345678"]}
+{"fn": "default", "args": ["PS92PALS000000000400123456702"]}
+{"fn": "default", "args": ["PS92PALS00000000040012345670O"]}
+{"fn": "default", "args": ["XX22YYY1234567890123"]}
+{"fn": "default", "args": ["FR14 2004 1010 0505 0001 3"]}
+{"fn": "default", "args": ["FR7630006000011234567890189@"]}
+{"fn": "default", "args": ["FR7630006000011234567890189😅"]}
+{"fn": "default", "args": ["FR763000600001123456!!🤨7890189@"]}
+{"fn": "default", "args": ["VG46H07Y0223060094359858"]}
+{"fn": "default", "args": ["IE95TE8270900834048660"]}
+{"fn": "default", "args": ["PS072435171802145240705922007"]}
+{"fn": "default", "args": ["DK5000400440116243", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["GB29NWBK60161331926819", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["BE71 0961 2345 6769", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["FR76 3000 6000 0112 3456 7890 189", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["DE91 1000 0000 0123 4567 89", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["GR96 0810 0010 0000 0123 4567 890", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["RO09 BCYP 0000 0012 3456 7890", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["SA44 2000 0001 2345 6789 1234", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["ES79 2100 0813 6101 2345 6789", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["XX22YYY1234567890123", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["FR14 2004 1010 0505 0001 3", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["FR7630006000011234567890189@", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["FR7630006000011234567890189😅", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["FR763000600001123456!!🤨7890189@", {"whitelist": ["DK", "GB"]}]}
+{"fn": "default", "args": ["DK5000400440116243", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["GB29NWBK60161331926819", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["BE71 0961 2345 6769", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["FR76 3000 6000 0112 3456 7890 189", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["DE91 1000 0000 0123 4567 89", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["GR96 0810 0010 0000 0123 4567 890", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["RO09 BCYP 0000 0012 3456 7890", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["SA44 2000 0001 2345 6789 1234", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["ES79 2100 0813 6101 2345 6789", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["XX22YYY1234567890123", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["FR14 2004 1010 0505 0001 3", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["FR7630006000011234567890189@", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["FR7630006000011234567890189😅", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["FR763000600001123456!!🤨7890189@", {"whitelist": ["XX", "AA"]}]}
+{"fn": "default", "args": ["SC52BAHL01031234567890123456USD", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["LC14BOSL123456789012345678901234", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["MT31MALT01100000000000000000123", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["SV43ACAT00000000000000123123", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["EG800002000156789012345180002", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["BE71 0961 2345 6769", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["FR76 3000 6000 0112 3456 7890 189", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["DE91 1000 0000 0123 4567 89", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["GR96 0810 0010 0000 0123 4567 890", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["RO09 BCYP 0000 0012 3456 7890", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["SA44 2000 0001 2345 6789 1234", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["ES79 2100 0813 6101 2345 6789", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["CH56 0483 5012 3456 7800 9", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["GB98 MIDL 0700 9312 3456 78", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["IL170108000000012612345", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["JO71CBJO0000000000001234567890", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["TR320010009999901234567890", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["BR1500000000000010932840814P2", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["LB92000700000000123123456123", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["IR200170000000339545727003", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["MZ97123412341234123412341", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["XX22YYY1234567890123", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["FR14 2004 1010 0505 0001 3", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["FR7630006000011234567890189@", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["FR7630006000011234567890189😅", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["FR763000600001123456!!🤨7890189@", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["IT60X0542811101000000123456", {"blacklist": ["IT"]}]}
+{"fn": "default", "args": ["GB82 WEST 1234 5698 7654 32"]}
+{"fn": "default", "args": ["GB82-WEST-1234-5698-7654-32"]}
+{"fn": "default", "args": ["gb82west12345698765432"]}
+{"fn": "default", "args": ["GB82WEST12345698765433"]}
+{"fn": "default", "args": ["DE89370400440532013000", {"whitelist": ["DE", "FR"]}]}
+{"fn": "default", "args": ["DE89370400440532013000", {"whitelist": ["FR"]}]}
+{"fn": "default", "args": ["DE89370400440532013000", {"whitelist": ["XX"]}]}
+{"fn": "default", "args": ["DE89370400440532013000", {"blacklist": ["DE"]}]}
+{"fn": "default", "args": ["DE89370400440532013000", {"blacklist": ["FR"]}]}
+{"fn": "default", "args": ["DE89370400440532013000", {"whitelist": "DE"}]}
+{"fn": "default", "args": ["DE89370400440532013000", {"blacklist": "DE"}]}
+{"fn": "default", "args": ["DE89370400440532013000", null]}
+{"fn": "default", "args": ["X"]}
+{"fn": "default", "args": ["FR1420041010050500013M02606"]}
+{"fn": "default", "args": ["NO9386011117947"]}
+{"fn": "default", "args": ["BE71096123456769"]}

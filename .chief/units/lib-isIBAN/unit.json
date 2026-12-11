@@ -1,0 +1,148 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isIBAN.js"
+  ],
+  "target": "dest/lib_isiban/lib_isiban.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "ABDEFGHIJLNRSTUZ0123456789 -",
+                "max": 26
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "whitelist": {
+                  "list": {
+                    "enum": [
+                      "AD",
+                      "AE",
+                      "AL",
+                      "AT",
+                      "AZ",
+                      "BA",
+                      "BE",
+                      "BG",
+                      "BH",
+                      "BR",
+                      "XX"
+                    ]
+                  },
+                  "max": 3
+                },
+                "blacklist": {
+                  "list": {
+                    "enum": [
+                      "AD",
+                      "AE",
+                      "AL",
+                      "AT",
+                      "AZ",
+                      "BA",
+                      "BE",
+                      "BG",
+                      "BH",
+                      "BR",
+                      "XX"
+                    ]
+                  },
+                  "max": 3
+                }
+              }
+            },
+            {
+              "record": {
+                "whitelist": {
+                  "list": {
+                    "enum": [
+                      "AD",
+                      "AE",
+                      "AL",
+                      "AT",
+                      "AZ",
+                      "BA",
+                      "BE",
+                      "BG",
+                      "BH",
+                      "BR",
+                      "XX"
+                    ]
+                  },
+                  "max": 3
+                }
+              }
+            },
+            {
+              "record": {
+                "blacklist": {
+                  "list": {
+                    "enum": [
+                      "AD",
+                      "AE",
+                      "AL",
+                      "AT",
+                      "AZ",
+                      "BA",
+                      "BE",
+                      "BG",
+                      "BH",
+                      "BR",
+                      "XX"
+                    ]
+                  },
+                  "max": 3
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            {
+              "record": {
+                "whitelist": {
+                  "enum": [
+                    "GB",
+                    5
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
