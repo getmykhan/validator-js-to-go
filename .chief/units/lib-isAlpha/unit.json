@@ -1,0 +1,121 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isAlpha.js"
+  ],
+  "target": "dest/lib_isalpha/lib_isalpha.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "abcXYZ019 -_.\u00e9\u00df\u0430\u0e01",
+                "max": 8
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "enum": [
+                "en-US",
+                "de-DE",
+                "ar",
+                "ru-RU",
+                "th-TH",
+                "xx-XX",
+                "en-GB",
+                "pl-Pl",
+                "fr-FR",
+                "ja-JP",
+                "fa-IR",
+                "hi-IN",
+                "ko-KR",
+                "sr-RS@latin"
+              ]
+            },
+            "null",
+            {
+              "int": [
+                0,
+                2
+              ]
+            },
+            {
+              "str": {
+                "chars": "ab-",
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "ignore": {
+                  "str": {
+                    "chars": "- s_.\\^]a",
+                    "max": 4
+                  }
+                }
+              }
+            },
+            {
+              "record": {
+                "ignore": {
+                  "int": [
+                    0,
+                    3
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "ignore": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            {
+              "record": {
+                "ignore": {
+                  "const": ""
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

@@ -1,0 +1,13 @@
+{"fn": "default", "args": ["abc"]}
+{"fn": "default", "args": ["abc1"]}
+{"fn": "default", "args": ["a b-c", "en-US", {"ignore": " -"}]}
+{"fn": "default", "args": ["a b-c", "en-US", {"ignore": "s"}]}
+{"fn": "default", "args": ["ab c", "en-US", {"ignore": "s"}]}
+{"fn": "default", "args": ["éß", "de-DE"]}
+{"fn": "default", "args": ["اب", "ar"]}
+{"fn": "default", "args": ["abc", null]}
+{"fn": "default", "args": ["abc", "en-US", null]}
+{"fn": "default", "args": ["abc", "bogus"]}
+{"fn": "default", "args": ["abc", "en-US", {"ignore": 5}]}
+{"fn": "default", "args": ["ก ข", "th-TH"]}
+{"fn": "default", "args": ["ก ข", "th-TH"]}
