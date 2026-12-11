@@ -1,0 +1,120 @@
+{"fn": "default", "args": ["00:00"]}
+{"fn": "default", "args": ["23:59"]}
+{"fn": "default", "args": ["9:00"]}
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": [null]}
+{"fn": "default", "args": [0]}
+{"fn": "default", "args": ["07:00 PM"]}
+{"fn": "default", "args": ["23"]}
+{"fn": "default", "args": ["00:60"]}
+{"fn": "default", "args": ["00:"]}
+{"fn": "default", "args": ["01:0 "]}
+{"fn": "default", "args": ["001:01"]}
+{"fn": "default", "args": ["23:59:59", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["00:00:00", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["9:50:01", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": [null, {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": [23, {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["01:00:01 PM", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["13:00:", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["00", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["26", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["00;01", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["0 :09", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["59:59:59", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["24:00:00", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["00:59:60", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["99:99:99", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["009:50:01", {"hourFormat": "hour24", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["23:59:59", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["00:00:00", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["9:50:01", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["00:00", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["23:59", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["9:00", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": [null, {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": [23, {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["01:00:01 PM", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["13:00:", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["00", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["26", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["00;01", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["0 :09", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["59:59:59", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["24:00:00", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["00:59:60", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["99:99:99", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["009:50:01", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["12:59 PM", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["12:59 AM", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["01:00 PM", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["01:00 AM", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["7:00 AM", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": [null, {"hourFormat": "hour12"}]}
+{"fn": "default", "args": [0, {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["12:59 MM", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["12:59 MA", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["12:59 PA", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["12:59 A M", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["13:00 PM", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["23", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["00:60", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["00:", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["9:00", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["01:0 ", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["001:01", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["12:59:00 PM", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["12:59:00 A M", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["12:59:00 ", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["12:59:59 PM", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["2:34:45 AM", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["7:00:00 AM", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": [null, {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": [23, {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["01:00: 1 PM", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["13:00:", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["13:00:00 PM", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["00", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["26", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["00;01", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["0 :09", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["59:59:59", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["24:00:00", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["00:59:60", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["99:99:99", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["9:50:01", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["009:50:01", {"hourFormat": "hour12", "mode": "withSeconds"}]}
+{"fn": "default", "args": ["12:59:59 PM", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["2:34:45 AM", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["7:00:00 AM", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["12:59 PM", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["12:59 AM", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["01:00 PM", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["01:00 AM", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["7:00 AM", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": [null, {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": [23, {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["01:00: 1 PM", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["13:00:", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["00", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["26", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["00;01", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["0 :09", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["59:59:59", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["24:00:00", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["00:59:60", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["99:99:99", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["9:50:01", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["009:50:01", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["9:05"]}
+{"fn": "default", "args": ["23:59:59", {"mode": "withSeconds"}]}
+{"fn": "default", "args": ["11:59 PM", {"hourFormat": "hour12"}]}
+{"fn": "default", "args": ["12:00:00 AM", {"hourFormat": "hour12", "mode": "withOptionalSeconds"}]}
+{"fn": "default", "args": ["12:00", {"hourFormat": "hour48"}]}
+{"fn": "default", "args": ["12:00", {"mode": "none"}]}
+{"fn": "default", "args": ["12:00"]}

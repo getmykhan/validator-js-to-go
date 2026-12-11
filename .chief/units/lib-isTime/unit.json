@@ -1,0 +1,104 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isTime.js"
+  ],
+  "target": "dest/lib_istime/lib_istime.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "oneof": [
+                {
+                  "str": {
+                    "chars": "0123456789:AMP ",
+                    "max": 10
+                  }
+                },
+                {
+                  "str": {
+                    "chars": "ascii",
+                    "max": 6
+                  }
+                },
+                {
+                  "str": {
+                    "chars": "unicode",
+                    "max": 6
+                  }
+                },
+                "null",
+                {
+                  "int": [
+                    0,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "int": [
+                0,
+                3
+              ]
+            },
+            "null"
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "hourFormat": {
+                  "enum": [
+                    "hour24",
+                    "hour12",
+                    "x"
+                  ]
+                },
+                "mode": {
+                  "enum": [
+                    "default",
+                    "withSeconds",
+                    "withOptionalSeconds",
+                    "y"
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "mode": {
+                  "enum": [
+                    "withSeconds",
+                    "withOptionalSeconds"
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "hourFormat": {
+                  "enum": [
+                    "hour12",
+                    "hour24"
+                  ]
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
