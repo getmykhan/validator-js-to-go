@@ -253,3 +253,17 @@
 {"fn": "default", "args": ["/path", {"require_host": false}]}
 {"fn": "default", "args": ["http://", {"require_host": false}]}
 {"fn": "default", "args": ["http://example.com", null]}
+{"fn": "default", "args": ["example.com:8080"]}
+{"fn": "default", "args": ["example.com:8080/path"]}
+{"fn": "default", "args": ["example.com:8080", {"require_protocol": true}]}
+{"fn": "default", "args": ["localhost:3000", {"require_tld": false}]}
+{"fn": "default", "args": ["example.com:0"]}
+{"fn": "default", "args": ["example.com:99999"]}
+{"fn": "default", "args": ["example.com:80abc"]}
+{"fn": "default", "args": ["example.com:abc"]}
+{"fn": "default", "args": ["example.com:"]}
+{"fn": "default", "args": ["example.com:8080?q=1#h"]}
+{"fn": "default", "args": ["sub.example.com:443/a/b"]}
+{"fn": "default", "args": ["javascript:1alert()"]}
+{"fn": "default", "args": ["http:80", {"require_tld": false}]}
+{"fn": "default", "args": ["example.com:8080", {"protocols": ["ftp"]}]}

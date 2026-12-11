@@ -127,6 +127,11 @@ func IsURL(urlArg any, opts ...any) (bool, error) {
 					}
 					url = u
 				}
+			} else if afterColon != "" && afterColon[0] >= '0' && afterColon[0] <= '9' {
+				// hostname:port, not a protocol
+				if jsopt.Truthy(o["require_protocol"]) {
+					return false, nil
+				}
 			} else {
 				u, ok, err := cleanUp(m)
 				if err != nil || !ok {
