@@ -1,0 +1,14 @@
+{"fn": "default", "args": ["foo"]}
+{"fn": "default", "args": ["foo-bar"]}
+{"fn": "default", "args": ["foo_bar"]}
+{"fn": "default", "args": ["foo-bar-foo"]}
+{"fn": "default", "args": ["foo-bar_foo"]}
+{"fn": "default", "args": ["foo-bar_foo*75-b4r-**_foo"]}
+{"fn": "default", "args": ["foo-bar_foo*75-b4r-**_foo-&&"]}
+{"fn": "default", "args": ["not-----------slug"]}
+{"fn": "default", "args": ["@#_$@"]}
+{"fn": "default", "args": ["-not-slug"]}
+{"fn": "default", "args": ["not-slug-"]}
+{"fn": "default", "args": ["_not-slug"]}
+{"fn": "default", "args": ["not-slug_"]}
+{"fn": "default", "args": ["not slug"]}
