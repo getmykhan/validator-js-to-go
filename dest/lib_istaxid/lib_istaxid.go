@@ -269,12 +269,10 @@ func dkDkCheck(tin string) bool {
 			full = "19" + ys
 		}
 	default:
-		if year < 37 {
+		if year < 58 {
 			full = "20" + ys
-		} else if year > 58 {
-			full = "18" + ys
 		} else {
-			return false
+			full = "18" + ys
 		}
 	}
 	full = insertZero(full)
