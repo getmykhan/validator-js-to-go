@@ -1,0 +1,82 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isIP.js"
+  ],
+  "target": "dest/lib_isip/lib_isip.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789abcdefABCDEF.:%/",
+                "max": 20
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "version": {
+                  "enum": [
+                    4,
+                    6,
+                    "4",
+                    "6",
+                    0,
+                    "x",
+                    5,
+                    ""
+                  ]
+                }
+              }
+            },
+            {
+              "enum": [
+                4,
+                6,
+                "4",
+                "6",
+                0,
+                "x",
+                ""
+              ]
+            },
+            {
+              "record": {}
+            },
+            "null",
+            "bool"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
