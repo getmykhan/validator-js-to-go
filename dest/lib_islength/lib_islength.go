@@ -9,7 +9,7 @@ import (
 )
 
 // IsLength ports isLength(str, options) and the legacy isLength(str, min, max).
-// The length counts UTF-16 units, minus variation selectors FE0E/FE0F and one per surrogate pair.
+// The length counts UTF-16 units, minus one per surrogate pair and one per variation selector FE0E/FE0F that follows a non-selector unit.
 func IsLength(str any, opts ...any) (bool, error) {
 	if err := lib_util_assertString.AssertString(str); err != nil {
 		return false, err
@@ -37,10 +37,13 @@ func IsLength(str any, opts ...any) (bool, error) {
 		max = jsopt.Get(opts, 1)
 	}
 	n := jsval.Len(s)
+	prevPlain := false
 	for _, r := range s {
-		if r == 0xFE0F || r == 0xFE0E || r >= 0x10000 {
+		sel := r == 0xFE0F || r == 0xFE0E
+		if r >= 0x10000 || (sel && prevPlain) {
 			n--
 		}
+		prevPlain = !sel
 	}
 	f := float64(n)
 	inside := f >= jsval.ToNumber(min) && (max == jsval.Undef || f <= jsval.ToNumber(max))
