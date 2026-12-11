@@ -1,0 +1,66 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isIMEI.js"
+  ],
+  "target": "dest/lib_isimei/lib_isimei.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789-",
+                "max": 17
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "allow_hyphens": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            "bool",
+            {
+              "int": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
