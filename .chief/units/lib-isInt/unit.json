@@ -1,0 +1,154 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isInt.js"
+  ],
+  "target": "dest/lib_isint/lib_isint.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789-+",
+                "max": 7
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "min": {
+                  "oneof": [
+                    {
+                      "int": [
+                        -5,
+                        70000
+                      ]
+                    },
+                    "null",
+                    {
+                      "float": [
+                        -5,
+                        5
+                      ]
+                    }
+                  ]
+                },
+                "max": {
+                  "oneof": [
+                    {
+                      "int": [
+                        -5,
+                        70000
+                      ]
+                    },
+                    "null",
+                    {
+                      "float": [
+                        -5,
+                        5
+                      ]
+                    }
+                  ]
+                },
+                "lt": {
+                  "oneof": [
+                    {
+                      "int": [
+                        -5,
+                        70000
+                      ]
+                    },
+                    "null",
+                    {
+                      "float": [
+                        -5,
+                        5
+                      ]
+                    }
+                  ]
+                },
+                "gt": {
+                  "oneof": [
+                    {
+                      "int": [
+                        -5,
+                        70000
+                      ]
+                    },
+                    "null",
+                    {
+                      "float": [
+                        -5,
+                        5
+                      ]
+                    }
+                  ]
+                },
+                "allow_leading_zeroes": "bool"
+              }
+            },
+            {
+              "record": {
+                "min": {
+                  "int": [
+                    -10,
+                    100
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "max": {
+                  "int": [
+                    -10,
+                    100
+                  ]
+                },
+                "gt": {
+                  "int": [
+                    -10,
+                    10
+                  ]
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            "bool"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
