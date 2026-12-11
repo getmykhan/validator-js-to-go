@@ -1,0 +1,223 @@
+{"fn": "default", "args": ["foo@bar.com"]}
+{"fn": "default", "args": ["x@x.au"]}
+{"fn": "default", "args": ["foo@bar.com.au"]}
+{"fn": "default", "args": ["foo+bar@bar.com"]}
+{"fn": "default", "args": ["hans.m端ller@test.com"]}
+{"fn": "default", "args": ["hans@m端ller.com"]}
+{"fn": "default", "args": ["test|123@m端ller.com"]}
+{"fn": "default", "args": ["test123+ext@gmail.com"]}
+{"fn": "default", "args": ["some.name.midd.leNa.me.and.locality+extension@GoogleMail.com"]}
+{"fn": "default", "args": ["\"foobar\"@example.com"]}
+{"fn": "default", "args": ["\"  foo  m端ller \"@example.com"]}
+{"fn": "default", "args": ["\"foo\\@bar\"@example.com"]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com"]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@gmail.com"]}
+{"fn": "default", "args": ["test@gmail.com"]}
+{"fn": "default", "args": ["test.1@gmail.com"]}
+{"fn": "default", "args": ["test@1337.com"]}
+{"fn": "default", "args": ["invalidemail@"]}
+{"fn": "default", "args": ["invalid.com"]}
+{"fn": "default", "args": ["@invalid.com"]}
+{"fn": "default", "args": ["foo@bar.com."]}
+{"fn": "default", "args": ["foo@_bar.com"]}
+{"fn": "default", "args": ["somename@ｇｍａｉｌ.com"]}
+{"fn": "default", "args": ["foo@bar.co.uk."]}
+{"fn": "default", "args": ["z@co.c"]}
+{"fn": "default", "args": ["ｇｍａｉｌｇｍａｉｌｇｍａｉｌｇｍａｉｌｇｍａｉｌ@gmail.com"]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com"]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com"]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com"]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com"]}
+{"fn": "default", "args": ["test1@invalid.co m"]}
+{"fn": "default", "args": ["test2@invalid.co m"]}
+{"fn": "default", "args": ["test3@invalid.co m"]}
+{"fn": "default", "args": ["test4@invalid.co m"]}
+{"fn": "default", "args": ["test5@invalid.co m"]}
+{"fn": "default", "args": ["test6@invalid.co m"]}
+{"fn": "default", "args": ["test7@invalid.co m"]}
+{"fn": "default", "args": ["test8@invalid.co m"]}
+{"fn": "default", "args": ["test9@invalid.co m"]}
+{"fn": "default", "args": ["test10@invalid.co m"]}
+{"fn": "default", "args": ["test11@invalid.co m"]}
+{"fn": "default", "args": ["test12@invalid.co　m"]}
+{"fn": "default", "args": ["test13@invalid.co　m"]}
+{"fn": "default", "args": ["multiple..dots@stillinvalid.com"]}
+{"fn": "default", "args": ["test123+invalid! sub_address@gmail.com"]}
+{"fn": "default", "args": ["gmail...ignores...dots...@gmail.com"]}
+{"fn": "default", "args": ["ends.with.dot.@gmail.com"]}
+{"fn": "default", "args": ["multiple..dots@gmail.com"]}
+{"fn": "default", "args": ["wrong()[]\",:;<>@@gmail.com"]}
+{"fn": "default", "args": ["\"wrong()[]\",:;<>@@gmail.com"]}
+{"fn": "default", "args": ["username@domain.com�"]}
+{"fn": "default", "args": ["username@domain.com©"]}
+{"fn": "default", "args": ["nbsp test@test.com"]}
+{"fn": "default", "args": ["nbsp_test@te st.com"]}
+{"fn": "default", "args": ["nbsp_test@test.co m"]}
+{"fn": "default", "args": ["\"foobar@gmail.com"]}
+{"fn": "default", "args": ["\"foo\"bar@gmail.com"]}
+{"fn": "default", "args": ["foo\"bar\"@gmail.com"]}
+{"fn": "default", "args": ["foobar@gmail.com", {"domain_specific_validation": true}]}
+{"fn": "default", "args": ["foo.bar@gmail.com", {"domain_specific_validation": true}]}
+{"fn": "default", "args": ["foo.bar@googlemail.com", {"domain_specific_validation": true}]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@gmail.com", {"domain_specific_validation": true}]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@gmail.com", {"domain_specific_validation": true}]}
+{"fn": "default", "args": ["test@gmail.com", {"domain_specific_validation": true}]}
+{"fn": "default", "args": ["test.1@gmail.com", {"domain_specific_validation": true}]}
+{"fn": "default", "args": [".foobar@gmail.com", {"domain_specific_validation": true}]}
+{"fn": "default", "args": ["foobar@my_sarisari_store.typepad.com", {"allow_underscores": true}]}
+{"fn": "default", "args": ["foo@bar.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["x@x.au", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["foo@bar.com.au", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["foo+bar@bar.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["hans@m端ller.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["test|123@m端ller.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["test123+ext@gmail.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["some.name.midd.leNa.me+extension@GoogleMail.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["\"foobar\"@example.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["\"foo\\@bar\"@example.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["\"  foo  bar  \"@example.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["invalidemail@", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["invalid.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["@invalid.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["foo@bar.com.", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["foo@bar.co.uk.", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["somename@ｇｍａｉｌ.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["hans.m端ller@test.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["z@co.c", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["tüst@invalid.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["nbsp test@test.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["foo@bar.com", {"allow_display_name": true}]}
+{"fn": "default", "args": ["x@x.au", {"allow_display_name": true}]}
+{"fn": "default", "args": ["foo@bar.com.au", {"allow_display_name": true}]}
+{"fn": "default", "args": ["foo+bar@bar.com", {"allow_display_name": true}]}
+{"fn": "default", "args": ["hans.m端ller@test.com", {"allow_display_name": true}]}
+{"fn": "default", "args": ["hans@m端ller.com", {"allow_display_name": true}]}
+{"fn": "default", "args": ["test|123@m端ller.com", {"allow_display_name": true}]}
+{"fn": "default", "args": ["test123+ext@gmail.com", {"allow_display_name": true}]}
+{"fn": "default", "args": ["some.name.midd.leNa.me+extension@GoogleMail.com", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@bar.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <x@x.au>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@bar.com.au>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo+bar@bar.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <hans.m端ller@test.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <hans@m端ller.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <test|123@m端ller.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <test123+ext@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["'Foo Bar, Esq'<foo@bar.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <some.name.midd.leNa.me+extension@GoogleMail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Middle Name <some.name.midd.leNa.me+extension@GoogleMail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Name <some.name.midd.leNa.me+extension@GoogleMail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Name<some.name.midd.leNa.me+extension@GoogleMail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Name🍓With🍑Emoji🚴‍♀️🏆<test@aftership.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["🍇🍗🍑<only_emoji@aftership.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["\"<displayNameInBrackets>\"<jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["\"\\\"quotes\\\"\"<jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["\"name;\"<jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["\"name;\" <jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["invalidemail@", {"allow_display_name": true}]}
+{"fn": "default", "args": ["invalid.com", {"allow_display_name": true}]}
+{"fn": "default", "args": ["@invalid.com", {"allow_display_name": true}]}
+{"fn": "default", "args": ["foo@bar.com.", {"allow_display_name": true}]}
+{"fn": "default", "args": ["foo@bar.co.uk.", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <invalidemail@>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <invalid.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <@invalid.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@bar.com.>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@bar.co.uk.>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name foo@bar.co.uk.>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@bar.co.uk.", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name < foo@bar.co.uk >", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Name foo@bar.co.uk", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <some..name@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name<emoji_in_address🍈@aftership.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["invisibleCharacter\u001f<jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["<displayNameInBrackets><jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["\\\"quotes\\\"<jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["\"\"quotes\"\"<jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["name;<jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["    <jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["\"    \"<jh@gmail.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@bar.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <x@x.au>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@bar.com.au>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo+bar@bar.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <hans.m端ller@test.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <hans@m端ller.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <test|123@m端ller.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <test123+ext@gmail.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <some.name.midd.leNa.me+extension@GoogleMail.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Middle Name <some.name.midd.leNa.me+extension@GoogleMail.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Name <some.name.midd.leNa.me+extension@GoogleMail.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Name<some.name.midd.leNa.me+extension@GoogleMail.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["some.name.midd.leNa.me+extension@GoogleMail.com", {"require_display_name": true}]}
+{"fn": "default", "args": ["foo@bar.com", {"require_display_name": true}]}
+{"fn": "default", "args": ["x@x.au", {"require_display_name": true}]}
+{"fn": "default", "args": ["foo@bar.com.au", {"require_display_name": true}]}
+{"fn": "default", "args": ["foo+bar@bar.com", {"require_display_name": true}]}
+{"fn": "default", "args": ["hans.m端ller@test.com", {"require_display_name": true}]}
+{"fn": "default", "args": ["hans@m端ller.com", {"require_display_name": true}]}
+{"fn": "default", "args": ["test|123@m端ller.com", {"require_display_name": true}]}
+{"fn": "default", "args": ["test123+ext@gmail.com", {"require_display_name": true}]}
+{"fn": "default", "args": ["invalidemail@", {"require_display_name": true}]}
+{"fn": "default", "args": ["invalid.com", {"require_display_name": true}]}
+{"fn": "default", "args": ["@invalid.com", {"require_display_name": true}]}
+{"fn": "default", "args": ["foo@bar.com.", {"require_display_name": true}]}
+{"fn": "default", "args": ["foo@bar.co.uk.", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <invalidemail@>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <invalid.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <@invalid.com>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@bar.com.>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@bar.co.uk.>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name foo@bar.co.uk.>", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name <foo@bar.co.uk.", {"require_display_name": true}]}
+{"fn": "default", "args": ["Some Name < foo@bar.co.uk >", {"require_display_name": true}]}
+{"fn": "default", "args": ["Name foo@bar.co.uk", {"require_display_name": true}]}
+{"fn": "default", "args": ["email@[123.123.123.123]", {"allow_ip_domain": true}]}
+{"fn": "default", "args": ["email@255.255.255.255", {"allow_ip_domain": true}]}
+{"fn": "default", "args": ["email@0.0.0.256", {"allow_ip_domain": true}]}
+{"fn": "default", "args": ["email@26.0.0.256", {"allow_ip_domain": true}]}
+{"fn": "default", "args": ["email@[266.266.266.266]", {"allow_ip_domain": true}]}
+{"fn": "default", "args": ["emil@gmail.com", {"blacklisted_chars": "abc\""}]}
+{"fn": "default", "args": ["email@gmail.com", {"blacklisted_chars": "abc\""}]}
+{"fn": "default", "args": ["\"foobr\"@example.com", {"blacklisted_chars": "abc\""}]}
+{"fn": "default", "args": ["\" foo m端ller \"@example.com", {"blacklisted_chars": "abc\""}]}
+{"fn": "default", "args": ["\"foo@br\"@example.com", {"blacklisted_chars": "abc\""}]}
+{"fn": "default", "args": ["Deleted-user-id-19430-Team-5051deleted-user-id-19430-team-5051XXXXXX@example.com", {"ignore_max_length": false}]}
+{"fn": "default", "args": ["Deleted-user-id-19430-Team-5051deleted-user-id-19430-team-5051XXXXXX@example.com", {"ignore_max_length": true}]}
+{"fn": "default", "args": ["Deleted-user-id-19430-Team-5051deleted-user-id-19430-team-5051XXXXXX@Deleted-user-id-19430-Team-5051deleted-user-id-19430-team-5051XXXXXX.com", {"ignore_max_length": true}]}
+{"fn": "default", "args": ["email@foo.gmail.com", {"host_blacklist": ["gmail.com", "foo.bar.com"]}]}
+{"fn": "default", "args": ["foo+bar@gmail.com", {"host_blacklist": ["gmail.com", "foo.bar.com"]}]}
+{"fn": "default", "args": ["email@foo.bar.com", {"host_blacklist": ["gmail.com", "foo.bar.com"]}]}
+{"fn": "default", "args": ["email@gmail.com", {"host_whitelist": ["gmail.com", "foo.bar.com"]}]}
+{"fn": "default", "args": ["test@foo.bar.com", {"host_whitelist": ["gmail.com", "foo.bar.com"]}]}
+{"fn": "default", "args": ["foo+bar@test.com", {"host_whitelist": ["gmail.com", "foo.bar.com"]}]}
+{"fn": "default", "args": ["email@foo.com", {"host_whitelist": ["gmail.com", "foo.bar.com"]}]}
+{"fn": "default", "args": ["email@bar.com", {"host_whitelist": ["gmail.com", "foo.bar.com"]}]}
+{"fn": "default", "args": ["Foo Bar <foo@bar.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Foo Bar <foo@bar.com>"]}
+{"fn": "default", "args": ["\"Foo, Bar\" <foo@bar.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["\"Foo\\\"Bar\" <foo@bar.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["Foo.Bar <foo@bar.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["\"foo bar\"@example.com"]}
+{"fn": "default", "args": ["\"\"@example.com"]}
+{"fn": "default", "args": ["\"@example.com"]}
+{"fn": "default", "args": ["foo@[192.168.0.1]", {"allow_ip_domain": true}]}
+{"fn": "default", "args": ["foo@[]", {"allow_ip_domain": true}]}
+{"fn": "default", "args": ["foo@192.168.0.1", {"allow_ip_domain": true}]}
+{"fn": "default", "args": ["hans@müller.com"]}
+{"fn": "default", "args": ["hans.müller@test.com", {"allow_utf8_local_part": false}]}
+{"fn": "default", "args": ["test.test+x@gmail.com", {"domain_specific_validation": true}]}
+{"fn": "default", "args": ["a.b.c.d.e.f@gmail.com", {"domain_specific_validation": true}]}
+{"fn": "default", "args": ["foo@bar.com", {"host_blacklist": ["bar.com"]}]}
+{"fn": "default", "args": ["foo@bar.com", {"host_whitelist": ["baz.com"]}]}
+{"fn": "default", "args": ["foo@bar.com", {"host_whitelist": ["bar.com"]}]}
+{"fn": "default", "args": ["foo@bar.com", {"blacklisted_chars": "o"}]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bar.com"]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bar.com", {"ignore_max_length": true}]}
+{"fn": "default", "args": ["foo@bar"]}
+{"fn": "default", "args": ["foo@bar", {"require_tld": false}]}
+{"fn": "default", "args": ["foo_bar@ba_r.com", {"allow_underscores": true}]}
+{"fn": "default", "args": ["foo@bar.com\n"]}
+{"fn": "default", "args": ["foo@bar.com", {"host_blacklist": null}]}
+{"fn": "default", "args": ["foo@bar.com", {"host_whitelist": null}]}
