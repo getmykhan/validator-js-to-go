@@ -1,0 +1,12 @@
+{
+  "kind": "module",
+  "sources": ["src/lib/util/toString.js"],
+  "target": "dest/lib_util_toString/lib_util_toString.go",
+  "api": {
+    "default": {"args": [
+      {"oneof": ["null", "bool", {"int": [-2, 200]}, {"float": [-1000, 1000]}, {"float": [-1e25, 1e25]}, {"float": [-0.0001, 0.0001]}, {"str": {"chars": "ascii", "max": 4}}, {"list": {"oneof": ["null", {"int": [0, 3]}, {"str": {"chars": "ab", "max": 2}}, {"list": {"int": [0, 2]}, "max": 2}]}, "max": 3}, {"record": {"a": {"int": [0, 2]}}}]}
+    ]}
+  },
+  "world": {},
+  "notes": ["from chief plan"]
+}
