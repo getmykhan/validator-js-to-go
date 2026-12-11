@@ -1,0 +1,216 @@
+{"fn": "default", "args": ["123"]}
+{"fn": "default", "args": ["00123"]}
+{"fn": "default", "args": ["-00123"]}
+{"fn": "default", "args": ["0"]}
+{"fn": "default", "args": ["-0"]}
+{"fn": "default", "args": ["+123"]}
+{"fn": "default", "args": ["0.01"]}
+{"fn": "default", "args": [".1"]}
+{"fn": "default", "args": ["1.0"]}
+{"fn": "default", "args": ["-.25"]}
+{"fn": "default", "args": ["0.0000000000001"]}
+{"fn": "default", "args": ["0,01"]}
+{"fn": "default", "args": [",1"]}
+{"fn": "default", "args": ["1,0"]}
+{"fn": "default", "args": ["-,25"]}
+{"fn": "default", "args": ["0,0000000000001"]}
+{"fn": "default", "args": ["0٫01"]}
+{"fn": "default", "args": ["٫1"]}
+{"fn": "default", "args": ["1٫0"]}
+{"fn": "default", "args": ["-٫25"]}
+{"fn": "default", "args": ["0٫0000000000001"]}
+{"fn": "default", "args": ["...."]}
+{"fn": "default", "args": [" "]}
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": ["-"]}
+{"fn": "default", "args": ["+"]}
+{"fn": "default", "args": ["."]}
+{"fn": "default", "args": ["0.1a"]}
+{"fn": "default", "args": ["a"]}
+{"fn": "default", "args": ["\n"]}
+{"fn": "default", "args": ["123", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["00123", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["-00123", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["0", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["-0", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["+123", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["0.01", {"locale": "en-AU"}]}
+{"fn": "default", "args": [".1", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["1.0", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["-.25", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["0.0000000000001", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["0,01", {"locale": "en-AU"}]}
+{"fn": "default", "args": [",1", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["1,0", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["-,25", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["0,0000000000001", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["0٫01", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["٫1", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["1٫0", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["-٫25", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["0٫0000000000001", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["....", {"locale": "en-AU"}]}
+{"fn": "default", "args": [" ", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["-", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["+", {"locale": "en-AU"}]}
+{"fn": "default", "args": [".", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["0.1a", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["a", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["\n", {"locale": "en-AU"}]}
+{"fn": "default", "args": ["123", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["00123", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["-00123", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["0", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["-0", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["+123", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["0,01", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": [",1", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["1,0", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["-,25", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["0,0000000000001", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["0.0000000000001", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["0.01", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": [".1", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["1.0", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["-.25", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["0٫01", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["٫1", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["1٫0", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["-٫25", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["0٫0000000000001", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["....", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": [" ", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["-", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["+", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": [".", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["0.1a", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["a", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["\n", {"locale": ["bg-BG"]}]}
+{"fn": "default", "args": ["123", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["00123", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["-00123", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["0", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["-0", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["+123", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["0,01", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": [",1", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["1,0", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["-,25", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["0,0000000000001", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["0.0000000000001", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["0.01", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": [".1", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["1.0", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["-.25", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["0٫01", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["٫1", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["1٫0", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["-٫25", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["0٫0000000000001", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["....", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": [" ", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["-", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["+", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": [".", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["0.1a", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["a", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["\n", {"locale": ["cs-CZ"]}]}
+{"fn": "default", "args": ["123", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["00123", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["-00123", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["0", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["-0", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["+123", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["0٫01", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["٫1", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["1٫0", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["-٫25", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["0٫0000000000001", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["0,0000000000001", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["0,01", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": [",1", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["1,0", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["-,25", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["0.0000000000001", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["0.01", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": [".1", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["1.0", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["-.25", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["....", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": [" ", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["-", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["+", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": [".", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["0.1a", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["a", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["\n", {"locale": ["ar-JO"]}]}
+{"fn": "default", "args": ["0.01", {"locale": ["ar-EG"]}]}
+{"fn": "default", "args": ["0,01", {"locale": ["ar-EG"]}]}
+{"fn": "default", "args": ["0,01", {"locale": ["en-ZM"]}]}
+{"fn": "default", "args": ["0.01", {"locale": ["en-ZM"]}]}
+{"fn": "default", "args": ["0.01", {"force_decimal": true}]}
+{"fn": "default", "args": [".1", {"force_decimal": true}]}
+{"fn": "default", "args": ["1.0", {"force_decimal": true}]}
+{"fn": "default", "args": ["-.25", {"force_decimal": true}]}
+{"fn": "default", "args": ["0.0000000000001", {"force_decimal": true}]}
+{"fn": "default", "args": ["-0", {"force_decimal": true}]}
+{"fn": "default", "args": ["123", {"force_decimal": true}]}
+{"fn": "default", "args": ["00123", {"force_decimal": true}]}
+{"fn": "default", "args": ["-00123", {"force_decimal": true}]}
+{"fn": "default", "args": ["0", {"force_decimal": true}]}
+{"fn": "default", "args": ["+123", {"force_decimal": true}]}
+{"fn": "default", "args": ["0,0000000000001", {"force_decimal": true}]}
+{"fn": "default", "args": ["0,01", {"force_decimal": true}]}
+{"fn": "default", "args": [",1", {"force_decimal": true}]}
+{"fn": "default", "args": ["1,0", {"force_decimal": true}]}
+{"fn": "default", "args": ["-,25", {"force_decimal": true}]}
+{"fn": "default", "args": ["....", {"force_decimal": true}]}
+{"fn": "default", "args": [" ", {"force_decimal": true}]}
+{"fn": "default", "args": ["", {"force_decimal": true}]}
+{"fn": "default", "args": ["-", {"force_decimal": true}]}
+{"fn": "default", "args": ["+", {"force_decimal": true}]}
+{"fn": "default", "args": [".", {"force_decimal": true}]}
+{"fn": "default", "args": ["0.1a", {"force_decimal": true}]}
+{"fn": "default", "args": ["a", {"force_decimal": true}]}
+{"fn": "default", "args": ["\n", {"force_decimal": true}]}
+{"fn": "default", "args": ["123", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["00123", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["-00123", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["0", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["-0", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["+123", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["0.01", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["1.043", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": [".15", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["-.255", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["0.0000000000001", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["0.0", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": [".1", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["1.0", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["-.2564", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["٫1", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["1٫0", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["-٫25", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["0٫0000000000001", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["....", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": [" ", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["-", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["+", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": [".", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["0.1a", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["a", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["\n", {"decimal_digits": "2,3"}]}
+{"fn": "default", "args": ["123", {"locale": ["is-NOT"]}]}
+{"fn": "default", "args": ["0.01", {"locale": ["is-NOT"]}]}
+{"fn": "default", "args": ["0,01", {"locale": ["is-NOT"]}]}
+{"fn": "default", "args": ["1.5"]}
+{"fn": "default", "args": ["1,5", {"locale": "de-DE"}]}
+{"fn": "default", "args": ["1.50", {"decimal_digits": "2", "force_decimal": true}]}
+{"fn": "default", "args": ["15", {"force_decimal": true}]}
+{"fn": "default", "args": ["1.5", {"locale": "nope"}]}
+{"fn": "default", "args": [" - "]}

@@ -1,0 +1,94 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isDecimal.js"
+  ],
+  "target": "dest/lib_isdecimal/lib_isdecimal.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789.,+- ",
+                "max": 7
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "force_decimal": "bool",
+                "decimal_digits": {
+                  "enum": [
+                    "1,",
+                    "2",
+                    "1,3",
+                    "0,2",
+                    "3",
+                    2
+                  ]
+                },
+                "locale": {
+                  "enum": [
+                    "en-US",
+                    "de-DE",
+                    "ar",
+                    "xx-XX",
+                    "ar-EG"
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "force_decimal": "bool"
+              }
+            },
+            {
+              "record": {
+                "locale": {
+                  "enum": [
+                    "en-US",
+                    "fr-FR",
+                    "xx-XX"
+                  ]
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
