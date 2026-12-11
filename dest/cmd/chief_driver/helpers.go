@@ -9,6 +9,7 @@ import (
 	"strconv"
 
 	"validator/jserr"
+	"validator/jsval"
 )
 
 // maxSafe is the largest integer JSON consumers read exactly; beyond it an int travels as {"$int": "..."}.
@@ -78,6 +79,23 @@ func first(a []json.RawMessage) any { return arg(a, 0) }
 func rest(a []json.RawMessage) []any {
 	out := []any{}
 	for i := 1; i < len(a); i++ {
+		out = append(out, arg(a, i))
+	}
+	return out
+}
+
+// argU is arg, but a missing argument is jsval.Undef rather than nil.
+func argU(a []json.RawMessage, i int) any {
+	if i >= len(a) {
+		return jsval.Undef
+	}
+	return arg(a, i)
+}
+
+// restFrom returns the arguments from index i on, as passed.
+func restFrom(a []json.RawMessage, i int) []any {
+	out := []any{}
+	for ; i < len(a); i++ {
 		out = append(out, arg(a, i))
 	}
 	return out

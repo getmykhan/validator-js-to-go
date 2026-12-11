@@ -50,6 +50,29 @@ func New(pattern, flags string) *Re {
 	return &Re{regexp2.MustCompile(pattern, opts)}
 }
 
+// SyntaxError is a JS SyntaxError raised by an invalid dynamic pattern or flags.
+type SyntaxError struct{ Msg string }
+
+func (e SyntaxError) Error() string { return "SyntaxError: " + e.Msg }
+func (SyntaxError) Kind() string    { return "SyntaxError" }
+
+// Compile is new RegExp(pattern, flags): an invalid pattern or flag set raises SyntaxError.
+func Compile(pattern, flags string) (re *Re, err error) {
+	seen := map[rune]bool{}
+	for _, f := range flags {
+		if !strings.ContainsRune("dgimsuvy", f) || seen[f] {
+			return nil, SyntaxError{"Invalid flags"}
+		}
+		seen[f] = true
+	}
+	defer func() {
+		if r := recover(); r != nil {
+			re, err = nil, SyntaxError{"Invalid regular expression"}
+		}
+	}()
+	return New(pattern, flags), nil
+}
+
 // Units is s as UTF-16 code units, one per rune slot, so surrogates match like in JS.
 func Units(s string) []rune {
 	u := utf16.Encode([]rune(s))

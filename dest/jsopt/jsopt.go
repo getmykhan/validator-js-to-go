@@ -3,7 +3,10 @@
 // "not passed" (JS undefined) is an argument missing from the variadic tail.
 package jsopt
 
-import "validator/jserr"
+import (
+	"validator/jserr"
+	"validator/jsval"
+)
 
 // Arg returns the i-th optional argument and whether it was passed.
 func Arg(opts []any, i int) (any, bool) {
@@ -32,6 +35,9 @@ func Merge(opts []any, i int, defaults map[string]any) (map[string]any, error) {
 		return nil, nil
 	}
 	m, isMap := v.(map[string]any)
+	if _, isArr := v.([]any); isArr {
+		m, isMap = map[string]any{}, true
+	}
 	if !isMap {
 		if len(defaults) > 0 {
 			return nil, jserr.TypeError{Msg: "Cannot create property on primitive"}
@@ -49,6 +55,33 @@ func Merge(opts []any, i int, defaults map[string]any) (map[string]any, error) {
 	return out, nil
 }
 
+// Get returns the i-th optional argument, or jsval.Undef when it was not passed.
+func Get(opts []any, i int) any {
+	if i < len(opts) {
+		return opts[i]
+	}
+	return jsval.Undef
+}
+
+// Prop is v[key] for an options value: a map's key, or jsval.Undef for a missing key or a non-map.
+func Prop(v any, key string) any {
+	if m, ok := v.(map[string]any); ok {
+		if x, has := m[key]; has {
+			return x
+		}
+	}
+	return jsval.Undef
+}
+
+// IsObject is `typeof v === 'object'`: null, arrays and maps.
+func IsObject(v any) bool {
+	switch v.(type) {
+	case nil, []any, map[string]any:
+		return true
+	}
+	return false
+}
+
 // Truthy is JS truthiness of a value.
 func Truthy(v any) bool {
 	switch t := v.(type) {
@@ -61,7 +94,7 @@ func Truthy(v any) bool {
 	case string:
 		return t != ""
 	}
-	return true
+	return v != jsval.Undef
 }
 
 // Str reads m[key] as a string, reporting whether it is one.
