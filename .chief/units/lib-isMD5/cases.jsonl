@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 218833, "source": "src/lib/isMD5.js", "source_sha256": "fedb34eb99457985d1e2228e3714ca9a6ed7cd614b577f298de30d01d72151b3", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 284460, "source": "src/lib/isMD5.js", "source_sha256": "fedb34eb99457985d1e2228e3714ca9a6ed7cd614b577f298de30d01d72151b3", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["d94f3f016ae679c3008de268209132f2"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["751adbc511ccbe8edf23d486fa4581cd"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["88dae00e614d8f24cfd5a8b3f8002e93"], "fn": "default"}, "expect": {"ok": true}}
@@ -7,6 +7,8 @@
 {"call": {"args": ["q94375dj93458w34"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["39485729348"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["%&FHKJFvk"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0123456789abcdef0123456789abcdef\n"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0123456789abcdef0123456789abcdef\u2028"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u00b2\u01302"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["ff0a0a"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["u2hR[k"], "fn": "default"}, "expect": {"ok": false}}
