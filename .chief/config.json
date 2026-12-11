@@ -5,7 +5,11 @@
     "src"
   ],
   "exempt": {
-    "build-browser.js": "Rollup/Babel bundler script that builds the JS browser bundle (validator.js) from src/index.js; it only serves the JavaScript package and has no Go equivalent"
+    "build-browser.js": {
+      "why": "Rollup/Babel bundler script that builds the JS browser bundle (validator.js) from src/index.js; it only serves the JavaScript package and has no Go equivalent",
+      "approved_by": "dev",
+      "approved_on": "2026-12-11"
+    }
   },
   "people": {},
   "languages": {
