@@ -99,6 +99,15 @@ var ibanRegexThroughCountryCode = []entry{
 	{"XK", jsre.New(`^(XK[0-9]{2})\d{16}$`, "")},
 }
 
+// Locales lists the country codes the table holds, in table order.
+func Locales() []string {
+	out := make([]string, len(ibanRegexThroughCountryCode))
+	for i, e := range ibanRegexThroughCountryCode {
+		out[i] = e.key
+	}
+	return out
+}
+
 func lookup(code string) (*jsre.Re, bool) {
 	for _, e := range ibanRegexThroughCountryCode {
 		if e.key == code {
