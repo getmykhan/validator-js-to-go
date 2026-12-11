@@ -1,0 +1,27 @@
+{"$chief": {"elapsed_ns": 193625, "source": "src/lib/toDate.js", "source_sha256": "cb5f38f14372649d81b5df732b4812b6bb24882c43cba5a1d2d132ee858e634a", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"call": {"args": [null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04T12:30:00 Z"], "fn": "default"}, "expect": {"ok": null}}
+{"call": {"args": [1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04T12:30:00"], "fn": "default"}, "expect": {"ok": {"$time": "2011-08-04T12:30:00.000Z"}}}
+{"call": {"args": ["2011-00-10"], "fn": "default"}, "expect": {"ok": null}}
+{"call": {"args": [3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04T12:30:00+02:00"], "fn": "default"}, "expect": {"ok": {"$time": "2011-08-04T10:30:00.000Z"}}}
+{"call": {"args": ["2011-08-04T24:00:01Z"], "fn": "default"}, "expect": {"ok": null}}
+{"call": {"args": ["2011-08"], "fn": "default"}, "expect": {"ok": {"$time": "2011-08-01T00:00:00.000Z"}}}
+{"call": {"args": ["2011-08-04T24:00:00Z"], "fn": "default"}, "expect": {"ok": {"$time": "2011-08-05T00:00:00.000Z"}}}
+{"call": {"args": ["2011-08-04T12:30:00-05:30"], "fn": "default"}, "expect": {"ok": {"$time": "2011-08-04T18:00:00.000Z"}}}
+{"call": {"args": ["-000001-01-01"], "fn": "default"}, "expect": {"ok": {"$time": "-000001-01-01T00:00:00.000Z"}}}
+{"call": {"args": [2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2100-12-31"], "fn": "default"}, "expect": {"ok": {"$time": "2100-12-31T00:00:00.000Z"}}}
+{"call": {"args": ["2011-08-04T12:30:00Z"], "fn": "default"}, "expect": {"ok": {"$time": "2011-08-04T12:30:00.000Z"}}}
+{"call": {"args": ["2012-02-29"], "fn": "default"}, "expect": {"ok": {"$time": "2012-02-29T00:00:00.000Z"}}}
+{"call": {"args": ["2011-13-04"], "fn": "default"}, "expect": {"ok": null}}
+{"call": {"args": [""], "fn": "default"}, "expect": {"ok": null}}
+{"call": {"args": ["+002011-08-04"], "fn": "default"}, "expect": {"ok": {"$time": "2011-08-04T00:00:00.000Z"}}}
+{"call": {"args": ["2011"], "fn": "default"}, "expect": {"ok": {"$time": "2011-01-01T00:00:00.000Z"}}}
+{"call": {"args": ["2011-08-04T12:30:00+25:00"], "fn": "default"}, "expect": {"ok": null}}
+{"call": {"args": ["2011-08-04T25:00:00Z"], "fn": "default"}, "expect": {"ok": null}}
+{"call": {"args": ["2011-08-04T12:30:00.1234567Z"], "fn": "default"}, "expect": {"ok": {"$time": "2011-08-04T12:30:00.123Z"}}}
+{"call": {"args": ["1990-01-01"], "fn": "default"}, "expect": {"ok": {"$time": "1990-01-01T00:00:00.000Z"}}}
+{"call": {"args": ["abc"], "fn": "default"}, "expect": {"ok": null}}
