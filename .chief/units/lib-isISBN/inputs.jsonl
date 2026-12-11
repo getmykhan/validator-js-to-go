@@ -1,0 +1,100 @@
+{"fn": "default", "args": ["3836221195", {"version": 10}]}
+{"fn": "default", "args": ["3-8362-2119-5", {"version": 10}]}
+{"fn": "default", "args": ["3 8362 2119 5", {"version": 10}]}
+{"fn": "default", "args": ["1617290858", {"version": 10}]}
+{"fn": "default", "args": ["1-61729-085-8", {"version": 10}]}
+{"fn": "default", "args": ["1 61729 085-8", {"version": 10}]}
+{"fn": "default", "args": ["0007269706", {"version": 10}]}
+{"fn": "default", "args": ["0-00-726970-6", {"version": 10}]}
+{"fn": "default", "args": ["0 00 726970 6", {"version": 10}]}
+{"fn": "default", "args": ["3423214120", {"version": 10}]}
+{"fn": "default", "args": ["3-423-21412-0", {"version": 10}]}
+{"fn": "default", "args": ["3 423 21412 0", {"version": 10}]}
+{"fn": "default", "args": ["340101319X", {"version": 10}]}
+{"fn": "default", "args": ["3-401-01319-X", {"version": 10}]}
+{"fn": "default", "args": ["3 401 01319 X", {"version": 10}]}
+{"fn": "default", "args": ["3423214121", {"version": 10}]}
+{"fn": "default", "args": ["3-423-21412-1", {"version": 10}]}
+{"fn": "default", "args": ["3 423 21412 1", {"version": 10}]}
+{"fn": "default", "args": ["978-3836221191", {"version": 10}]}
+{"fn": "default", "args": ["9783836221191", {"version": 10}]}
+{"fn": "default", "args": ["123456789a", {"version": 10}]}
+{"fn": "default", "args": ["foo", {"version": 10}]}
+{"fn": "default", "args": ["", {"version": 10}]}
+{"fn": "default", "args": ["9783836221191", {"version": 13}]}
+{"fn": "default", "args": ["978-3-8362-2119-1", {"version": 13}]}
+{"fn": "default", "args": ["978 3 8362 2119 1", {"version": 13}]}
+{"fn": "default", "args": ["9783401013190", {"version": 13}]}
+{"fn": "default", "args": ["978-3401013190", {"version": 13}]}
+{"fn": "default", "args": ["978 3401013190", {"version": 13}]}
+{"fn": "default", "args": ["9784873113685", {"version": 13}]}
+{"fn": "default", "args": ["978-4-87311-368-5", {"version": 13}]}
+{"fn": "default", "args": ["978 4 87311 368 5", {"version": 13}]}
+{"fn": "default", "args": ["9783836221190", {"version": 13}]}
+{"fn": "default", "args": ["978-3-8362-2119-0", {"version": 13}]}
+{"fn": "default", "args": ["978 3 8362 2119 0", {"version": 13}]}
+{"fn": "default", "args": ["3836221195", {"version": 13}]}
+{"fn": "default", "args": ["3-8362-2119-5", {"version": 13}]}
+{"fn": "default", "args": ["3 8362 2119 5", {"version": 13}]}
+{"fn": "default", "args": ["01234567890ab", {"version": 13}]}
+{"fn": "default", "args": ["foo", {"version": 13}]}
+{"fn": "default", "args": ["", {"version": 13}]}
+{"fn": "default", "args": ["340101319X"]}
+{"fn": "default", "args": ["9784873113685"]}
+{"fn": "default", "args": ["3423214121"]}
+{"fn": "default", "args": ["9783836221190"]}
+{"fn": "default", "args": ["340101319X", {"version": "foo"}]}
+{"fn": "default", "args": ["9784873113685", {"version": "foo"}]}
+{"fn": "default", "args": ["3836221195", 10]}
+{"fn": "default", "args": ["3-8362-2119-5", 10]}
+{"fn": "default", "args": ["3 8362 2119 5", 10]}
+{"fn": "default", "args": ["1617290858", 10]}
+{"fn": "default", "args": ["1-61729-085-8", 10]}
+{"fn": "default", "args": ["1 61729 085-8", 10]}
+{"fn": "default", "args": ["0007269706", 10]}
+{"fn": "default", "args": ["0-00-726970-6", 10]}
+{"fn": "default", "args": ["0 00 726970 6", 10]}
+{"fn": "default", "args": ["3423214120", 10]}
+{"fn": "default", "args": ["3-423-21412-0", 10]}
+{"fn": "default", "args": ["3 423 21412 0", 10]}
+{"fn": "default", "args": ["340101319X", 10]}
+{"fn": "default", "args": ["3-401-01319-X", 10]}
+{"fn": "default", "args": ["3 401 01319 X", 10]}
+{"fn": "default", "args": ["3423214121", 10]}
+{"fn": "default", "args": ["3-423-21412-1", 10]}
+{"fn": "default", "args": ["3 423 21412 1", 10]}
+{"fn": "default", "args": ["978-3836221191", 10]}
+{"fn": "default", "args": ["9783836221191", 10]}
+{"fn": "default", "args": ["123456789a", 10]}
+{"fn": "default", "args": ["foo", 10]}
+{"fn": "default", "args": ["", 10]}
+{"fn": "default", "args": ["9783836221191", 13]}
+{"fn": "default", "args": ["978-3-8362-2119-1", 13]}
+{"fn": "default", "args": ["978 3 8362 2119 1", 13]}
+{"fn": "default", "args": ["9783401013190", 13]}
+{"fn": "default", "args": ["978-3401013190", 13]}
+{"fn": "default", "args": ["978 3401013190", 13]}
+{"fn": "default", "args": ["9784873113685", 13]}
+{"fn": "default", "args": ["978-4-87311-368-5", 13]}
+{"fn": "default", "args": ["978 4 87311 368 5", 13]}
+{"fn": "default", "args": ["9783836221190", 13]}
+{"fn": "default", "args": ["978-3-8362-2119-0", 13]}
+{"fn": "default", "args": ["978 3 8362 2119 0", 13]}
+{"fn": "default", "args": ["3836221195", 13]}
+{"fn": "default", "args": ["3-8362-2119-5", 13]}
+{"fn": "default", "args": ["3 8362 2119 5", 13]}
+{"fn": "default", "args": ["01234567890ab", 13]}
+{"fn": "default", "args": ["foo", 13]}
+{"fn": "default", "args": ["", 13]}
+{"fn": "default", "args": ["340101319X", "foo"]}
+{"fn": "default", "args": ["9784873113685", "foo"]}
+{"fn": "default", "args": ["978-3-8362-2119-1"]}
+{"fn": "default", "args": ["3-8362-2119-5"]}
+{"fn": "default", "args": ["080442957X", "10"]}
+{"fn": "default", "args": ["080442957X", {"version": 10}]}
+{"fn": "default", "args": ["080442957X", {"version": 13}]}
+{"fn": "default", "args": ["9780306406157", {"version": "13"}]}
+{"fn": "default", "args": ["9780306406158", 13]}
+{"fn": "default", "args": ["0306406150", 10]}
+{"fn": "default", "args": ["3836221195", []]}
+{"fn": "default", "args": ["3836221195", [10]]}

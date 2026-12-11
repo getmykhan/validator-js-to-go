@@ -1,0 +1,81 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isISBN.js"
+  ],
+  "target": "dest/lib_isisbn/lib_isisbn.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789X- ",
+                "max": 14
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "enum": [
+                10,
+                13,
+                "10",
+                "13",
+                0,
+                7,
+                "x"
+              ]
+            },
+            {
+              "record": {
+                "version": {
+                  "enum": [
+                    10,
+                    13,
+                    "10",
+                    "13",
+                    0,
+                    "x",
+                    11
+                  ]
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            "bool"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

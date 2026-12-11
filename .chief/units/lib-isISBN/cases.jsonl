@@ -1,0 +1,241 @@
+{"$chief": {"elapsed_ns": 785786, "source": "src/lib/isISBN.js", "source_sha256": "41080939f326a141520b91e57fa3f05a7d6958a3259524665c3afe2a8edba6ff", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"call": {"args": ["3836221195", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3-8362-2119-5", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3 8362 2119 5", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1617290858", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1-61729-085-8", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1 61729 085-8", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0007269706", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0-00-726970-6", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0 00 726970 6", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3423214120", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3-423-21412-0", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3 423 21412 0", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["340101319X", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3-401-01319-X", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3 401 01319 X", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3423214121", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-423-21412-1", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3 423 21412 1", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3836221191", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783836221191", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123456789a", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783836221191", {"version": 13}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978-3-8362-2119-1", {"version": 13}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978 3 8362 2119 1", {"version": 13}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["9783401013190", {"version": 13}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978-3401013190", {"version": 13}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978 3401013190", {"version": 13}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["9784873113685", {"version": 13}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978-4-87311-368-5", {"version": 13}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978 4 87311 368 5", {"version": 13}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["9783836221190", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3-8362-2119-0", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978 3 8362 2119 0", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3836221195", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-8362-2119-5", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3 8362 2119 5", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01234567890ab", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["340101319X"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["9784873113685"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3423214121"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783836221190"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["340101319X", {"version": "foo"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9784873113685", {"version": "foo"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3836221195", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3-8362-2119-5", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3 8362 2119 5", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1617290858", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1-61729-085-8", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1 61729 085-8", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0007269706", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0-00-726970-6", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0 00 726970 6", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3423214120", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3-423-21412-0", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3 423 21412 0", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["340101319X", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3-401-01319-X", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3 401 01319 X", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3423214121", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-423-21412-1", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3 423 21412 1", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3836221191", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783836221191", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123456789a", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783836221191", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978-3-8362-2119-1", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978 3 8362 2119 1", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["9783401013190", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978-3401013190", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978 3401013190", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["9784873113685", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978-4-87311-368-5", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978 4 87311 368 5", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["9783836221190", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3-8362-2119-0", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978 3 8362 2119 0", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3836221195", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-8362-2119-5", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3 8362 2119 5", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01234567890ab", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["340101319X", "foo"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9784873113685", "foo"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3-8362-2119-1"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3-8362-2119-5"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["080442957X", "10"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["080442957X", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["080442957X", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9780306406157", {"version": "13"}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["9780306406158", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0306406150", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3836221195", []], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3836221195", [10]], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\u00b2\u01302", "x"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"version": "13"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["7-", {"version": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["_I\t", "x"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["F", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["i", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["=\u0130_P", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["E", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["477-", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8\u00b2P", {"version": "x"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, true], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"version": 0}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"version": 11}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, false], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, true], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["5774588800971-", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["X841-5- 24", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5k", 7], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["D-oz[", {"version": "10"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"version": 10}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, false], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["5\r\n", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["b\u03a9e\u0301Cu\r\n", {"version": 13}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["_\u0130H", {"version": "x"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"version": "13"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-X727605355-68", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ju\\>", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" ", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Ll3", 7], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["< 1", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, false], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["X8585X52 ", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["t", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"version": 11}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["7", "x"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"version": 10}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8X5", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"version": "10"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "13"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["@=<G^", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-X", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["y:", {"version": "x"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["#o/8$h", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["5097  ", {"version": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"version": "13"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u0663b\\", {"version": "13"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"version": "13"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-5232148 ", 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "x"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"version": 0}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["98-6", "10"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "10"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8014", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"version": "10"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["i2@", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "x"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3", {"version": "10"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["wU3T)", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "x"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, true], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\ud83d\ude00\u0130n\u4e2d!", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12  78219628", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["09421X687341X1", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["uRiP(", {"version": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["815653X", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, true], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"version": "x"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Yba\u0130", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["X1", {"version": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["l-", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["673X04--3459", {"version": 11}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9j>9", "10"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00b2_\ufb01H!F", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Z", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"version": 11}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["%:", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["znO", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["jqVT", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["^", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"version": 0}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "10"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, true], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(T$tUz", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00c9F.", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"version": 13}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u200b\ud83d\udc4d\ud83c\udffd\u00a0e\u0301J", "10"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["901-63155 3X27", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"version": "x"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u200b\u00e9\tf", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["142X5992", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"\u0131", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-", 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"version": 11}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["fjZ!hr", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"version": "x"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["n;6\u00a0", {"version": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["s\t\u0663\ufb01\u00df:", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["jRU", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["04 50", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6709", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4514X52 1-", {"version": 10}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["r\u00df\r\nT", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["i", "10"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "13"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["F", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7-3", {"version": 11}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [":\u00c9\u03a9Ze\u0301", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["n", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["];_", {"version": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["X0866 75530", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u03a9/\ufb01\ufb01\u4e2d", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3h", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["z~_", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["v\u200b", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["BQr", 7], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"version": 10}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["07737X- 27 936", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["345 08 -065", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["f#3mi", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
