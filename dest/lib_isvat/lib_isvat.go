@@ -39,7 +39,7 @@ var vatRegexes = []entry{
 	{"RO", jsre.New(`^(RO)?\d{2,10}$`, "")},
 	{"SK", jsre.New(`^(SK)?\d{10}$`, "")},
 	{"SI", jsre.New(`^(SI)?\d{8}$`, "")},
-	{"ES", jsre.New(`^(ES)?\w\d{7}[A-Z]$`, "")},
+	{"ES", jsre.New(`^(ES)?(?:[ABEH]\d{8}|[NPQRSW]\d{7}[A-J]|[CDFGJUV]\d{7}[0-9A-J])$`, "")},
 	{"SE", jsre.New(`^(SE)?\d{12}$`, "")},
 	{"AL", jsre.New(`^(AL)?\w{9}[A-Z]$`, "")},
 	{"MK", jsre.New(`^(MK)?\d{13}$`, "")},

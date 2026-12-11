@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 3339669, "source": "src/lib/isVAT.js", "source_sha256": "7c88a4247d4bbbbca5f133d8dd29f4a4e55bd30313f262c96fcddd15142e07c8", "upstream": {"src/lib/util/algorithms.js": "084ebc1ba778c851c7250674666b0696ade9dc80127c92f38da7cd833cbb676f", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 2477584, "source": "src/lib/isVAT.js", "source_sha256": "7784fdab4c9a9e7325f1923780c1098302d6733545afeca05a7dd2e0d9f0844a", "upstream": {"src/lib/util/algorithms.js": "084ebc1ba778c851c7250674666b0696ade9dc80127c92f38da7cd833cbb676f", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["ATU12345678", "AT"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["U12345678", "AT"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["AT 12345678", "AT"], "fn": "default"}, "expect": {"ok": false}}
@@ -130,8 +130,8 @@
 {"call": {"args": ["12345678", "SI"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["SI 12345678", "SI"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["1234567", "SI"], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["ESA1234567A", "ES"], "fn": "default"}, "expect": {"ok": true}}
-{"call": {"args": ["A1234567A", "ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ESA1234567A", "ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["A1234567A", "ES"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["ES 1234567A", "ES"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["123456789", "ES"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["SE123456789012", "SE"], "fn": "default"}, "expect": {"ok": true}}
