@@ -8,6 +8,6 @@ import (
 
 func init() {
 	fns["lib-isISO31661Alpha2.default"] = func(a []json.RawMessage) (any, error) {
-		return lib_isiso31661alpha2.IsISO31661Alpha2(arg(a, 0))
+		return lib_isiso31661alpha2.IsISO31661Alpha2(first(a), rest(a)...)
 	}
 }

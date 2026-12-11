@@ -35,6 +35,35 @@
               ]
             }
           ]
+        },
+        {
+          "optional": {
+            "oneof": [
+              {
+                "record": {
+                  "userAssignedCodes": {
+                    "oneof": [
+                      {
+                        "list": {
+                          "str": {
+                            "chars": "ABCXKZxk",
+                            "max": 3
+                          }
+                        },
+                        "max": 3
+                      },
+                      "null",
+                      "bool"
+                    ]
+                  }
+                }
+              },
+              "null",
+              {
+                "const": {}
+              }
+            ]
+          }
         }
       ]
     }

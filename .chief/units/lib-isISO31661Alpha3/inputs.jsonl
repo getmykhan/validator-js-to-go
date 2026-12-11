@@ -54,3 +54,23 @@
 {"fn": "default", "args": ["AND "]}
 {"fn": "default", "args": ["ATF "]}
 {"fn": "default", "args": ["BEL "]}
+{"fn": "default", "args": ["XXK"]}
+{"fn": "default", "args": ["XXK", {}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": ["XXK"]}]}
+{"fn": "default", "args": ["xxk", {"userAssignedCodes": ["XXK"]}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": ["xxk"]}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": ["A1B"]}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": ["XXK", "ZZZZ"]}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": []}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": null}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": "XXK"}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": true}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": 0}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": [1]}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": [null]}]}
+{"fn": "default", "args": ["XXK", {"userAssignedCodes": [["XXK"]]}]}
+{"fn": "default", "args": ["XXK", null]}
+{"fn": "default", "args": ["XXK", "x"]}
+{"fn": "default", "args": ["XXK", {"other": 1}]}
+{"fn": "default", "args": ["US", {"userAssignedCodes": ["XXK"]}]}
+{"fn": "default", "args": ["XXK\n", {"userAssignedCodes": ["XXK\n"]}]}

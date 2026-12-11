@@ -1,6 +1,8 @@
 package lib_isiso31661alpha2
 
 import (
+	"validator/jserr"
+	"validator/jsopt"
 	"validator/jsval"
 	"validator/lib_util_assertString"
 )
@@ -10,11 +12,62 @@ var codes = map[string]bool{"AD": true, "AE": true, "AF": true, "AG": true, "AI"
 // CountryCodes is the set of codes this unit accepts.
 var CountryCodes = codes
 
-// IsISO31661Alpha2 reports whether str is a code in the table (compared in upper case).
-func IsISO31661Alpha2(str any) (bool, error) {
+// userAssigned ports the userAssignedCodes reduce: elements that test as 2 ASCII letters are upper-cased
+// (a matching non-string raises TypeError on toUpperCase); a truthy non-array raises TypeError on reduce.
+func userAssigned(v any) ([]string, error) {
+	if !jsopt.Truthy(v) {
+		return nil, nil
+	}
+	arr, ok := v.([]any)
+	if !ok {
+		return nil, jserr.TypeError{Msg: "(intermediate value).reduce is not a function"}
+	}
+	var out []string
+	for _, el := range arr {
+		t := jsval.ToString(el)
+		if len(t) != 2 {
+			continue
+		}
+		match := true
+		for i := 0; i < len(t); i++ {
+			if c := t[i] | 0x20; c < 'a' || c > 'z' {
+				match = false
+			}
+		}
+		if !match {
+			continue
+		}
+		s, isStr := el.(string)
+		if !isStr {
+			return nil, jserr.TypeError{Msg: "userAssignedCode.toUpperCase is not a function"}
+		}
+		out = append(out, jsval.ToUpper(s))
+	}
+	return out, nil
+}
+
+// IsISO31661Alpha2 ports isISO31661Alpha2(str, options = {}).
+func IsISO31661Alpha2(str any, opts ...any) (bool, error) {
 	if err := lib_util_assertString.AssertString(str); err != nil {
 		return false, err
 	}
+	o := jsopt.Get(opts, 0)
+	if o == nil {
+		return false, jserr.TypeError{Msg: "Cannot destructure property 'userAssignedCodes' of 'options' as it is null."}
+	}
+	var list any = jsval.Undef
+	if o != jsval.Undef {
+		list = jsopt.Prop(o, "userAssignedCodes")
+	}
+	extra, err := userAssigned(list)
+	if err != nil {
+		return false, err
+	}
 	s := jsval.ToUpper(str.(string))
+	for _, c := range extra {
+		if c == s {
+			return true, nil
+		}
+	}
 	return codes[s], nil
 }
