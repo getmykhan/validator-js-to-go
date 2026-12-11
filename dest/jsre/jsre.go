@@ -16,6 +16,8 @@ import (
 // Re is a compiled JS regular expression (no g/y flag state).
 type Re struct {
 	re *regexp2.Regexp
+	// Source and Flags are the pattern text and flags as written in the JS source.
+	Source, Flags string
 }
 
 // Surrogate code units are shifted into the private-use area (+0x1800) in both the pattern and the
@@ -47,7 +49,7 @@ func New(pattern, flags string) *Re {
 		n, _ := strconv.ParseUint(m[2:], 16, 32)
 		return fmt.Sprintf(`\u%04X`, shiftUnit(rune(n)))
 	})
-	return &Re{regexp2.MustCompile(translate(pattern, strings.Contains(flags, "s")), opts)}
+	return &Re{re: regexp2.MustCompile(translate(pattern, strings.Contains(flags, "s")), opts), Source: pattern, Flags: flags}
 }
 
 const jsSpace = `\u0009\u000a\u000b\u000c\u000d\u0020\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000\ufeff`
