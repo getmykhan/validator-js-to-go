@@ -1,0 +1,21 @@
+{"fn": "default", "args": ["{ \"key\": \"value\" }"]}
+{"fn": "default", "args": ["{}"]}
+{"fn": "default", "args": ["{ key: \"value\" }"]}
+{"fn": "default", "args": ["{ 'key': 'value' }"]}
+{"fn": "default", "args": ["null"]}
+{"fn": "default", "args": ["1234"]}
+{"fn": "default", "args": ["\"nope\""]}
+{"fn": "default", "args": ["{ \"key\": \"value\" }", {"allow_primitives": true}]}
+{"fn": "default", "args": ["{}", {"allow_primitives": true}]}
+{"fn": "default", "args": ["null", {"allow_primitives": true}]}
+{"fn": "default", "args": ["false", {"allow_primitives": true}]}
+{"fn": "default", "args": ["true", {"allow_primitives": true}]}
+{"fn": "default", "args": ["{ key: \"value\" }", {"allow_primitives": true}]}
+{"fn": "default", "args": ["{ 'key': 'value' }", {"allow_primitives": true}]}
+{"fn": "default", "args": ["{ \"key\": value }", {"allow_primitives": true}]}
+{"fn": "default", "args": ["1234", {"allow_primitives": true}]}
+{"fn": "default", "args": ["\"nope\"", {"allow_primitives": true}]}
+{"fn": "default", "args": ["{\"a\":1}"]}
+{"fn": "default", "args": ["1", {"allow_primitives": true}]}
+{"fn": "default", "args": ["[]"]}
+{"fn": "default", "args": ["{\"a\":}"]}
