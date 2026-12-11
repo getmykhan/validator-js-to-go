@@ -2998,3 +2998,55 @@
 {"fn": "default", "args": ["15551234567", null]}
 {"fn": "default", "args": ["15551234567", ["en-US", "en-GB"]]}
 {"fn": "default", "args": ["+15551234567", "en-US", {"strictMode": true}]}
+{"fn": "default", "args": ["77600000", "fr-DJ"]}
+{"fn": "default", "args": ["77699999", "fr-DJ"]}
+{"fn": "default", "args": ["77700000", "fr-DJ"]}
+{"fn": "default", "args": ["77799999", "fr-DJ"]}
+{"fn": "default", "args": ["77800000", "fr-DJ"]}
+{"fn": "default", "args": ["77899999", "fr-DJ"]}
+{"fn": "default", "args": ["77654321", "fr-DJ"]}
+{"fn": "default", "args": ["77765432", "fr-DJ"]}
+{"fn": "default", "args": ["77876543", "fr-DJ"]}
+{"fn": "default", "args": ["+25377600000", "fr-DJ"]}
+{"fn": "default", "args": ["+25377699999", "fr-DJ"]}
+{"fn": "default", "args": ["+25377700000", "fr-DJ"]}
+{"fn": "default", "args": ["+25377799999", "fr-DJ"]}
+{"fn": "default", "args": ["+25377800000", "fr-DJ"]}
+{"fn": "default", "args": ["+25377899999", "fr-DJ"]}
+{"fn": "default", "args": ["21600000", "fr-DJ"]}
+{"fn": "default", "args": ["27600000", "fr-DJ"]}
+{"fn": "default", "args": ["70600000", "fr-DJ"]}
+{"fn": "default", "args": ["71600000", "fr-DJ"]}
+{"fn": "default", "args": ["72600000", "fr-DJ"]}
+{"fn": "default", "args": ["73600000", "fr-DJ"]}
+{"fn": "default", "args": ["74600000", "fr-DJ"]}
+{"fn": "default", "args": ["75600000", "fr-DJ"]}
+{"fn": "default", "args": ["76600000", "fr-DJ"]}
+{"fn": "default", "args": ["78600000", "fr-DJ"]}
+{"fn": "default", "args": ["79600000", "fr-DJ"]}
+{"fn": "default", "args": ["77500000", "fr-DJ"]}
+{"fn": "default", "args": ["77900000", "fr-DJ"]}
+{"fn": "default", "args": ["77000000", "fr-DJ"]}
+{"fn": "default", "args": ["77100000", "fr-DJ"]}
+{"fn": "default", "args": ["77599999", "fr-DJ"]}
+{"fn": "default", "args": ["77999999", "fr-DJ"]}
+{"fn": "default", "args": ["7760000", "fr-DJ"]}
+{"fn": "default", "args": ["776000000", "fr-DJ"]}
+{"fn": "default", "args": ["+2537760000", "fr-DJ"]}
+{"fn": "default", "args": ["+253776000000", "fr-DJ"]}
+{"fn": "default", "args": ["+25477600000", "fr-DJ"]}
+{"fn": "default", "args": ["+25177600000", "fr-DJ"]}
+{"fn": "default", "args": ["77 600000", "fr-DJ"]}
+{"fn": "default", "args": ["77-600000", "fr-DJ"]}
+{"fn": "default", "args": ["+253 77600000", "fr-DJ"]}
+{"fn": "default", "args": ["", "fr-DJ"]}
+{"fn": "default", "args": ["+253", "fr-DJ"]}
+{"fn": "default", "args": ["00000000", "fr-DJ"]}
+{"fn": "default", "args": ["abcdefgh", "fr-DJ"]}
+{"fn": "default", "args": ["77600000x", "fr-DJ"]}
+{"fn": "default", "args": ["77600000", "any"]}
+{"fn": "default", "args": ["77600000", "fr-DJ", {"strictMode": true}]}
+{"fn": "default", "args": ["+25377600000", "any"]}
+{"fn": "default", "args": ["+25377600000", "fr-DJ", {"strictMode": true}]}
+{"fn": "default", "args": ["25377600000", "any"]}
+{"fn": "default", "args": ["25377600000", "fr-DJ", {"strictMode": true}]}
