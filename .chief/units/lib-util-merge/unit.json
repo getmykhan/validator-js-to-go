@@ -1,0 +1,13 @@
+{
+  "kind": "module",
+  "sources": ["src/lib/util/merge.js"],
+  "target": "dest/lib_util_merge/lib_util_merge.go",
+  "api": {
+    "default": {"args": [
+      {"oneof": [{"record": {"a": {"int": [0, 3]}}}, {"record": {"a": {"int": [0, 3]}, "b": "bool"}}, {"record": {}}, "null"]},
+      {"oneof": [{"record": {"a": {"int": [4, 6]}, "c": {"str": {"chars": "ascii", "max": 3}}}}, {"record": {"b": {"int": [7, 8]}}}, {"record": {}}, "null"]}
+    ]}
+  },
+  "world": {},
+  "notes": ["from chief plan"]
+}
