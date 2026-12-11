@@ -1,0 +1,41 @@
+{"fn": "default", "args": ["abc", 2]}
+{"fn": "default", "args": ["de", 2]}
+{"fn": "default", "args": ["abcd", 2]}
+{"fn": "default", "args": ["ｇｍａｉｌ", 2]}
+{"fn": "default", "args": ["", 2]}
+{"fn": "default", "args": ["a", 2]}
+{"fn": "default", "args": ["abc", 2, 3]}
+{"fn": "default", "args": ["de", 2, 3]}
+{"fn": "default", "args": ["ｇ", 2, 3]}
+{"fn": "default", "args": ["", 2, 3]}
+{"fn": "default", "args": ["a", 2, 3]}
+{"fn": "default", "args": ["abcd", 2, 3]}
+{"fn": "default", "args": ["ｇｍ", 2, 3]}
+{"fn": "default", "args": ["", 0, 0]}
+{"fn": "default", "args": ["ｇ", 0, 0]}
+{"fn": "default", "args": ["a", 0, 0]}
+{"fn": "default", "args": ["abc", {"min": 2}]}
+{"fn": "default", "args": ["de", {"min": 2}]}
+{"fn": "default", "args": ["abcd", {"min": 2}]}
+{"fn": "default", "args": ["ｇｍａｉｌ", {"min": 2}]}
+{"fn": "default", "args": ["", {"min": 2}]}
+{"fn": "default", "args": ["a", {"min": 2}]}
+{"fn": "default", "args": ["abc", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["de", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["ｇ", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["a", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["abcd", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["ｇｍ", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["abc", {"max": 3}]}
+{"fn": "default", "args": ["de", {"max": 3}]}
+{"fn": "default", "args": ["ｇ", {"max": 3}]}
+{"fn": "default", "args": ["a", {"max": 3}]}
+{"fn": "default", "args": ["", {"max": 3}]}
+{"fn": "default", "args": ["abcd", {"max": 3}]}
+{"fn": "default", "args": ["ｇｍ", {"max": 3}]}
+{"fn": "default", "args": ["", {"max": 0}]}
+{"fn": "default", "args": ["ｇ", {"max": 0}]}
+{"fn": "default", "args": ["a", {"max": 0}]}
+{"fn": "default", "args": ["abc", 1, 3]}
+{"fn": "default", "args": ["abc"]}
