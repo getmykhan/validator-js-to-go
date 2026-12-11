@@ -1,0 +1,42 @@
+{"fn": "default", "args": ["application/json"]}
+{"fn": "default", "args": ["application/xhtml+xml"]}
+{"fn": "default", "args": ["audio/mp4"]}
+{"fn": "default", "args": ["image/bmp"]}
+{"fn": "default", "args": ["font/woff2"]}
+{"fn": "default", "args": ["message/http"]}
+{"fn": "default", "args": ["model/vnd.gtw"]}
+{"fn": "default", "args": ["application/media_control+xml"]}
+{"fn": "default", "args": ["multipart/form-data"]}
+{"fn": "default", "args": ["multipart/form-data; boundary=something"]}
+{"fn": "default", "args": ["multipart/form-data; charset=utf-8; boundary=something"]}
+{"fn": "default", "args": ["multipart/form-data; boundary=something; charset=utf-8"]}
+{"fn": "default", "args": ["multipart/form-data; boundary=something; charset=\"utf-8\""]}
+{"fn": "default", "args": ["multipart/form-data; boundary=\"something\"; charset=utf-8"]}
+{"fn": "default", "args": ["multipart/form-data; boundary=\"something\"; charset=\"utf-8\""]}
+{"fn": "default", "args": ["text/css"]}
+{"fn": "default", "args": ["text/plain; charset=utf8"]}
+{"fn": "default", "args": ["Text/HTML;Charset=\"utf-8\""]}
+{"fn": "default", "args": ["text/html;charset=UTF-8"]}
+{"fn": "default", "args": ["Text/html;charset=UTF-8"]}
+{"fn": "default", "args": ["text/html; charset=us-ascii"]}
+{"fn": "default", "args": ["text/html; charset=us-ascii (Plain text)"]}
+{"fn": "default", "args": ["text/html; charset=\"us-ascii\""]}
+{"fn": "default", "args": ["video/mp4"]}
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": [" "]}
+{"fn": "default", "args": ["/"]}
+{"fn": "default", "args": ["f/b"]}
+{"fn": "default", "args": ["application"]}
+{"fn": "default", "args": ["application\\json"]}
+{"fn": "default", "args": ["application/json/text"]}
+{"fn": "default", "args": ["application/json; charset=utf-8"]}
+{"fn": "default", "args": ["audio/mp4; charset=utf-8"]}
+{"fn": "default", "args": ["image/bmp; charset=utf-8"]}
+{"fn": "default", "args": ["font/woff2; charset=utf-8"]}
+{"fn": "default", "args": ["message/http; charset=utf-8"]}
+{"fn": "default", "args": ["model/vnd.gtw; charset=utf-8"]}
+{"fn": "default", "args": ["video/mp4; charset=utf-8"]}
+{"fn": "default", "args": ["text/plain; charset=utf-8"]}
+{"fn": "default", "args": ["multipart/form-data; boundary=\"x y\" (c)"]}
+{"fn": "default", "args": ["text/html; charset=a"]}
+{"fn": "default", "args": ["image/png"]}
