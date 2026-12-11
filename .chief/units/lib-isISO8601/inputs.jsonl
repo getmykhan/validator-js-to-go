@@ -273,3 +273,7 @@
 {"fn": "default", "args": ["2009-W00", {"strictSeparator": true}]}
 {"fn": "default", "args": ["2009-W00-1T10:00", {"strictSeparator": true}]}
 {"fn": "default", "args": ["2009-W01-1T10:00", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2019-360"]}
+{"fn": "default", "args": ["2019-360", {"strict": true}]}
+{"fn": "default", "args": ["2019-360", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2019-360T10:00", {"strictSeparator": true}]}

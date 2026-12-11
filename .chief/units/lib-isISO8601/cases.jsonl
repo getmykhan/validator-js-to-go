@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1920838, "source": "src/lib/isISO8601.js", "source_sha256": "757a0c84bfa22f4ce8c04af42ca56ee0134a7294d89f62accbeb9f10e00c8a17", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 2145585, "source": "src/lib/isISO8601.js", "source_sha256": "dff70ff02c5a8bb876c0cb0cc60029f2429ae270483448da9106209aa099cb30", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["2009-12T12:34"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["2009"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["2009-05-19"], "fn": "default"}, "expect": {"ok": true}}
@@ -274,6 +274,10 @@
 {"call": {"args": ["2009-W00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["2009-W00-1T10:00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["2009-W01-1T10:00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2019-360"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2019-360", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2019-360", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2019-360T10:00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\u00b2\u01302", {"strict": false, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["[k4+E$", {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
