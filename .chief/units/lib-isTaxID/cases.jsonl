@@ -1,0 +1,1535 @@
+{"$chief": {"elapsed_ns": 6564214, "source": "src/lib/isTaxID.js", "source_sha256": "503b739fb80d4e33b01536098c928637c890ed5457b0b16be0803350eb4eac0a", "upstream": {"src/lib/isDate.js": "469308ff932e59bcefa003f1e4a49f4008836738e7996b5c357b795c4f97d003", "src/lib/util/algorithms.js": "084ebc1ba778c851c7250674666b0696ade9dc80127c92f38da7cd833cbb676f", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "725d32638397be9df152952d3ca8954ca50d6ac17f4a8a7547b5af34fd633046"}, "version": 1}}
+{"call": {"args": ["7501010010", "bg-BG"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0101010012", "bg-BG"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0111010010", "bg-BG"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["7521010014", "bg-BG"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["7541010019", "bg-BG"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["750101001", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["75-01010/01 0", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7521320010", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7501010019", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["530121999", "cs-CZ"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["530121/999", "cs-CZ"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["530121/9990", "cs-CZ"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["5301219990", "cs-CZ"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1602295134", "cs-CZ"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["5451219994", "cs-CZ"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0424175466", "cs-CZ"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0532175468", "cs-CZ"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["7159079940", "cs-CZ"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["53-0121 999", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["530121000", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["960121999", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0124175466", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0472301754", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1975116400", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7159079945", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["931736581", "de-AT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["93-173/6581", "de-AT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["93--173/6581", "de-AT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["999999999", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["93 173 6581", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["93-173/65811", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["93-173/658", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["26954371827", "de-DE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["86095742719", "de-DE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["65929970489", "de-DE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["79608434120", "de-DE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["659/299/7048/9", "de-DE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["26954371828", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["86095752719", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8609575271", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["860957527190", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["65299970489", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["65999970489", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6592997048-9", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12345678901", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["11234567890", "de-DE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["11123456789", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["010111-1113", "dk-DK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0101110117", "dk-DK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2110084008", "dk-DK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2110489008", "dk-DK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2110595002", "dk-DK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2110197007", "dk-DK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0101110230", "dk-DK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["010111/1113", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["010111111", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01011111133", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2110485008", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2902034000", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0101110630", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0101114117", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0101119117", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0101501117", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0101651117", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00123123T", "el-CY"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["99652156X", "el-CY"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["99652156A", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00124123T", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00123123", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["001123123T", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00 12-3123/T", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["09652156X", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00123123t", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["758426713", "el-GR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["032792320", "el-GR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["054100004", "el-GR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["054100005", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["05410000", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0541000055", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["05 4100005", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["05-410/0005", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["658426713", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["558426713", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["000000000", "en-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["521719666", "en-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["469317481", "en-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["120217450", "en-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["480534858", "en-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["325268597", "en-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["336475660", "en-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["744797853", "en-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["130692544", "en-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["046454286", "en-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["        ", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["any value", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["012345678", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["111111111", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["999999999", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["657449110", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["74 47 978 53", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["744-797-853", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["981062432", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["267500713", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2675o0713", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7058973122", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["069437151", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["046454281", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["146452286", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["30x92544", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["046454286", "fr-CA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["046454281", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234567890", "en-GB"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["AA123456A", "en-GB"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["AA123456 ", "en-GB"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["aa123456b", "en-GB"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["AB123456C", "en-GB"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["GB123456A", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123456789", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12345678901", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["NK123456A", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["nk123456a", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["TN123456A", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ZZ123456A", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GB123456Z", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DM123456A", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["AO123456A", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["AB123456E", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GB-123456A", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GB 123456 A", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GB123456  ", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234567T", "en-IE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1234567TW", "en-IE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1234577W", "en-IE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1234577WW", "en-IE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1234577IA", "en-IE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1234567", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234577WWW", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234577A", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234577JA", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234567t", "en-IE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1234567tw", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234577ww", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234577ia", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234577iw", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01-1234567", "en-US"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["01 1234567", "en-US"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["011234567", "en-US"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["10-1234567", "en-US"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["02-1234567", "en-US"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["67-1234567", "en-US"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["15-1234567", "en-US"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["31-1234567", "en-US"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["99-1234567", "en-US"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0-11234567", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01#1234567", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01  1234567", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01 1234 567", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["07-1234567", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["28-1234567", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["96-1234567", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["20-1234567"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20-1234567", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["01-1234567"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20271633638", "es-AR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["23274986069", "es-AR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["27333234519", "es-AR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["30678561165", "es-AR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["33693450239", "es-AR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["30534868460", "es-AR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["23111111129", "es-AR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["34557619099", "es-AR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20-27163363-8", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["20.27163363.8", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["33693450231", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["69345023", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["693450233123123", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3369ew50231", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["34557619095", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["x20271633638", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 20271633638", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00054237A", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["54237A", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["X1234567L", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Z1234567R", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["M2812345C", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Y2812345B", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["K2812345C", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["L1234567L", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["x1234567l", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["00054237a", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["T", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Z", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12345678Z", "es-ES"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["M2812345CR", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["A2812345C", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0/005 423-7A", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00054237U", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["10001010080", "et-EE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["46304280206", "et-EE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["37102250382", "et-EE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["32708101201", "et-EE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["46304280205", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["61002293333", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4-6304 28/0206", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4630428020", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["463042802066", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["60001010010", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["50001010019", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["33309240064", "lt-LT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["33309240065", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["131052-308T", "fi-FI"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["131002+308W", "fi-FI"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["131019A3089", "fi-FI"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["131019a3089", "fi-FI"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["131052-308t", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["131052308T", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["131052-308TT", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["131052S308T", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["13 1052-308/T", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["290219A1111", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["131052-3081", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00012511119", "fr-BE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["00012511148", "nl-BE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["00/0125-11148", "nl-BE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["00000011115", "nl-BE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["00 01 2511148", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01022911148", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00013211148", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0001251114", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["000125111480", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00012511149", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["30 23 217 600 053", "fr-FR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3023217600053", "fr-FR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["30\u00a023\u00a0217\u00a0600\u00a0053", "fr-FR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["30 2 3 217 600 053", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3 023217-600/053", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3023217600052", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3023217500053", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["30232176000534", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["302321760005", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4023217600053", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1893120105732", "fr-LU"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["189312010573", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["18931201057322", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1893 12-01057/32", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1893120105742", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1893120105733", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1893130105732", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2016023005732", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1893120105732", "lb-LU"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["94577403194", "hr-HR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["94 57-7403/194", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9457740319", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["945774031945", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["94577403197", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["94587403194", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8071592153", "hu-HU"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["80 71-592/153", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["80715921534", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["807159215", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8071592152", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8071582153", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DMLPRY77D15H501F", "it-IT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["AXXFAXTTD41H501D", "it-IT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["dmlpry77d15h501f", "it-IT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["DML PRY/77D15H501-F", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DMLPRY77D15H501", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DMLPRY77D15H501FF", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["AAPPRY77D15H501F", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DMLAXA77D15H501F", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["AXXFAX90A01Z001F", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DMLPRY77B29H501F", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["AXXFAX3TD41H501E", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DMLPRY77D15H501A", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DMLPRYLLD15H501F", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DMLPRY77M15HLMVF", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["RSSMRA85T10A562S", "it-IT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["BNCGNN80A01H501Z", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01011012344", "lv-LV"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["32579461005", "lv-LV"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["01019902341", "lv-LV"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["325794-61005", "lv-LV"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["010110123444", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0101101234", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01001612345", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["290217-22343", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01-101-12344", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0101701234", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234567A", "mt-MT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["882345608", "mt-MT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["34581M", "mt-MT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["199Z", "mt-MT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1234567a", "mt-MT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1234567p", "mt-MT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["34581m", "mt-MT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["812345608", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["88234560", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8823456088", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["11234567A", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12/34-567 A", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["88 23-456/08", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234560A", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0000000M", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3200100G", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3200200G", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3300000G", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0000P", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["174559434", "nl-NL"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["17455943", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1745594344", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["17 455-94/34", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["174559435", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2234567895", "pl-PL"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["02070803628", "pl-PL"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["02870803622", "pl-PL"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["02670803626", "pl-PL"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["01510813623", "pl-PL"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["020708036285", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["223456789", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["22 345-678/95", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["02 070-8036/28", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2234567855", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["02223013623", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2234567890", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["35161990910", "pt-BR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["74407265027", "pt-BR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["05423994000172", "pt-BR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["11867044000130", "pt-BR"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ABCDEFGH", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["170.691.440-72", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["11494282142", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["74405265037", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["11111111111", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00000000000", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["48469799384", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["94.592.973/0001-82", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["28592361000192", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["11111111111111", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00000000000000", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["111111111111112", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["61938188550993", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["82168365502729", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["05423994000171", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["299999998", "pt-PT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["299992020", "pt-PT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2999999988", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["29999999", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["29 999-999/8", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["299999990", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123456789", "pt-PT"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["8001011234563", "ro-RO"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["9000123456789", "ro-RO"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1001011234560", "ro-RO"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3001011234564", "ro-RO"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["5001011234568", "ro-RO"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["5001011234569", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["500 1011-234/568", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["500101123456", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["50010112345688", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5001011504568", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8000230234563", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6000230234563", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0001011234560", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7001011234567", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["530121999", "sk-SK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["536221/999", "sk-SK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["031121999", "sk-SK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["520229999", "sk-SK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1234567890", "sk-SK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["53012199999", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["990101999", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["530121000", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["53012199", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["53-0121 999", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["535229999", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15012557", "sl-SI"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["15012590", "sl-SI"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["150125577", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1501255", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15 01-255/7", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15012558", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["640823-3234", "sv-SE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["640883-3231", "sv-SE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["6408833231", "sv-SE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["19640823-3233", "sv-SE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["196408233233", "sv-SE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["19640883-3230", "sv-SE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["200228+5266", "sv-SE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20180101-5581", "sv-SE"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["640823+3234", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["160230-3231", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["160260-3231", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["160260-323", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["160260323", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["640823+323", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["640823323", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["640823+32344", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["64082332344", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["19640823-32333", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1964082332333", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3006321856", "uk-UA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["3003102490", "uk-UA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2164212906", "uk-UA"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2565975632", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["256597563287", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u041a\u042100123456", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2896235845", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0000000001", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01-1234567", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["01 1234567", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["01-1234567", "constructor"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01-1234567", "toString"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01-1234567", "__proto__"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01-1234567", ["en-US"]], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["01-1234567", 5], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["01-1234567", true], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["01-1234567", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["01-1234567", "EN-US"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [null, "en-US"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5, "en-US"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "en-US"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Z-42V9S2MBX9SX", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["35J1SFA+59WABKM8", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "sv-SE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["499759264", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" -615000 1", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["RNY6CA+X+6XAV8-", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6H2DDC0+M", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["23X5LD22J7XC+K6P", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MP+N5J3PH9", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["T2-FWF7MANVS", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 2], "dk-DK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Y8M+8DZNPHYF-A", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [3, "dk-DK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["BXT0LFMLRYCSSYF", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "cs-CZ"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, "sl-SI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["B-M-WW2W", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5 497610910176", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "nl-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8+0KAF2C0BY9X", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "is-NOT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["74ZVD-PX10", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1723433476", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["S9KDDFN17", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [0, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["5097  298/6", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["77643378812", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [0, "de-DE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "nl-NL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1480960189", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [1, "nl-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["/8836 71", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["G-37HSTE", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "hr-HR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0L5C-4FPALJT9T48", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["44WWYEJR", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["010 8 12  7821", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["961204094216", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["A27B2750", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 3, 1], "de-DE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["565386924", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "en-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1], "pt-BR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["GXGS-J1B4ACJ", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5 673-04/", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["H2CFC7L-CS", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3972028482348", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 3, 1], "mt-MT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2 20/76907", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5369695921", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["FZRRCTB+5W4-T", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6-785-332 16", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[0, 1, 2], "el-CY"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "de-AT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["326420236", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["GPWGMJTYYSA3MJKC", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["8-/9948 261255", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "mt-MT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["7483237388", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2, 1, 3], "uk-UA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["05JGXP0XXS", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8814181138082", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["448970966", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "el-CY"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [" 5919411", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1053364335", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "nl-NL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["- 37/0-4", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/ -4514-", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2], "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["C5Z0KNX3XTV", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["202-49 81/37/3", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[0, 0, 1], "en-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6576313290", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "lv-LV"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["YTRK4E2LM53S", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["794296387", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["PMTLBVHR7", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0460773727936", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 1], "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["5K2AHM+3ASFL19ZY", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 1], "sl-SI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "hu-HU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["XG-A6NF6VHB", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["219565 40 78", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7/2753-3-2", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["K8LD9T9-", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [1, "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["F22NM4X3P65RST+", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["KN90--+9BBTW", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["5 8426805", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0], "mt-MT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3-2T2W6P0PJ", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9412544894847", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "sv-SE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2464321904374", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["545-078-2556/8", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5480644712341", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 755 -1/9", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+AHRSV9V-B5ZL4", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "pt-BR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["128529381073", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/2327 43", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "hu-HU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["7S6AVRG82Y1ZLFS8", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7982911566822", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5-7356197", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5L2N4YRHLJ89D4", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3], "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9J80L+Y9WFZN", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "nl-NL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["MHZC7RM9EZ9L2F", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9478-5-0/", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "cs-CZ"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "fr-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "hr-HR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9 618/51574", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["26765042349", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1CJ+YT21+MJ2XVZ", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["/9/107 21", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["3-0VP1VC6GKKL1", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["71171721-551", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [null, "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["F9HHEFCHW4D6S", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["4-25 7-0440-", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["0CJNHDJRSH", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JLMRSND4", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2], "hr-HR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2, 2], "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["F93BW8Y9X6CAG", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], "de-AT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["056908130", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["6892951257", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "en-GB"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, "pt-BR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["C+5HA95S", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "sk-SK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, "ro-RO"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["5449368210", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[0, 3], "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["423319248793", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2894766/4161", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4708975484", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["158891010763", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["KPY+YWX0-", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["35928 72", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [" 579-053724 0 ", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "pt-PT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["V74KLH5A648HK0", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["0B4ZCY8L", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "fi-FI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2596170897005", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1V16KBHR8CSV", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "hu-HU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["334043041", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["68443490", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["85 1357852384", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2], "de-AT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1, 2, 2], "fr-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2820746274", "en-GB"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [null, "pt-PT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["44/99 -86/19", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "mt-MT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["72242 1/", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["455 592-095", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["2XRM2XNL8XEY", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 3-69/1-", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 7 74/-97", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[2, 1, 0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Z87BM+5XZ2", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8122216269213", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DP44EJP3CH6HR", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [null, "es-ES"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["5EL+0+2F-C+9KBX", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["17696099657", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["0NYLXRY-0CYG", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "ro-RO"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "dk-DK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1376010275", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[3, 1, 1], "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["414448966034", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["-8XFSAJ8DFWLTNLW", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/929/326324-", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "el-CY"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+S6KF+1ARR7N", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["52+AXGZ0", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8-690/29/61614", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["684929 37", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4M5FN2A7K1XMB6C2", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["60224999690", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], "pl-PL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8 186864645", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "fr-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[3], "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, "uk-UA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["950025573 -", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "nl-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "es-AR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["930 6 92--10", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GYE-WDM10JVXVESB", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5/30 22/64-015", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+05K92RKREPNN29", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+SST9XTBCJ5NNAAW", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7916263571", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "fi-FI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0, 0, 3], "en-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "ro-RO"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "dk-DK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1, 3, 2], "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "nl-NL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6268730221386", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["96855626768", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2620761500", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["47-REA24", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[3, 1], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["48/393-44/37- ", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3], "fi-FI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["53+NZZXJG", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ELM+P0NPH", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[3], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["70 05 168", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["198101713", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "ro-RO"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["181319244568", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 1, 2], "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["NLC07YWRHNZL2EW", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3519627782635", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], "mt-MT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "el-CY"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["GRNR71K-MTFE9DNZ", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["772XPHN1LE9B3KKA", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2KR1DFMA74W8B1", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "fr-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["694446- 4/5917", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["63449706384", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6810 6-9899837", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "es-ES"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1, 3], "sk-SK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["421991241", "en-US"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["8JM-KPJ1F6E29N", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["4000143323032", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/986291 4440", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "lv-LV"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["578996/54", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["41075012425", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GG5JHGR06WNHE", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [1, "hr-HR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0, 1, 1], "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "nl-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9113927510815", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4651946513", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["N7BKPJ55A9", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+ZR5+EX74M", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [null, "en-GB"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["599177780295", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "sl-SI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1, 2, 1], "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1], "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2766944/451 1", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["7328/420", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 1], "dk-DK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0, 2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1025436223885", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2GSDB-FFMTVNX7-3", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3 8-57231 064/", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3], "ro-RO"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["40BB6TNS0", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9872 496", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4 6158- -", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["0331889234071", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["BCND8B7H-Z", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 0], "fr-FR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "es-ES"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["250186248", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["251253628032", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["522149653417", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 0], "en-GB"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["AW0WNXZ6B0TY0D", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["20PBDHS1", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [1, "fr-FR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["898111- 6-", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3WV8ZX90P-6HDD", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [0, "es-AR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2394 42//", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["731-12814", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "el-GR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1], "en-GB"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, "hr-HR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["46CB696XF", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["897336107887", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [0, "fr-FR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1H72JM3RN6", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["25C5JC45-", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 3, 3], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, "de-AT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["81486817704", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 1, 3], "sl-SI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-8H95BSDRXMTCFGN", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], "is-NOT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "dk-DK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["80-79736/01688", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[0], "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [" -5-26/6", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 3], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "fr-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["830762250926", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6973439718", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["72TYCY-X", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["703519603875", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["33P-D38V", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 2, 1], "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["089784336", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["600902309414", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["61/8491175-/1-", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "uk-UA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["900851548", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 2], "hr-HR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["P1WAP3SM", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["770 /752347568", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "sv-SE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "en-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "fr-FR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["689/-052-", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["MF8VCK9HAWY+D", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["B9GG8BL+NHY+610C", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["789213805704", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["-2/8 7 934/", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["1668645308", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "de-DE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["03199-3 67", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["52/99-/5", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["348195-123-7", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 1, 0], "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["VXDW1TZRTPHRN", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [" 240 6030-5", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[0, 1, 3], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "ro-RO"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2485176301737", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Y+Y01ALG2J", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5730265770181", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0730973654", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "sk-SK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "lv-LV"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["7871250/", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 8610/07", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["686788-8", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0, 1], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, "es-ES"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8013407 614778", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GW5S71VL8A", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], "el-CY"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8904394357", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0KZ6G3AB4VACWE", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Y6HLB4YR", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3 977 -701", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "cs-CZ"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1], "fr-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1], "pt-PT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2, 0, 2], "nl-NL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0, 1], "en-GB"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0/1/52 24 78", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["99/1337/6", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "uk-UA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["JL3FZC1S", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [null, "mt-MT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["7/ 65601", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["699155028", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["V+6EFNYDM7", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["633 8 17/-", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "de-AT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "is-NOT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [" 09049/ 4", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[2], "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["D7ZL5+DD455AAE", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 1, 1], "pl-PL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2907330525-318", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+KNCW2+-TAW", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "fr-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, "sk-SK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "pl-PL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["G2LY+G93GG6AJG", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EKXMMY18BBDG1V", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "de-AT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["41484550540", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "es-AR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6987368250", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["95317311838", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["FDJ1SVDF", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/7529396 ", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["959574703273", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 1, 3], "sk-SK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6999093105", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["VMHY74K-B2PM", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "de-DE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["63893441992", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["YB4GJFTHP5GHD-", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9H1-X6T9A5ND9M2Z", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7535952375", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["11582436/5/66", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[0, 1, 3], "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-7/183942-2547", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [" -4 39 /", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9 28 53-", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "sk-SK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["97KZ8DP-6WM", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["J4HE01AP4258", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 1], "el-GR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["81 808 5 ", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8205966187140", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "sl-SI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["642243582", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6/ 76 -925691", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["XY2SX9L5BDMH+XDY", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2], "sk-SK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["007566696", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["532+TL1-", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["16261172204", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 3, 2], "sl-SI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["35325958683", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["063682718", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["023663066200", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2299684050205", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["HKK-DPDHFT6N4-", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["T08YADVDHGHGP", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["66/8303150286/", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["94844/6198840", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 1, 3], "pl-PL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2, 1, 3], "es-AR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["592345736", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 0], "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["YF+HG1RRS+27D", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["5641165374605", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5360543116371", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["07/53586 7-6", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["25095935/013-7", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["TTYFA-YGF+", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "en-US"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0, 2, 2], "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-5-MNYSESJY", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["1762148812147", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[], "fr-FR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["299336599", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2], "pl-PL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6572319955577", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["60511-  ", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2], "uk-UA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["7+H53EG5M7TJ158M", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["-CSM4CMW207", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["FTH7XSJ2", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "el-GR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["XLN+3A18CX4N653V", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["7-37036 4/", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["406057518", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "is-NOT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["7/42542 269", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/40965 1174226", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["226947887284", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["88588-670/", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [0, "el-CY"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1, 0, 0], "en-US"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-81-7 2/", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["YKVY9JG5+1YE", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1613508982403", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-448868197", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9-292885/", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 0, 0], "hr-HR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["W2PPP0RHB", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 1, 2], "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["57EZD+NZBD2Y-9", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["235839098", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["92568992175", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["YHA9V1TF4", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[2, 0, 0], "cs-CZ"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4ZGKRX+CC", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["86/3968/", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["339152217847", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["3 0000774", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3], "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0 3-2 /3/28", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["M+4RD3W72T", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5585242599730", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["WHC8BWM7MPW90DR8", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["VC8MNBW0VCW5D8CG", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5261696356489", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8M4+HY7C9ZV4M5MF", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "pt-BR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [" 65 5- 5/5", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["58896749491", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["7711640 651", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["545CCEMW", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [0, "fr-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6099209543076", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["3877103447749", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2], "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2, 0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["74 071/733 / 8", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1W65-R-X5E+0CL", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["000025829585", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3982399964014", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["503360860057", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7073--3 ", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["F9GAKN4VG", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/7 02034-65732", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3], "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "pt-BR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["842912151", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["5FRDYLZ1", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["171344096201", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [1, "el-GR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "mt-MT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0574427033385", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3], "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["K8R2M+00", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["385720267908", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["V4B63TWT-+LZ6AD+", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["8 337879113/9", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 0, 3], "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["W881CMPW2CT+LG", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5WF1MB8LXP-KDX0X", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["D8NW7F-P", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["W28S-AABGCB1RY9B", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["X8LK80LPL3J8", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["RM-PJRJ085W5+", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6 26321 6", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["461-80-/-8", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "de-AT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "pl-PL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["L4Y77Y9V", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 0], "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6HH89W3SM", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1301318527", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["YJ9JK4SZZK-3", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DYGZRK55YSHGM", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["NV4D0PNB", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "sk-SK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["/56844-5", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "hr-HR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["161764794", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5XL64EJBSD6Y3+", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["YR8PV5T7KY5", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 0, 1], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2], "hu-HU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["HJ1W+1-9SXW-2HHM", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+RRNGCW9J0MYBNR", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 1], "de-AT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3855-089-722/", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EVAVB0M5W+D2", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], "fr-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "de-DE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[3], "pt-PT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6345 947958", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["8076624891", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["94968388797", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["V9BXM3BM136GP", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["398692248107", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-17 7983", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 2], "en-US"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["49950141083", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [3, "pt-BR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0, 0, 3], "dk-DK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["85993602889", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9803/7-28160 ", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["495783911839", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [1, "dk-DK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["TVD6GZVXLZ95+", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7/ 3 181", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["99693135617", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/981239 ", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["73LFLR+8BJPK74A", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["RMFB0XM5", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-+Z458EP1A4K9-S", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["4HWSZ-YH5AP6", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["56R8THENNG9", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-88214501- ", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3HH2KL6C", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["8386831013", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], "fr-FR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["95848630527-9", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["  9/0/220", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 6085018", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9H2W8GE-BW3SG", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5PY5G1V8C", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6797082638", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-100092558", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["31645800721", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6Z1WS1B8", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["P7KPC90EL", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 8-31592-", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], "cs-CZ"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6/56 3332", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1+NH2B2E", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["78AD+S94VP1HC-XB", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5NW0BZ0MRV", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["876378911076", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["KJ79N76Y6G7RH-7Y", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["28508225732", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["522041799949", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[0, 3, 3], "pt-PT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-946896- ", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[2], "de-DE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[3, 2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["/1 0967 519", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 0], "sv-SE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "el-GR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["338675682", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[1, 0, 1], "el-GR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["SS1R4NTHHB+73J1N", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6208821 7", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0CLS0W266RK4BYW", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["91141860658", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["E0WAV-LT+LM", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["307813352692", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 3], "en-IE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["GV9C-2+602P3", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "fi-FI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2923810356541", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["070 1197 1", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["1115360-05 0", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["YX-ML9E7BCRCWJ+B", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4545286522", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8964032455019", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-6-1386765/", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["5320460866", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["0626083434", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["286/19394", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 23079/06", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["7361675724", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2790-12-4 1", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "cs-CZ"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1422259795-83", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["3TWZ6-1Z3TD7D18D", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["04441 691", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[2, 1, 0], "en-GB"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["J3EE79WZHZ15", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["450766101", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [2, "is-NOT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8NPT-2M+", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DG1ER04BP", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "fi-FI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0L3E952ZRZ8ZMD8F", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 0, 1], "sv-SE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["62/--/412", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["25274670746", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "uk-UA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "uk-UA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2], "en-US"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[], "es-ES"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["486763164", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["821263448", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["M+WH6H275F7DM", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2L+VS+G5HA7", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5435780722", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["35995055465", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 0, 2], "fi-FI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["692033304", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["4642764318", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["FL83AE49PC", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], "es-AR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["657143055", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["AWNPC-CRYL2T8R7", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["902791-48/2--3", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["390247093815", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [3, "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-5-381/87-", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["911223357", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["809973260006", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Z-MTZPCCL3PMZG9", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["941040733", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 1/13769 4258", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["KR11FJGXP+GH4P", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7CD8V33LPVYHCE", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["G8L8185-8", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5  62-75/9", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["5-1KR1M4+ADTF3", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["215414112", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 3, 2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["33/ 4558651562", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4867242002", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["35 864 2", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["P7MVTAFAZ", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["K8YCG4+B0FG", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["E1F9KJHL", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["199/ 74 3539", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5178  7/5170", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[2, 3], "cs-CZ"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9444131388", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2478938725527", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0--9529631", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["79/7///7/73--6", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "pt-BR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["J8Y4XWYNKD44LY", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["8/488794574723", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["BRSK0KVER", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["8/357743", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[1, 1], "nl-NL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["252279209645", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["326897109381", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MY1-D-3AE", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-287/5786", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["KJS1STYNZH", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["6087417824747", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6049448791", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["20789932925", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6707146883701", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["Y0VK57PTV7PT", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9 68166091648 ", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["92831070594-9", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7081450775", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["//385---68/-0 ", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["295 -38230/91/", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0, 3], "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["59649566244 98", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["45057519108", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2159-5 43779", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "nl-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4178037509", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["85323226601761", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00871548863", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5SML4BZF02GPE", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["J5N+5Y8CS7TZPVTB", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[], "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-327TY71P9HS", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["- 0-89-5 94", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], "sv-SE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["GSP+07L28SS7R", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[3, 3], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[3, 1], "es-AR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["YTJ5WZP8J9", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["23373730", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "cs-CZ"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["10433816119", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2], "es-AR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["S2J55E+CJG7A", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["N-ADLPRWJ", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 1], "is-NOT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["VM924CK1-F9CF", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 3, 1], "el-CY"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2, 1, 2], "uk-UA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0], "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["YZYEBJ7YXD", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-/9-4/13735", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 1, 2], "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["90/20473/9-14", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/618542535811", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "fr-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["348361597", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["KKHGTPKZ-K1", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["942522034390", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 2, 3], "hu-HU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+TWST57ZW3VTEN+", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "pl-PL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["25J2JRMX081", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6- 7/2945/-013", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["BLEY15R7PEYB", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Z53G3+9PF", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["376380172", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6305909011", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["177170652", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2400438901261", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["F+GNZ-R70", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0144220143", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["XTW+11KT+CTNR+X1", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8492509121", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["H+CSPR8F53N", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Z1H+S6XSF", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["47WNX3Y+6", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EN4D8HCJA", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["NL7DJ0LT401HX", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["3 8 8297 74962", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0623884029787", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[1, 2], "uk-UA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "lv-LV"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["616916989254 9", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MX+SZ5G53", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [null, "en-IE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["C2N55HWEF", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-BDDJGDXSCCE726", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 0, 3], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["/1-533951", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["8265673340165", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7-63JFL4", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["06-64418205", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9M9D74C8FNV0L9", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["R+DK+MWXZZX3CJMR", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/83/13 8 2", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["-/1515277758/", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["92939610404", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["002332577645", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["855816889", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5454536647841", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[2, 2, 0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["RHS4V2-5GKL500", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["AFAK8EKK", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-868-6 13-9/ ", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["494743990", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 0, 2], "ro-RO"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4978767855848", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["78973306431", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 1], "fr-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["VLP32JJS8SJ", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/-8- 4920", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["FB7M3WBJKXPVZJ2", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "en-US"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["009695343111", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+HB6CEVC4Z3Y", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [3, "es-ES"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["BVFWMVM2PHVFFDJF", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "en-US"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["717487/2/7/ 31", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2], "nl-NL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["--9-72/6-0576 ", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["401937217025", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3568035889", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 3], "lt-LT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1, 1], "dk-DK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4246/0-4-2-/00", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["64-4388 ", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3623390219", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 3, 0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["72897599256", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["113284445", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MVXTSMZZSC", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "hu-HU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["300/2021 ", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 84502-20", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["THJG-N0H", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2181311421855", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 62847171", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5808350547", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 0, 2], "en-US"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3255360818", "sk-SK"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [3, "el-GR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2, 2, 3], "mt-MT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["DW2RR7FE10GNR", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["33-6A70Z", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4-9263969-028", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["200046006588", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["148-36130528 /", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["987964748113", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["59065995635", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["XNWWK4KS", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["--22015653 7", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["3NBVBF1T-EAY6SP", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["784157352636", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9-9-726/9/", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[], "es-AR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["VEHHL6Y6", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["870742950", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], "nl-BE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-35076-41-", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4898297945106", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [2, "mt-MT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "fr-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["365254 2", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["709884-20", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["91-768-1 57", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["1998205983", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["23-37 0436", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ZVP3L0SG", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["150778765", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4/969620", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 1, 3], "en-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1, 2, 1], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["67651269561", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["JHMDREBZM", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+A9XGWDVYDYLT9", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 3, 1], "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2, 1], "is-NOT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9443682831", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9 86--660", "nl-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["489162295", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["41394279309", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3], "cs-CZ"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["CLVNGXG6L68WVC", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "hu-HU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4KL91FW6CD", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["3 2-//165/1802", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["26  1/37-0-38", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "en-IE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["640364585294", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["41/08 07", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0822351679837", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["NBPS7WLHX", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5151601948005", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3], "de-AT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["422594600", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[0, 0, 2], "es-ES"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["WXPS+6VJ0WFXJ", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "ro-RO"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0736270976920", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["8558330980", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 3, 1], "hu-HU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["F5-1GHFY", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["38 060972/1", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-WZ8+0G94-93VZ8", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["F+SVAMMC4F", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["569524659", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 0, 1], "et-EE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["LV5GAAR+5", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["X7FRL4KY8V14", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["LH7YH+NF4", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GHW8WVFB6TL", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["64710929815", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9750709904775", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/03/5 8144  8", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["28345/92- 256", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["2+C9XS0YV", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["396116415", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["80181219723", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 0, 3], "nl-NL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["714 - -02 1", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["73749315021", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 13163-24", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["XGKAP4KRMWZBG", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["-0128190", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3W+R3XNWJGJEJM", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["VZ0GDX9Y99-8-", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "hr-HR"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-/03831/3", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EYWL2-VB", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GWSNCD-VX", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "de-AT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["68154852104", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["725675253", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MWMAVTWD9TDK", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[2, 3], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2, 3, 2], "cs-CZ"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["595422 90", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+SDBKF-SE", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DET0---M3PXT18BJ", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["14441-51", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["PBR2TB66", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["77727/1578", "hu-HU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "en-IE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9 -38-42116", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["N7DZZ97MTT0Z97", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "sv-SE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4LG1WVVDAEZ1S", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2737132387110", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1183490895", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1SAD2-A2286XWGNV", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["70684994850", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[2, 2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["276472861908", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DLJYX5LSYRHKMD9W", "es-ES"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["03183526909", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["A27-1NLXME5V2H", "it-IT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JM9L5KTT64N74-", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2754254168 ", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "dk-DK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3778917282944", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["94-2-140992 -5", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["107881803", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["AV9M3EB1HY", "de-AT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/8- 3  -/655", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["VMLH7GKK-KAT4XE2", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["L0B44EPD-ME", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[1, 1], "en-GB"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["92607243204", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["8G+GB5+0", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6946020676633", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["30624200526", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["//465067022/98", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5409643875088", "fr-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 0, 3], "bg-BG"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2+YA320+9WJ", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6BHNZWGPN738MXL", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["YPTW6+E9SWX", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5R9G-MG5YSVE", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["2913704833636", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["111770883", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["RX+K2JT5HT", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["J4+GL5YT-ZVHJNF3", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["0125430894510", "en-US"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["LV0K5KR-", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8725-4/192", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], "it-IT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9XYCJ9Y+", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["08 7868/090", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/5629/66 609", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["PJ1XD27WKB4", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 1], "fr-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["899498540", "lv-LV"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0456017907919", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["02-65586", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[0], "sk-SK"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, "sv-SE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3/656-21960122", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "uk-UA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["89  9-1536709", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/1/63-/8/-/617", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "nl-NL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+0+6BH35MWZ7", "el-CY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1/44 420 0", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["954317280", "dk-DK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["81227329412", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["XYSN893TFM5KMX30", "pt-PT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3837371041977", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["587026432438", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1839286485", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["6857-06/0", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["R5BF21N+71NE", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["242239332", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["3268093303", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GG69NLBDFLB", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["841144848", "en-IE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["635187945082", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 440 288", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["J06J1XZY", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 0, 2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["S5LJX1YC187X9", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["82417358467", "en-GB"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["75 4486-- ", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["48207-4757", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "fr-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["SMZ6MJCP68D", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 1, 3], "el-CY"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4714726318", "fr-BE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 2], "en-GB"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["575555974222", "lt-LT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9/93  -6", "de-DE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["SRA8C6A-8", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["4802625471", "mt-MT"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "lb-LU"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["192966607", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["H1-WBVEA-5T", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "fr-CA"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3564151833258", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["0V29AJW89C3-4X", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["495TVL995", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["993038214", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["446116747", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["656/-/2 /6", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0A044YLN", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MD6AVKENYSF", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["288417 05-1 16", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["2- 77407", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["LPH94K6KYLR4EB-Z", "sv-SE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DWMFVCJ5B6EK3V", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5286031356", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["TXTR504M", "uk-UA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["572654113", "sl-SI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2304109664", "fi-FI"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["33 43183", "en-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/137/5742270", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/81-1-80  ", "fr-FR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["236193-5 8 836", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [3, "is-NOT"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["464080829", "hr-HR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["55G1W5307N", "fr-CA"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["HY0EPVJ73896P8H", "pt-BR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["892078223863", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-062492  0", "lb-LU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5-8082-0553", "et-EE"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2XHRX+YFNTND55EC", "sk-SK"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 0, 3], "en-GB"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6872141462", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["38761500491", "es-AR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["765709216-", "cs-CZ"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["E5-Z7J28", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[], "sl-SI"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6BFDP19RWGXHJ", "nl-NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-JEGE+C6S4F", "ro-RO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2/0/ 490653-89", "pl-PL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["49141564580", "bg-BG"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1B64BZ48P4N+X", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [[1, 1], "sv-SE"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["/2837631/724", "el-GR"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["NZW0B8K16X+RW2", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["349791902", null], "fn": "default"}, "expect": {"err": "Error"}}
