@@ -1,0 +1,76 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isBase64.js"
+  ],
+  "target": "dest/lib_isbase64/lib_isbase64.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "abcXYZ019+/=_-",
+                "max": 9
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "urlSafe": "bool",
+                "padding": "bool"
+              }
+            },
+            {
+              "record": {
+                "urlSafe": "bool"
+              }
+            },
+            {
+              "record": {
+                "padding": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            {
+              "int": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
