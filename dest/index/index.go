@@ -109,7 +109,7 @@ import (
 )
 
 // Version is the library version.
-const Version = "13.15.26"
+const Version = "13.15.35"
 
 // Validator maps each exported name of the JS default export to its port: a function, or a constant value
 // (version string, locale lists).
