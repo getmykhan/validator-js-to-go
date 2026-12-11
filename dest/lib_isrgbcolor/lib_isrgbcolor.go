@@ -12,9 +12,9 @@ import (
 )
 
 var rgbColor = jsre.New(`^rgb\((([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5]),){2}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\)$`, "")
-var rgbaColor = jsre.New(`^rgba\((([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5]),){3}(0?\.\d\d?|1(\.0)?|0(\.0)?)\)$`, "")
+var rgbaColor = jsre.New(`^rgba\((([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5]),){3}(0?\.\d+|1(\.0+)?|0(\.0+)?)\)$`, "")
 var rgbColorPercent = jsre.New(`^rgb\((([0-9]%|[1-9][0-9]%|100%),){2}([0-9]%|[1-9][0-9]%|100%)\)$`, "")
-var rgbaColorPercent = jsre.New(`^rgba\((([0-9]%|[1-9][0-9]%|100%),){3}(0?\.\d\d?|1(\.0)?|0(\.0)?)\)$`, "")
+var rgbaColorPercent = jsre.New(`^rgba\((([0-9]%|[1-9][0-9]%|100%),){3}(0?\.\d+|1(\.0+)?|0(\.0+)?)\)$`, "")
 var startsWithRgb = jsre.New(`^rgba?`, "")
 
 // IsRgbColor ports isRgbColor(str, options) and the legacy isRgbColor(str, includePercentValues).

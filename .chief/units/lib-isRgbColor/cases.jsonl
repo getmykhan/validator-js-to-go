@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1699582, "source": "src/lib/isRgbColor.js", "source_sha256": "87f99a400aaa88aa3e777ac4e27a6f057b69605a00a82718cef8cda25594f08a", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1335621, "source": "src/lib/isRgbColor.js", "source_sha256": "dad2a7891ef7cbebc77c8690c4f82cf5e94281b1e9fcab1ac0826d4213633c4d", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["rgb(0,0,0)"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["rgb(255,255,255)"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["rgba(0,0,0,0)"], "fn": "default"}, "expect": {"ok": true}}
@@ -15,12 +15,12 @@
 {"call": {"args": ["rgb()"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["rgba(0,0,0)"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["rgba(255,255,255,2)"], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["rgba(255,255,255,.123)"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["rgba(255,255,255,.123)"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["rgba(255,255,256,0.1)"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["rgb(4,4,5%)"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["rgba(5%,5%,5%)"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["rgba(3,3,3%,.3)"], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["rgba(5%,5%,5%,.321)"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["rgba(5%,5%,5%,.321)"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["rgb(101%,101%,101%)"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["rgba(3%,3%,101%,0.3)"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["rgb(101%,101%,101%) additional invalid string part"], "fn": "default"}, "expect": {"ok": false}}
