@@ -19,3 +19,131 @@
 {"fn": "default", "args": ["1", {"allow_primitives": true}]}
 {"fn": "default", "args": ["[]"]}
 {"fn": "default", "args": ["{\"a\":}"]}
+{"fn": "default", "args": ["{ \"key\": \"value\" }", {"allow_any_value": true}]}
+{"fn": "default", "args": ["{ \"key\": \"value\" }", {"allow_any_value": false}]}
+{"fn": "default", "args": ["{ \"key\": \"value\" }", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["{ \"key\": \"value\" }", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["{ \"key\": \"value\" }", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["{ \"key\": \"value\" }", {"allow_any_value": null}]}
+{"fn": "default", "args": ["{ \"key\": \"value\" }", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["{ \"key\": \"value\" }", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["{}", {"allow_any_value": true}]}
+{"fn": "default", "args": ["{}", {"allow_any_value": false}]}
+{"fn": "default", "args": ["{}", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["{}", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["{}", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["{}", {"allow_any_value": null}]}
+{"fn": "default", "args": ["{}", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["{}", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["[]", {"allow_any_value": true}]}
+{"fn": "default", "args": ["[]", {"allow_any_value": false}]}
+{"fn": "default", "args": ["[]", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["[]", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["[]", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["[]", {"allow_any_value": null}]}
+{"fn": "default", "args": ["[]", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["[]", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["null", {"allow_any_value": true}]}
+{"fn": "default", "args": ["null", {"allow_any_value": false}]}
+{"fn": "default", "args": ["null", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["null", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["null", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["null", {"allow_any_value": null}]}
+{"fn": "default", "args": ["null", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["null", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["false", {"allow_any_value": true}]}
+{"fn": "default", "args": ["false", {"allow_any_value": false}]}
+{"fn": "default", "args": ["false", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["false", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["false", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["false", {"allow_any_value": null}]}
+{"fn": "default", "args": ["false", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["false", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["true", {"allow_any_value": true}]}
+{"fn": "default", "args": ["true", {"allow_any_value": false}]}
+{"fn": "default", "args": ["true", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["true", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["true", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["true", {"allow_any_value": null}]}
+{"fn": "default", "args": ["true", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["true", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["\"RFC8259\"", {"allow_any_value": true}]}
+{"fn": "default", "args": ["\"RFC8259\"", {"allow_any_value": false}]}
+{"fn": "default", "args": ["\"RFC8259\"", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["\"RFC8259\"", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["\"RFC8259\"", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["\"RFC8259\"", {"allow_any_value": null}]}
+{"fn": "default", "args": ["\"RFC8259\"", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["\"RFC8259\"", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["42", {"allow_any_value": true}]}
+{"fn": "default", "args": ["42", {"allow_any_value": false}]}
+{"fn": "default", "args": ["42", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["42", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["42", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["42", {"allow_any_value": null}]}
+{"fn": "default", "args": ["42", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["42", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["0", {"allow_any_value": true}]}
+{"fn": "default", "args": ["0", {"allow_any_value": false}]}
+{"fn": "default", "args": ["0", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["0", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["0", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["0", {"allow_any_value": null}]}
+{"fn": "default", "args": ["0", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["0", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["-1.5e3", {"allow_any_value": true}]}
+{"fn": "default", "args": ["-1.5e3", {"allow_any_value": false}]}
+{"fn": "default", "args": ["-1.5e3", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["-1.5e3", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["-1.5e3", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["-1.5e3", {"allow_any_value": null}]}
+{"fn": "default", "args": ["-1.5e3", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["-1.5e3", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["01234", {"allow_any_value": true}]}
+{"fn": "default", "args": ["01234", {"allow_any_value": false}]}
+{"fn": "default", "args": ["01234", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["01234", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["01234", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["01234", {"allow_any_value": null}]}
+{"fn": "default", "args": ["01234", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["01234", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["'nope'", {"allow_any_value": true}]}
+{"fn": "default", "args": ["'nope'", {"allow_any_value": false}]}
+{"fn": "default", "args": ["'nope'", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["'nope'", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["'nope'", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["'nope'", {"allow_any_value": null}]}
+{"fn": "default", "args": ["'nope'", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["'nope'", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["{ key: \"value\" }", {"allow_any_value": true}]}
+{"fn": "default", "args": ["{ key: \"value\" }", {"allow_any_value": false}]}
+{"fn": "default", "args": ["{ key: \"value\" }", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["{ key: \"value\" }", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["{ key: \"value\" }", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["{ key: \"value\" }", {"allow_any_value": null}]}
+{"fn": "default", "args": ["{ key: \"value\" }", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["{ key: \"value\" }", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["", {"allow_any_value": true}]}
+{"fn": "default", "args": ["", {"allow_any_value": false}]}
+{"fn": "default", "args": ["", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["", {"allow_any_value": null}]}
+{"fn": "default", "args": ["", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["  ", {"allow_any_value": true}]}
+{"fn": "default", "args": ["  ", {"allow_any_value": false}]}
+{"fn": "default", "args": ["  ", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["  ", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["  ", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["  ", {"allow_any_value": null}]}
+{"fn": "default", "args": ["  ", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["  ", {"allow_any_value": false, "allow_primitives": true}]}
+{"fn": "default", "args": ["\"\u00e9\"", {"allow_any_value": true}]}
+{"fn": "default", "args": ["\"\u00e9\"", {"allow_any_value": false}]}
+{"fn": "default", "args": ["\"\u00e9\"", {"allow_any_value": 1}]}
+{"fn": "default", "args": ["\"\u00e9\"", {"allow_any_value": 0}]}
+{"fn": "default", "args": ["\"\u00e9\"", {"allow_any_value": "x"}]}
+{"fn": "default", "args": ["\"\u00e9\"", {"allow_any_value": null}]}
+{"fn": "default", "args": ["\"\u00e9\"", {"allow_any_value": true, "allow_primitives": false}]}
+{"fn": "default", "args": ["\"\u00e9\"", {"allow_any_value": false, "allow_primitives": true}]}

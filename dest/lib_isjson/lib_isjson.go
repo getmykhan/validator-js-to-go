@@ -16,7 +16,7 @@ func IsJSON(str any, opts ...any) (bool, error) {
 		return false, err
 	}
 	s := str.(string)
-	o, err := jsopt.Merge(opts, 0, map[string]any{"allow_primitives": false})
+	o, err := jsopt.Merge(opts, 0, map[string]any{"allow_primitives": false, "allow_any_value": false})
 	if err != nil {
 		return false, nil
 	}
@@ -28,6 +28,9 @@ func IsJSON(str any, opts ...any) (bool, error) {
 	var obj any
 	if dec.Decode(&obj) != nil {
 		return false, nil
+	}
+	if jsopt.Truthy(o["allow_any_value"]) {
+		return true, nil
 	}
 	switch v := obj.(type) {
 	case nil:
