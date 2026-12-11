@@ -1,0 +1,14 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/equals.js"
+  ],
+  "target": "dest/lib_equals/lib_equals.go",
+  "api": {
+    "default": {"args": [{"str": {"chars": "ascii", "max": 5}}, {"oneof": [{"str": {"chars": "ascii", "max": 5}}, "null", {"int": [0, 3]}]}]}
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
