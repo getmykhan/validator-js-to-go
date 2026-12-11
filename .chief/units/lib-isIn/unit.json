@@ -1,0 +1,105 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isIn.js"
+  ],
+  "target": "dest/lib_isin/lib_isin.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "abc12",
+                "max": 3
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "list": {
+                "oneof": [
+                  {
+                    "str": {
+                      "chars": "abc12",
+                      "max": 2
+                    }
+                  },
+                  {
+                    "int": [
+                      0,
+                      3
+                    ]
+                  },
+                  "null",
+                  {
+                    "list": {
+                      "int": [
+                        0,
+                        2
+                      ]
+                    },
+                    "max": 2
+                  }
+                ]
+              },
+              "max": 4
+            },
+            {
+              "record": {
+                "a": {
+                  "int": [
+                    0,
+                    1
+                  ]
+                },
+                "ab": "bool",
+                "1": "null"
+              }
+            },
+            {
+              "str": {
+                "chars": "abc12",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            },
+            "bool"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

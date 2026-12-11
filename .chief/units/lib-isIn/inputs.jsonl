@@ -1,0 +1,37 @@
+{"fn": "default", "args": ["foo", "foobar"]}
+{"fn": "default", "args": ["bar", "foobar"]}
+{"fn": "default", "args": ["foobar", "foobar"]}
+{"fn": "default", "args": ["", "foobar"]}
+{"fn": "default", "args": ["foobarbaz", "foobar"]}
+{"fn": "default", "args": ["barfoo", "foobar"]}
+{"fn": "default", "args": ["foo", ["foo", "bar"]]}
+{"fn": "default", "args": ["bar", ["foo", "bar"]]}
+{"fn": "default", "args": ["foobar", ["foo", "bar"]]}
+{"fn": "default", "args": ["barfoo", ["foo", "bar"]]}
+{"fn": "default", "args": ["", ["foo", "bar"]]}
+{"fn": "default", "args": ["1", ["1", "2", "3"]]}
+{"fn": "default", "args": ["2", ["1", "2", "3"]]}
+{"fn": "default", "args": ["3", ["1", "2", "3"]]}
+{"fn": "default", "args": ["4", ["1", "2", "3"]]}
+{"fn": "default", "args": ["", ["1", "2", "3"]]}
+{"fn": "default", "args": ["1", ["1", "2", "3", {"foo": "bar"}, null, {"toString": "test"}]]}
+{"fn": "default", "args": ["2", ["1", "2", "3", {"foo": "bar"}, null, {"toString": "test"}]]}
+{"fn": "default", "args": ["3", ["1", "2", "3", {"foo": "bar"}, null, {"toString": "test"}]]}
+{"fn": "default", "args": ["", ["1", "2", "3", {"foo": "bar"}, null, {"toString": "test"}]]}
+{"fn": "default", "args": ["4", ["1", "2", "3", {"foo": "bar"}, null, {"toString": "test"}]]}
+{"fn": "default", "args": ["foo"]}
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": ["foo", {"foo": 1, "bar": 2, "foobar": 3}]}
+{"fn": "default", "args": ["bar", {"foo": 1, "bar": 2, "foobar": 3}]}
+{"fn": "default", "args": ["foobar", {"foo": 1, "bar": 2, "foobar": 3}]}
+{"fn": "default", "args": ["foobarbaz", {"foo": 1, "bar": 2, "foobar": 3}]}
+{"fn": "default", "args": ["barfoo", {"foo": 1, "bar": 2, "foobar": 3}]}
+{"fn": "default", "args": ["", {"foo": 1, "bar": 2, "foobar": 3}]}
+{"fn": "default", "args": ["1", {"1": 3, "2": 0, "3": 1}]}
+{"fn": "default", "args": ["2", {"1": 3, "2": 0, "3": 1}]}
+{"fn": "default", "args": ["3", {"1": 3, "2": 0, "3": 1}]}
+{"fn": "default", "args": ["4", {"1": 3, "2": 0, "3": 1}]}
+{"fn": "default", "args": ["", {"1": 3, "2": 0, "3": 1}]}
+{"fn": "default", "args": ["a"]}
+{"fn": "default", "args": ["", ""]}
+{"fn": "default", "args": ["", "abc"]}
