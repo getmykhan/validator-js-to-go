@@ -1,0 +1,59 @@
+{"fn": "default", "args": ["domain.com"]}
+{"fn": "default", "args": ["dom.plato"]}
+{"fn": "default", "args": ["a.domain.co"]}
+{"fn": "default", "args": ["foo--bar.com"]}
+{"fn": "default", "args": ["xn--froschgrn-x9a.com"]}
+{"fn": "default", "args": ["rebecca.blackfriday"]}
+{"fn": "default", "args": ["1337.com"]}
+{"fn": "default", "args": ["abc"]}
+{"fn": "default", "args": ["256.0.0.0"]}
+{"fn": "default", "args": ["_.com"]}
+{"fn": "default", "args": ["*.some.com"]}
+{"fn": "default", "args": ["s!ome.com"]}
+{"fn": "default", "args": ["domain.com/"]}
+{"fn": "default", "args": ["/more.com"]}
+{"fn": "default", "args": ["domain.com�"]}
+{"fn": "default", "args": ["domain.co m"]}
+{"fn": "default", "args": ["domain.co m"]}
+{"fn": "default", "args": ["domain.co m"]}
+{"fn": "default", "args": ["domain.co m"]}
+{"fn": "default", "args": ["domain.co m"]}
+{"fn": "default", "args": ["domain.co m"]}
+{"fn": "default", "args": ["domain.co m"]}
+{"fn": "default", "args": ["domain.co　m"]}
+{"fn": "default", "args": ["domain.com"]}
+{"fn": "default", "args": ["domain.co﷚m"]}
+{"fn": "default", "args": ["domain.co￴m"]}
+{"fn": "default", "args": ["domain.com©"]}
+{"fn": "default", "args": ["example.0"]}
+{"fn": "default", "args": ["192.168.0.9999"]}
+{"fn": "default", "args": ["192.168.0"]}
+{"fn": "default", "args": ["example.com.", {"allow_trailing_dot": true}]}
+{"fn": "default", "args": ["example.0", {"require_tld": false}]}
+{"fn": "default", "args": ["192.168.0", {"require_tld": false}]}
+{"fn": "default", "args": ["192.168.0.9999", {"require_tld": false}]}
+{"fn": "default", "args": ["example.0", {"allow_numeric_tld": true, "require_tld": false}]}
+{"fn": "default", "args": ["192.168.0", {"allow_numeric_tld": true, "require_tld": false}]}
+{"fn": "default", "args": ["192.168.0.9999", {"allow_numeric_tld": true, "require_tld": false}]}
+{"fn": "default", "args": ["*.example.com", {"allow_wildcard": true}]}
+{"fn": "default", "args": ["*.shop.example.com", {"allow_wildcard": true}]}
+{"fn": "default", "args": ["abc.efg.g1h.", {"allow_trailing_dot": true, "allow_underscores": true, "allow_numeric_tld": true}]}
+{"fn": "default", "args": ["as1s.sad3s.ssa2d.", {"allow_trailing_dot": true, "allow_underscores": true, "allow_numeric_tld": true}]}
+{"fn": "default", "args": ["google.com"]}
+{"fn": "default", "args": ["google.l33t"]}
+{"fn": "default", "args": ["google.com", {"allow_numeric_tld": true}]}
+{"fn": "default", "args": ["google.l33t", {"allow_numeric_tld": true}]}
+{"fn": "default", "args": ["example.com"]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com"]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com", {"ignore_max_length": true}]}
+{"fn": "default", "args": ["例え.テスト"]}
+{"fn": "default", "args": ["localhost", {"require_tld": false}]}
+{"fn": "default", "args": ["example.123"]}
+{"fn": "default", "args": ["example.123", {"allow_numeric_tld": true}]}
+{"fn": "default", "args": ["ex_ample.com", {"allow_underscores": true}]}
+{"fn": "default", "args": ["xn--bcher-kva.com"]}
+{"fn": "default", "args": ["example.c m"]}
+{"fn": "default", "args": ["a.b"]}
+{"fn": "default", "args": ["-a.com"]}
+{"fn": "default", "args": ["a-.com"]}
+{"fn": "default", "args": ["ex.😀😀"]}

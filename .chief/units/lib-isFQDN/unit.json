@@ -1,0 +1,85 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isFQDN.js"
+  ],
+  "target": "dest/lib_isfqdn/lib_isfqdn.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "ab.-_*0z\u00e9\uff21",
+                "max": 12
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "require_tld": "bool",
+                "allow_underscores": "bool",
+                "allow_trailing_dot": "bool",
+                "allow_numeric_tld": "bool",
+                "allow_wildcard": {
+                  "oneof": [
+                    "bool",
+                    {
+                      "int": [
+                        0,
+                        1
+                      ]
+                    }
+                  ]
+                },
+                "ignore_max_length": "bool"
+              }
+            },
+            {
+              "record": {
+                "require_tld": "bool"
+              }
+            },
+            {
+              "record": {
+                "allow_wildcard": "bool",
+                "allow_trailing_dot": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

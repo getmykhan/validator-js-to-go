@@ -1,0 +1,218 @@
+{"$chief": {"elapsed_ns": 1409673, "source": "src/lib/isFQDN.js", "source_sha256": "68d1fa904bbff92e1e3875eb39da6fdc935bd53744c32d270938b0b3a1770d21", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "725d32638397be9df152952d3ca8954ca50d6ac17f4a8a7547b5af34fd633046"}, "version": 1}}
+{"call": {"args": ["domain.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["dom.plato"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["a.domain.co"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foo--bar.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["xn--froschgrn-x9a.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["rebecca.blackfriday"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1337.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["256.0.0.0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["_.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["*.some.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["s!ome.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.com/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/more.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.com\ufffd"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\u00a0m"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\u1680m"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\u2006m"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\u2028m"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\u2029m"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\u202fm"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\u205fm"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\u3000m"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\uefffm"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\ufddam"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.co\ufff4m"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.com\u00a9"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["example.0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["192.168.0.9999"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["192.168.0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["example.com.", {"allow_trailing_dot": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["example.0", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["192.168.0", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["192.168.0.9999", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["example.0", {"allow_numeric_tld": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["192.168.0", {"allow_numeric_tld": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["192.168.0.9999", {"allow_numeric_tld": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["*.example.com", {"allow_wildcard": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["*.shop.example.com", {"allow_wildcard": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["abc.efg.g1h.", {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["as1s.sad3s.ssa2d.", {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["google.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["google.l33t"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["google.com", {"allow_numeric_tld": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["google.l33t", {"allow_numeric_tld": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["example.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com", {"ignore_max_length": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\u4f8b\u3048.\u30c6\u30b9\u30c8"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["localhost", {"require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["example.123"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["example.123", {"allow_numeric_tld": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ex_ample.com", {"allow_underscores": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["xn--bcher-kva.com"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["example.c\u00a0m"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a.b"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-a.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a-.com"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ex.\ud83d\ude00\ud83d\ude00"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00b2\u01302", {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": 0, "ignore_max_length": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["[k4+E$", {"allow_numeric_tld": false, "allow_trailing_dot": true, "allow_underscores": false, "allow_wildcard": 0, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["F", {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00e9--\uff21a_\uff21\uff21z*\uff21", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/", {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"allow_numeric_tld": true, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": 1, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["`", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0.", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00e9_\uff21a-\uff21--a", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["`w\u00c9\u0131\u03a9(", {"allow_numeric_tld": false, "allow_trailing_dot": true, "allow_underscores": true, "allow_wildcard": true, "ignore_max_length": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["w", {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["dD-oz[", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-\uff21z-b\uff21\uff21*", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["`e\u03015i5\r\n", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Cu\r\n", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\udc4d\ud83c\udffd_", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["V", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ys", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["!I>", {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, {"require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\uff21\uff21zaa\uff21_-_z*\uff21", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["*aa", {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": 1, "ignore_max_length": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".\uff21z\u00e9ba", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ufb01v\u03a9p|", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".-a-a.z.\u00e9z", {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff21", {"allow_trailing_dot": true, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00e9*z", {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": false, "allow_wildcard": true, "ignore_max_length": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Yo\u0627\ud83d\ude00?x", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["U^y&?Q", {"allow_numeric_tld": true, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": true, "ignore_max_length": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["M\u00c9\ud83d\ude00\u06630Z", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u0663b\\", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a\uff210ab\u00e9\uff21\uff21", {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": false, "allow_wildcard": 0, "ignore_max_length": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(WA", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"allow_trailing_dot": true, "allow_wildcard": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"allow_numeric_tld": false, "allow_trailing_dot": true, "allow_underscores": true, "allow_wildcard": false, "ignore_max_length": true, "require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["_Y", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["@i\tf*1", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["*b-\u00e9b-*.*_0", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["| (h)Y", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["u}{dzQ", {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"allow_numeric_tld": false, "allow_trailing_dot": true, "allow_underscores": false, "allow_wildcard": 0, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00df\u00df>C+", {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["z-_bb.ab", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["azz..zb0\uff210b", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00e9b*0*-\u00e9", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Yba\u0130", {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["L", {"allow_numeric_tld": false, "allow_trailing_dot": true, "allow_underscores": true, "allow_wildcard": true, "ignore_max_length": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Z+h", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u0663\u00b2_\ufb01H", {"allow_numeric_tld": false, "allow_trailing_dot": true, "allow_underscores": false, "allow_wildcard": false, "ignore_max_length": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["k_yl6`", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%:", {"allow_trailing_dot": true, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["_", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["I", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["F4s\r\n", {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": false, "ignore_max_length": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["^", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["b\uff21\u00e90_b*\uff21", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["]", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": true, "ignore_max_length": true, "require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-.", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["teD|fF", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00e9\uff21\uff21_\u00e9.0b.**\uff21", {"allow_numeric_tld": false, "allow_trailing_dot": true, "allow_underscores": true, "allow_wildcard": false, "ignore_max_length": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_trailing_dot": true, "allow_wildcard": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\\8`d:", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u200b\u00e9\tf", {"allow_trailing_dot": true, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["b*@", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": true, "allow_wildcard": 0, "ignore_max_length": true, "require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["a\u00e9.-a--a__\u00e9", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": 0, "ignore_max_length": true, "require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": false, "allow_wildcard": 1, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": false, "allow_wildcard": false, "ignore_max_length": false, "require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["--0_-", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["*\u00dfe\u0301~%c", {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\t", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00-.ab\uff21a.a._", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["t", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00e9b\u00e90-\u00e9z.--.\uff21", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["];_", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0z**-a", {"allow_trailing_dot": true, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6\u03a9/\ufb01", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": true, "allow_wildcard": 1, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["M\u00b2", {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": false, "allow_wildcard": 1, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8UW%", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a0*\u00e9-\u00e9_\uff21z\u00e9b", {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["f#3mi", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ygM\u00b2[W", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["oi", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["lb", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["{6\":')", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["QOB$\\e", {"allow_trailing_dot": true, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00b2", {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["xh", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\r\n", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["*a_.*", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["l", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["JN_>", {"allow_numeric_tld": true, "allow_trailing_dot": false, "allow_underscores": false, "allow_wildcard": true, "ignore_max_length": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["z", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["zE", {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": false, "allow_wildcard": false, "ignore_max_length": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["-.*\u00e9_.0\u00e9", {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": true, "allow_wildcard": true, "ignore_max_length": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["R.\u0131\r\n\ufb01)", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["*", {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": false, "allow_wildcard": 0, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["j\u200bh\u0130c\ud83d\ude00", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["b*bz.", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["_0", {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": true, "allow_wildcard": true, "ignore_max_length": true, "require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\ud83d\ude00)", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": 0, "ignore_max_length": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["O-};s\u00b2", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["._\uff21000.0", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"allow_numeric_tld": false, "allow_trailing_dot": true, "allow_underscores": false, "allow_wildcard": 0, "ignore_max_length": false, "require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"allow_numeric_tld": true, "allow_trailing_dot": false, "allow_underscores": false, "allow_wildcard": 0, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["( sY", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"allow_trailing_dot": false, "allow_wildcard": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\uff21b.00_", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0.-", {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": true, "ignore_max_length": true, "require_tld": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [".0b*\uff21a*bz0_*", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["g)}%Hq", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["bDj", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Ll;wcd", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["**.0\uff21*_z-", {"allow_numeric_tld": true, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": true, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["(\ud83d\udc4d\ud83c\udffd\u200bN\u0663", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["`", {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": true, "allow_wildcard": 1, "ignore_max_length": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["j\u0131S\tzM", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hEXgq", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
