@@ -1,0 +1,133 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isPostalCode.js"
+  ],
+  "target": "dest/lib_ispostalcode/lib_ispostalcode.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789 -ABCDEFGZ",
+                "max": 10
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "enum": [
+                "AD",
+                "AT",
+                "AU",
+                "AZ",
+                "BA",
+                "BD",
+                "BE",
+                "BG",
+                "BR",
+                "BY",
+                "CA",
+                "CH",
+                "CN",
+                "CO",
+                "CZ",
+                "DE",
+                "DK",
+                "DO",
+                "DZ",
+                "EE",
+                "ES",
+                "FI",
+                "FR",
+                "GB",
+                "GR",
+                "HR",
+                "HT",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IN",
+                "IR",
+                "IS",
+                "IT",
+                "JP",
+                "KE",
+                "KR",
+                "LI",
+                "LT",
+                "LU",
+                "LV",
+                "LK",
+                "MG",
+                "MX",
+                "MT",
+                "MY",
+                "NL",
+                "NO",
+                "NP",
+                "NZ",
+                "PK",
+                "PL",
+                "PR",
+                "PT",
+                "RO",
+                "RU",
+                "SA",
+                "SE",
+                "SG",
+                "SI",
+                "SK",
+                "TH",
+                "TN",
+                "TW",
+                "UA",
+                "US",
+                "ZA",
+                "ZM",
+                "any",
+                "XX",
+                ""
+              ]
+            },
+            "null",
+            {
+              "int": [
+                0,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
