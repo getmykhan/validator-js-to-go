@@ -1,0 +1,655 @@
+{"$chief": {"elapsed_ns": 1944350, "source": "src/lib/util/algorithms.js", "source_sha256": "1ccbd522ec9aea01020c30de86e1b9870f6ca434b7986b5a7df57da933182d20", "version": 1}}
+{"call": {"args": [""], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["339284509"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["24"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["105865"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["341248142"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["5"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["24882620195035"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["658746947097"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["6"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["56"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["968982987"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["057"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["81165131090"], "fn": "iso7064Check"}, "expect": {"ok": true}}
+{"call": {"args": ["5828413561861"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["98497474"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["9426"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["8"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["07654940886838"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["032477"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["32"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["1900213332"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["8880577"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["7"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["0310602996"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["99555726537198"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["8895"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["2317338"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["530910634"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["662"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["83124245"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["347805404729"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["576910625352"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["48998482179"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["838062080"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["70569489794"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["65990567003401"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["910453279"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["9"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["00128623"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["50512378729592"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["77373700676445"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["34"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["443261"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["2467"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["25109212043821"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["42002648355132"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["4339"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["61359"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["800"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["640554160"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["1"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["3466585066285"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["7075"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["09849590459506"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["0379016"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["36998380608109"], "fn": "iso7064Check"}, "expect": {"ok": true}}
+{"call": {"args": ["0"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["799347599"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["8746"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["85764"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["76417054775958"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["1949746"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["15449"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["45167206521460"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["224633277713"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["995"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["3360175228293"], "fn": "iso7064Check"}, "expect": {"ok": true}}
+{"call": {"args": ["9993193586"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["91478586187"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["703"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["931868501432"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["6840527920"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["9776213"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["119872"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["5590365839"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["20342390463534"], "fn": "iso7064Check"}, "expect": {"ok": true}}
+{"call": {"args": ["46278133311"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["27"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["7265916877240"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["9633"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["7563"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["4724106"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["0485949"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["00061135344405"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["885053"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["47870247760868"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["95"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["8995"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["0452365429495"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["16842309677712"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["22049760385306"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["23169010763815"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["825"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["18068268548"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["228632"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["499092"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["85505"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["0357"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["17401979214"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["22970697"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["2503669994470"], "fn": "iso7064Check"}, "expect": {"ok": true}}
+{"call": {"args": ["4"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["676175875672"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["5097074"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["3093551"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["71129627971"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["591751"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["44535923100"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["95776200293"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["57"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["4109"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["765427322022"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["33981"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["912441867"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["1259"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["97460199"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["352452073"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["6445476172971"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["7008092596"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["491006"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["58119698"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["22165795"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["33413549578587"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["33981109"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["04530945516"], "fn": "iso7064Check"}, "expect": {"ok": true}}
+{"call": {"args": ["1485784"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["8164"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["2616362"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["99095242915552"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["95434144621598"], "fn": "iso7064Check"}, "expect": {"ok": true}}
+{"call": {"args": ["714346554"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["219291126038"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["76643989034123"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["371606700"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["69675491346"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["286486684056"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["29277096020756"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["549765"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["87498553132617"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["06827173708"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["3248317055157"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["62475"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["683"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["45513416704"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["289227"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["4146527348990"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["66966703575"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["13619938933981"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["5562"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["252839211933"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["08235828"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["2"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["482"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["49967119316734"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["17907"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["662539487980"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["32679634812203"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["5044348"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["518076691"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["45383635630841"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["604161346660"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["0895787"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["16185064"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["675"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["81279413006711"], "fn": "iso7064Check"}, "expect": {"ok": false}}
+{"call": {"args": ["5"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["09130782983891024004"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["7"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["22447515264429239"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["92716915943289424033"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["08"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["2092600"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": [""], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["85362135545384622106"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["02372765956246214993"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["64380524"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["4716671025923"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["786413940"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["76893788493824"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["0886848323"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["3340406731564"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["7800"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["78534252327"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["5798"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["8836"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["92057599"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["28699041676827"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["5868350458156"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["93667652922"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["55951055915976163756"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["750854429"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["85654419293850367790"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["60528956122738"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["72086236302648669127"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["8359299975671341864"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["30792639571019080"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["9226873021935549651"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["3951884582231390306"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["8554866486725669556"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["93858"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["51"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["523350854601577"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["4"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["27876"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["495727939271550"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["590519540031476"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["113137"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["60680390775566118371"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["399980275"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["1220803751225835123"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["8715262770595578243"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["1113470245747579275"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["27577371832"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["94991939350190195760"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["89405869462"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["6554368"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["02605"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["49551569038339619937"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["6920874536"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["5616357633985232"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["432765"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["1555383870396"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["29433541595238"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["452112441353636820"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["231564618919845217"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["3634889"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["0"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["303243922911245143"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["691"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["2410547922472"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["90523374428"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["727551146359"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["9249959932"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["2798"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["21626790111582262336"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["6943444411"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["011"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["1709"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["683"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["608199494827004"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["51496913223951984261"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["2901317"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["78372038"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["348465758"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["9002878850139668"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["9489"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["080252480"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["146641"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["14"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["616941364585"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["02164"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["159736669855608"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["11475164672407584510"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["045712"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["70538741860801"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["544375436264"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["456063248389224"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["8"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["3856191345351065"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["954665349"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["57435676187"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["2678933554308907200"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["818714348791814678"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["908"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["6634503180494"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["173787340"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["6741"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["03511156188207141757"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["0213955874120107870"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["663634280988"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["802776227058"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["917113"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["96124890524804327280"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["9"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["60780298858603034269"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["663772"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["85764455991700"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["22034905347109"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["03497340959104466"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["54273382248703525586"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["555919229354"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["58375457469211890432"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["3"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["216"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["96162173976970798569"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["2531925"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["27787401038935777974"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["7585854131914111875"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["6734850997771153"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["27150985683394978446"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["91858"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["3581"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["806306342720"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["9650125161929623420"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["14308357827075152"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["18822469528360"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["3106753293029232"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["2"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["188744"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["35739187393980"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["3670138089431"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["19592874245267"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["100830"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["55798057931553400182"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["191629572042"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["4725572782"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["780"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["1950763"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["0333954017588545077"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["157937297660057"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["42463983272067417911"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["7507092209869"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["72899561421694127"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["51567925622"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["7442112"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["422"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["885028645334977299"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["4151"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["1433"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["4082063501237637"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["34236988789030"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["09"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["61862885483106"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["4240"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["77469596320808026976"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["937139488474150"], "fn": "luhnCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["9683950155066226"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["8352"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["195570738419"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["58"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["296364465873"], "fn": "luhnCheck"}, "expect": {"ok": false}}
+{"call": {"args": [[4], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 44}}
+{"call": {"args": [[4, 9, 6, 5, 3, 8, 3, 0], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 236}}
+{"call": {"args": [[], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[0, 9, 2, 7, 1, 2], 4], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 36}}
+{"call": {"args": [[6, 4], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 116}}
+{"call": {"args": [[0, 1, 8, 7], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 138}}
+{"call": {"args": [[0, 3, 1, 8, 3, 9, 8], 3], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -38}}
+{"call": {"args": [[2, 1, 4, 8, 0, 9, 7], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -120}}
+{"call": {"args": [[3, 1, 7, 4, 2, 8], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 100}}
+{"call": {"args": [[9, 0], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[9], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 81}}
+{"call": {"args": [[0, 0, 0, 0, 0], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[], 4], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[1, 9, 3, 8, 9, 9, 1, 0], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 314}}
+{"call": {"args": [[], 3], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[3], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 27}}
+{"call": {"args": [[], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[8, 0, 2, 1, 7], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 55}}
+{"call": {"args": [[1], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 12}}
+{"call": {"args": [[2, 1, 0, 1, 1], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 2}}
+{"call": {"args": [[0, 1, 0, 8, 8, 8, 0, 1], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -78}}
+{"call": {"args": [[0, 1, 4, 1, 1, 6], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -33}}
+{"call": {"args": [[6], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[3], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 15}}
+{"call": {"args": [[], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[1, 7, 6, 0, 0, 4, 9, 1], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 236}}
+{"call": {"args": [[], 8], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[1, 7, 0, 5, 1], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 58}}
+{"call": {"args": [[], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[6], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 72}}
+{"call": {"args": [[1, 0, 0, 8, 4, 3, 1], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 58}}
+{"call": {"args": [[0], 3], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[6, 2, 2], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 44}}
+{"call": {"args": [[8, 7, 9, 1], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -28}}
+{"call": {"args": [[0, 8, 2, 7, 5], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -53}}
+{"call": {"args": [[1, 1, 0, 4, 4, 1, 8, 9], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 191}}
+{"call": {"args": [[6, 6, 6, 1, 7], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 107}}
+{"call": {"args": [[3, 0, 0, 4, 9, 9, 0, 2], 8], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 109}}
+{"call": {"args": [[1, 8, 1, 9], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -18}}
+{"call": {"args": [[8], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 72}}
+{"call": {"args": [[1, 2, 8, 1, 0, 0, 0], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 111}}
+{"call": {"args": [[8, 2, 1, 2, 9], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 218}}
+{"call": {"args": [[6, 8, 3, 2, 6, 1, 1], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 80}}
+{"call": {"args": [[1, 6, 0, 2, 9], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 150}}
+{"call": {"args": [[5, 8, 1, 6, 1, 4], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 173}}
+{"call": {"args": [[6, 5, 0, 1, 0], 3], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 28}}
+{"call": {"args": [[7, 8, 1, 9, 9, 8, 0, 6], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -107}}
+{"call": {"args": [[1, 0, 9, 1], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 56}}
+{"call": {"args": [[0, 5, 9, 3, 4], 4], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 36}}
+{"call": {"args": [[8, 1, 3, 0, 9, 0, 1], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 83}}
+{"call": {"args": [[7, 3, 6, 1, 9, 4, 7, 7], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -77}}
+{"call": {"args": [[0], 8], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[9, 6, 8, 2, 8, 0, 0, 5], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -57}}
+{"call": {"args": [[9], 8], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 72}}
+{"call": {"args": [[3, 0, 2, 0, 1, 1, 1, 5], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -28}}
+{"call": {"args": [[5, 6, 4, 5, 8], 8], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 163}}
+{"call": {"args": [[0, 0, 2, 4, 2, 0, 8, 2], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -68}}
+{"call": {"args": [[0, 7, 4], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 62}}
+{"call": {"args": [[3], 4], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 12}}
+{"call": {"args": [[0], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[9], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 63}}
+{"call": {"args": [[2, 3, 6], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -15}}
+{"call": {"args": [[1], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 1}}
+{"call": {"args": [[4, 1, 3, 4, 4, 8, 9, 9], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 312}}
+{"call": {"args": [[8, 1, 1, 1, 0, 5], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 49}}
+{"call": {"args": [[9, 0, 4, 0, 0], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 5}}
+{"call": {"args": [[1, 1, 5], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -4}}
+{"call": {"args": [[5, 5], 10], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 95}}
+{"call": {"args": [[7, 3, 4, 2], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 175}}
+{"call": {"args": [[9, 6, 7, 9, 1, 6], 3], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 33}}
+{"call": {"args": [[7, 3, 5, 3, 2, 1, 0], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -14}}
+{"call": {"args": [[0, 1, 9, 6], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 59}}
+{"call": {"args": [[9, 0, 8, 8, 6, 1, 5], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -25}}
+{"call": {"args": [[4], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 20}}
+{"call": {"args": [[0, 1, 4, 1, 0, 6, 0, 9], 3], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -42}}
+{"call": {"args": [[], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[9, 4, 2, 4, 3, 7], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -38}}
+{"call": {"args": [[0, 7, 8, 1, 9, 6, 6, 9], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 315}}
+{"call": {"args": [[6, 0], 4], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 24}}
+{"call": {"args": [[0, 1, 1, 6, 0, 2], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -21}}
+{"call": {"args": [[8, 7], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 8}}
+{"call": {"args": [[1, 9, 3, 1, 0, 0, 8, 8], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 88}}
+{"call": {"args": [[4, 1, 1, 5, 1, 2, 8, 1], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -64}}
+{"call": {"args": [[1, 3, 9, 5, 0, 5, 8, 1], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 172}}
+{"call": {"args": [[7, 1, 1, 6, 8, 2], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -38}}
+{"call": {"args": [[2, 6], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 50}}
+{"call": {"args": [[5, 1, 2], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 91}}
+{"call": {"args": [[1, 8], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 10}}
+{"call": {"args": [[1, 1, 3, 8, 8, 8, 1, 4], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 237}}
+{"call": {"args": [[2, 2, 4, 6, 6], 4], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 28}}
+{"call": {"args": [[5, 0, 3, 1, 1, 9], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 113}}
+{"call": {"args": [[2, 4], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 38}}
+{"call": {"args": [[1], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 2}}
+{"call": {"args": [[1, 4, 1, 6, 7], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 157}}
+{"call": {"args": [[1, 5, 9, 0], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 52}}
+{"call": {"args": [[1], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 7}}
+{"call": {"args": [[8, 0, 4, 1, 1, 2, 6], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 137}}
+{"call": {"args": [[0, 0, 1, 8, 5], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 52}}
+{"call": {"args": [[1, 3, 1, 9, 1, 5, 5, 8], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 249}}
+{"call": {"args": [[2, 1, 3, 5, 5, 9, 8, 7], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 56}}
+{"call": {"args": [[6, 0, 7, 0, 7, 6], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 214}}
+{"call": {"args": [[7, 6], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 72}}
+{"call": {"args": [[8, 7, 0, 4], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 152}}
+{"call": {"args": [[3, 1, 0, 8, 5, 7], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 184}}
+{"call": {"args": [[4, 9, 6, 9, 5], 8], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 196}}
+{"call": {"args": [[9, 6], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 24}}
+{"call": {"args": [[0, 1], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -1}}
+{"call": {"args": [[0, 6, 9, 0, 1, 4, 0, 8], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 204}}
+{"call": {"args": [[0], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[0, 2, 5, 8, 1, 0, 1, 8], 10], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 148}}
+{"call": {"args": [[8], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 8}}
+{"call": {"args": [[4, 8, 7, 2, 5, 4, 0], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 262}}
+{"call": {"args": [[9, 8, 9, 8, 6, 0, 1, 0], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -39}}
+{"call": {"args": [[0, 8, 9, 9, 8, 9], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 85}}
+{"call": {"args": [[5, 6, 3, 0, 7], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 191}}
+{"call": {"args": [[0, 6, 1, 0, 0, 1], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -5}}
+{"call": {"args": [[3, 1, 8, 8, 0, 2, 0], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 147}}
+{"call": {"args": [[6, 3, 8, 0, 1, 0, 0], 4], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 49}}
+{"call": {"args": [[0, 4, 4, 1, 4, 4, 5], 8], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 95}}
+{"call": {"args": [[4], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 48}}
+{"call": {"args": [[1, 3, 0, 4, 1, 0, 8, 0], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 52}}
+{"call": {"args": [[8, 4, 2, 6, 8, 6], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 320}}
+{"call": {"args": [[0, 1], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[4, 0, 6, 4, 0, 6, 6], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 40}}
+{"call": {"args": [[4, 8, 1, 1, 9, 1, 0], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 234}}
+{"call": {"args": [[8, 2, 1, 9, 5, 7, 2, 3], 7], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 140}}
+{"call": {"args": [[8, 0, 9], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 84}}
+{"call": {"args": [[8, 7, 8, 1, 1, 1, 6, 4], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 297}}
+{"call": {"args": [[8], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 96}}
+{"call": {"args": [[1, 8, 0, 1, 0, 6, 0], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 55}}
+{"call": {"args": [[3, 6, 4, 2, 1, 8, 8, 5], 4], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 1}}
+{"call": {"args": [[3, 0, 8, 6, 8, 8], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -73}}
+{"call": {"args": [[0], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[1], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 11}}
+{"call": {"args": [[4, 3], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 39}}
+{"call": {"args": [[0, 4, 5, 6], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -17}}
+{"call": {"args": [[4], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 4}}
+{"call": {"args": [[0, 6, 3, 4, 9, 6, 6, 0], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -126}}
+{"call": {"args": [[7, 8, 0, 3, 0], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 181}}
+{"call": {"args": [[4, 0, 1, 8, 0], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 117}}
+{"call": {"args": [[7, 9, 7, 1, 1, 9, 8, 1], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -44}}
+{"call": {"args": [[9], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 54}}
+{"call": {"args": [[0, 0, 0, 1, 2, 1, 0, 1], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 37}}
+{"call": {"args": [[2, 8, 3, 1], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 151}}
+{"call": {"args": [[0, 5, 9, 4, 4], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -29}}
+{"call": {"args": [[0, 1, 3, 8, 4, 0], 4], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 17}}
+{"call": {"args": [[0, 0, 8, 9, 1], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 43}}
+{"call": {"args": [[1, 8], 10], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 82}}
+{"call": {"args": [[9], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[9], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 99}}
+{"call": {"args": [[9, 4, 5, 1, 2, 8, 0], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 109}}
+{"call": {"args": [[9, 4, 9, 3, 2, 1], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 264}}
+{"call": {"args": [[8, 8, 7, 5, 8, 8, 3, 4], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -155}}
+{"call": {"args": [[9, 1, 1, 4, 9, 1], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 169}}
+{"call": {"args": [[3, 7, 9, 2, 0, 5, 9, 6], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -70}}
+{"call": {"args": [[0, 8, 6, 8, 0], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -44}}
+{"call": {"args": [[0, 0, 1, 4, 3], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 46}}
+{"call": {"args": [[7, 9, 1, 6, 4, 0, 6, 1], 11], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 286}}
+{"call": {"args": [[1, 8, 0, 7, 8], 12], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 227}}
+{"call": {"args": [[7, 0, 4], 8], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 80}}
+{"call": {"args": [[0, 1, 3, 7, 2, 0, 0], 0], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -36}}
+{"call": {"args": [[0], 1], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 0}}
+{"call": {"args": [[5, 0, 9, 2, 9, 9, 3, 6], 2], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": -79}}
+{"call": {"args": [[4, 1, 9, 8, 0, 4], 4], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 41}}
+{"call": {"args": [[1, 3, 0, 9, 8, 8, 1, 4], 5], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 34}}
+{"call": {"args": [[6, 9, 5], 6], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 101}}
+{"call": {"args": [[1], 9], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 9}}
+{"call": {"args": [[0, 3, 0, 9, 1, 9], 10], "fn": "reverseMultiplyAndSum"}, "expect": {"ok": 141}}
+{"call": {"args": ["51285149459507"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["211214"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["6647855"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": [""], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["4"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["85692534584029"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["7"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["40412"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["351496624"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["18582492143519"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["85708532270699"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["25550"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["19868911633318"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["5"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["84722537742499"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["6"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["346689"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["97107442076577"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["47513673893066"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["39780398960275"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["37358604"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["78501"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["197"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["4652229751"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["70262284068685"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["63709"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["004621"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["165378"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["49219259"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["95965593718"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["25438545048583"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["0405"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["4110512854066"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["034"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["5468028290"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["33479542815"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["11669260218518"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["118869"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["79059"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["30937873"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["8"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["0421362108837"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["2"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["04777606"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["45072301"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["38996"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["47421720147394"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["4854934"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["3464521683336"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["3"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["9"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["1056675882482"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["308"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["391698019"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["7566473"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["05"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["4931018932216"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["0"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["4961863064"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["767226383"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["583"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["811077"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["93344744258879"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["16286770289628"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["1784866"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["2191104"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["2047444760119"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["32354892316719"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["061608"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["50"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["04384353174197"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["381103752"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["07225496"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["23493041"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["32231641377263"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["85826288"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["404"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["6056500417211"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["519424941"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["92689534600"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["62"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["267743"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["77347"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["56404810"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["1648"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["53"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["9623309506885"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["63"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["22329991573261"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["87685236733082"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["231"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["9323"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["1761786021"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["48015752698902"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["80735582159"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["6683103294454"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["0143650530414"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["1632513849909"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["4107"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["5964043404"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["688173812112"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["1"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["617"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["98"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["87099298"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["8983"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["20"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["41824"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["21"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["33"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["83797728"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["7714413"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["82845"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["36570872367572"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["524716294"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["1745"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["3393422402817"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["24628"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["65"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["40"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["513"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["624755"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["75485683620"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["296380"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["28"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["16210"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["34064793772102"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["276348"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["440"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["607863"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["74282"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["9053856704"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["176505455"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["77749747942087"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["03029601458"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["972413503508"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["841990545035"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["35655379516"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["68807459161886"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["934061611698"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["59837964393907"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["26999"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["81580534"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["29350601075632"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["53314846602960"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["98120185776477"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["141564"], "fn": "verhoeffCheck"}, "expect": {"ok": true}}
+{"call": {"args": ["26069760194726"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["71391239182"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["42271945165"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
+{"call": {"args": ["8908006954"], "fn": "verhoeffCheck"}, "expect": {"ok": false}}
