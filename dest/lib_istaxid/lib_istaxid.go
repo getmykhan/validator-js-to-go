@@ -626,7 +626,7 @@ func lvLvCheck(tin string) bool {
 		for i := 0; i < len(tin)-1; i++ {
 			checksum -= d[i] * lookup[i]
 		}
-		return d[10] == checksum%11
+		return d[10] == (checksum%11)%10
 	}
 	return true
 }
@@ -706,7 +706,7 @@ func plPlCheck(tin string) bool {
 			multiplier += 2
 		}
 	}
-	checksum = 10 - checksum%10
+	checksum = (10 - checksum%10) % 10
 	return checksum == d[10]
 }
 
