@@ -1,11 +1,19 @@
 {
   "version": 1,
   "canonical": "go",
-  "sources": ["src"],
-  "exempt": {},
+  "sources": [
+    "src"
+  ],
+  "exempt": {
+    "build-browser.js": "Rollup/Babel bundler script that builds the JS browser bundle (validator.js) from src/index.js; it only serves the JavaScript package and has no Go equivalent"
+  },
   "people": {},
   "languages": {
-    "go": {"cwd": "dest"},
-    "javascript": {"driver": "node --import {root}/.chief/tools/resolve.mjs {chief}/drivers/node_driver.mjs {file}"}
+    "go": {
+      "cwd": "dest"
+    },
+    "javascript": {
+      "driver": "node --import {root}/.chief/tools/resolve.mjs {chief}/drivers/node_driver.mjs {file}"
+    }
   }
 }
