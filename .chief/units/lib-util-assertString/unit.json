@@ -1,0 +1,14 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/util/assertString.js"
+  ],
+  "target": "dest/lib_util_assertString/lib_util_assertString.go",
+  "api": {
+    "default": {"args": [{"oneof": [{"str": {"chars": "ascii", "max": 5}}, "null", "bool", {"int": [-3, 3]}, {"list": {"int": [0, 3]}, "max": 3}, {"record": {"a": {"int": [0, 3]}}}]}]}
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
