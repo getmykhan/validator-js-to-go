@@ -263,3 +263,13 @@
 {"fn": "default", "args": ["2009-W21-2", {"strict": true, "strictSeparator": true}]}
 {"fn": "default", "args": ["2009-W21-2", null]}
 {"fn": "default", "args": ["2009-W21-2", {}]}
+{"fn": "default", "args": ["2009-W00"]}
+{"fn": "default", "args": ["2009-W00-1"]}
+{"fn": "default", "args": ["2024-W00"]}
+{"fn": "default", "args": ["2020-W00-7"]}
+{"fn": "default", "args": ["2009W00"]}
+{"fn": "default", "args": ["2009-W01"]}
+{"fn": "default", "args": ["2009-W53-7"]}
+{"fn": "default", "args": ["2009-W00", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-W00-1T10:00", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-W01-1T10:00", {"strictSeparator": true}]}

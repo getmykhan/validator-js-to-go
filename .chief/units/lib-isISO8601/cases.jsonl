@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 2223496, "source": "src/lib/isISO8601.js", "source_sha256": "624f9bf920aa350c69f2bba6f4e2db3c22438ba93824f355144eedcbede567b4", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1920838, "source": "src/lib/isISO8601.js", "source_sha256": "757a0c84bfa22f4ce8c04af42ca56ee0134a7294d89f62accbeb9f10e00c8a17", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["2009-12T12:34"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["2009"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["2009-05-19"], "fn": "default"}, "expect": {"ok": true}}
@@ -264,6 +264,16 @@
 {"call": {"args": ["2009-W21-2", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["2009-W21-2", null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["2009-W21-2", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W00"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-W00-1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-W00"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020-W00-7"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009W00"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-W01"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W53-7"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-W00-1T10:00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-W01-1T10:00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\u00b2\u01302", {"strict": false, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["[k4+E$", {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
