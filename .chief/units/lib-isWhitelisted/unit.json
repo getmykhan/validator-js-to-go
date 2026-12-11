@@ -1,0 +1,72 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isWhitelisted.js"
+  ],
+  "target": "dest/lib_iswhitelisted/lib_iswhitelisted.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "abc",
+                "max": 5
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "abc",
+                "max": 4
+              }
+            },
+            {
+              "list": {
+                "str": {
+                  "chars": "abc",
+                  "max": 1
+                }
+              },
+              "max": 4
+            },
+            "null",
+            {
+              "int": [
+                0,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

@@ -1,0 +1,11 @@
+{"fn": "default", "args": ["foo", "abcdefghijklmnopqrstuvwxyz-"]}
+{"fn": "default", "args": ["foobar", "abcdefghijklmnopqrstuvwxyz-"]}
+{"fn": "default", "args": ["baz-foo", "abcdefghijklmnopqrstuvwxyz-"]}
+{"fn": "default", "args": ["foo bar", "abcdefghijklmnopqrstuvwxyz-"]}
+{"fn": "default", "args": ["fo.bar", "abcdefghijklmnopqrstuvwxyz-"]}
+{"fn": "default", "args": ["türkçe", "abcdefghijklmnopqrstuvwxyz-"]}
+{"fn": "default", "args": ["", "abc"]}
+{"fn": "default", "args": ["", null]}
+{"fn": "default", "args": ["abc", "cba"]}
+{"fn": "default", "args": ["abd", "cba"]}
+{"fn": "default", "args": ["ab"]}
