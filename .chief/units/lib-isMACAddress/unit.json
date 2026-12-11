@@ -1,0 +1,87 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isMACAddress.js"
+  ],
+  "target": "dest/lib_ismacaddress/lib_ismacaddress.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789abcdefAB-: .",
+                "max": 24
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "eui": {
+                  "enum": [
+                    "48",
+                    "64",
+                    48,
+                    64,
+                    "x",
+                    "",
+                    0
+                  ]
+                },
+                "no_colons": "bool",
+                "no_separators": "bool"
+              }
+            },
+            {
+              "record": {
+                "eui": {
+                  "enum": [
+                    "48",
+                    "64",
+                    48
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "no_colons": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

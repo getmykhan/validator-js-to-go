@@ -1,0 +1,125 @@
+{"fn": "default", "args": ["ab:ab:ab:ab:ab:ab"]}
+{"fn": "default", "args": ["FF:FF:FF:FF:FF:FF"]}
+{"fn": "default", "args": ["01:02:03:04:05:ab"]}
+{"fn": "default", "args": ["01:AB:03:04:05:06"]}
+{"fn": "default", "args": ["A9 C5 D4 9F EB D3"]}
+{"fn": "default", "args": ["01 02 03 04 05 ab"]}
+{"fn": "default", "args": ["01-02-03-04-05-ab"]}
+{"fn": "default", "args": ["0102.0304.05ab"]}
+{"fn": "default", "args": ["ab:ab:ab:ab:ab:ab:ab:ab"]}
+{"fn": "default", "args": ["FF:FF:FF:FF:FF:FF:FF:FF"]}
+{"fn": "default", "args": ["01:02:03:04:05:06:07:ab"]}
+{"fn": "default", "args": ["01:AB:03:04:05:06:07:08"]}
+{"fn": "default", "args": ["A9 C5 D4 9F EB D3 B6 65"]}
+{"fn": "default", "args": ["01 02 03 04 05 06 07 ab"]}
+{"fn": "default", "args": ["01-02-03-04-05-06-07-ab"]}
+{"fn": "default", "args": ["0102.0304.0506.07ab"]}
+{"fn": "default", "args": ["abc"]}
+{"fn": "default", "args": ["01:02:03:04:05"]}
+{"fn": "default", "args": ["01:02:03:04:05:z0"]}
+{"fn": "default", "args": ["01:02:03:04::ab"]}
+{"fn": "default", "args": ["1:2:3:4:5:6"]}
+{"fn": "default", "args": ["AB:CD:EF:GH:01:02"]}
+{"fn": "default", "args": ["A9C5 D4 9F EB D3"]}
+{"fn": "default", "args": ["01-02 03:04 05 ab"]}
+{"fn": "default", "args": ["0102.03:04.05ab"]}
+{"fn": "default", "args": ["900f/dffs/sdea"]}
+{"fn": "default", "args": ["01:02:03:04:05:06:07"]}
+{"fn": "default", "args": ["01:02:03:04:05:06:07:z0"]}
+{"fn": "default", "args": ["01:02:03:04:05:06::ab"]}
+{"fn": "default", "args": ["1:2:3:4:5:6:7:8"]}
+{"fn": "default", "args": ["AB:CD:EF:GH:01:02:03:04"]}
+{"fn": "default", "args": ["A9C5 D4 9F EB D3 B6 65"]}
+{"fn": "default", "args": ["01-02 03:04 05 06 07 ab"]}
+{"fn": "default", "args": ["0102.03:04.0506.07ab"]}
+{"fn": "default", "args": ["900f/dffs/sdea/54gh"]}
+{"fn": "default", "args": ["ab:ab:ab:ab:ab:ab", {"eui": "48"}]}
+{"fn": "default", "args": ["FF:FF:FF:FF:FF:FF", {"eui": "48"}]}
+{"fn": "default", "args": ["01:02:03:04:05:ab", {"eui": "48"}]}
+{"fn": "default", "args": ["01:AB:03:04:05:06", {"eui": "48"}]}
+{"fn": "default", "args": ["A9 C5 D4 9F EB D3", {"eui": "48"}]}
+{"fn": "default", "args": ["01 02 03 04 05 ab", {"eui": "48"}]}
+{"fn": "default", "args": ["01-02-03-04-05-ab", {"eui": "48"}]}
+{"fn": "default", "args": ["0102.0304.05ab", {"eui": "48"}]}
+{"fn": "default", "args": ["ab:ab:ab:ab:ab:ab:ab:ab", {"eui": "48"}]}
+{"fn": "default", "args": ["FF:FF:FF:FF:FF:FF:FF:FF", {"eui": "48"}]}
+{"fn": "default", "args": ["01:02:03:04:05:06:07:ab", {"eui": "48"}]}
+{"fn": "default", "args": ["01:AB:03:04:05:06:07:08", {"eui": "48"}]}
+{"fn": "default", "args": ["A9 C5 D4 9F EB D3 B6 65", {"eui": "48"}]}
+{"fn": "default", "args": ["01 02 03 04 05 06 07 ab", {"eui": "48"}]}
+{"fn": "default", "args": ["01-02-03-04-05-06-07-ab", {"eui": "48"}]}
+{"fn": "default", "args": ["0102.0304.0506.07ab", {"eui": "48"}]}
+{"fn": "default", "args": ["ab:ab:ab:ab:ab:ab:ab:ab", {"eui": "64"}]}
+{"fn": "default", "args": ["FF:FF:FF:FF:FF:FF:FF:FF", {"eui": "64"}]}
+{"fn": "default", "args": ["01:02:03:04:05:06:07:ab", {"eui": "64"}]}
+{"fn": "default", "args": ["01:AB:03:04:05:06:07:08", {"eui": "64"}]}
+{"fn": "default", "args": ["A9 C5 D4 9F EB D3 B6 65", {"eui": "64"}]}
+{"fn": "default", "args": ["01 02 03 04 05 06 07 ab", {"eui": "64"}]}
+{"fn": "default", "args": ["01-02-03-04-05-06-07-ab", {"eui": "64"}]}
+{"fn": "default", "args": ["0102.0304.0506.07ab", {"eui": "64"}]}
+{"fn": "default", "args": ["ab:ab:ab:ab:ab:ab", {"eui": "64"}]}
+{"fn": "default", "args": ["FF:FF:FF:FF:FF:FF", {"eui": "64"}]}
+{"fn": "default", "args": ["01:02:03:04:05:ab", {"eui": "64"}]}
+{"fn": "default", "args": ["01:AB:03:04:05:06", {"eui": "64"}]}
+{"fn": "default", "args": ["A9 C5 D4 9F EB D3", {"eui": "64"}]}
+{"fn": "default", "args": ["01 02 03 04 05 ab", {"eui": "64"}]}
+{"fn": "default", "args": ["01-02-03-04-05-ab", {"eui": "64"}]}
+{"fn": "default", "args": ["0102.0304.05ab", {"eui": "64"}]}
+{"fn": "default", "args": ["abababababab", {"no_separators": true}]}
+{"fn": "default", "args": ["FFFFFFFFFFFF", {"no_separators": true}]}
+{"fn": "default", "args": ["0102030405ab", {"no_separators": true}]}
+{"fn": "default", "args": ["01AB03040506", {"no_separators": true}]}
+{"fn": "default", "args": ["abababababababab", {"no_separators": true}]}
+{"fn": "default", "args": ["FFFFFFFFFFFFFFFF", {"no_separators": true}]}
+{"fn": "default", "args": ["01020304050607ab", {"no_separators": true}]}
+{"fn": "default", "args": ["01AB030405060708", {"no_separators": true}]}
+{"fn": "default", "args": ["abc", {"no_separators": true}]}
+{"fn": "default", "args": ["01:02:03:04:05", {"no_separators": true}]}
+{"fn": "default", "args": ["01:02:03:04::ab", {"no_separators": true}]}
+{"fn": "default", "args": ["1:2:3:4:5:6", {"no_separators": true}]}
+{"fn": "default", "args": ["AB:CD:EF:GH:01:02", {"no_separators": true}]}
+{"fn": "default", "args": ["ab:ab:ab:ab:ab:ab", {"no_separators": true}]}
+{"fn": "default", "args": ["FF:FF:FF:FF:FF:FF", {"no_separators": true}]}
+{"fn": "default", "args": ["01:02:03:04:05:ab", {"no_separators": true}]}
+{"fn": "default", "args": ["01:AB:03:04:05:06", {"no_separators": true}]}
+{"fn": "default", "args": ["0102030405", {"no_separators": true}]}
+{"fn": "default", "args": ["01020304ab", {"no_separators": true}]}
+{"fn": "default", "args": ["123456", {"no_separators": true}]}
+{"fn": "default", "args": ["ABCDEFGH0102", {"no_separators": true}]}
+{"fn": "default", "args": ["01:02:03:04:05:06:07", {"no_separators": true}]}
+{"fn": "default", "args": ["01:02:03:04:05:06::ab", {"no_separators": true}]}
+{"fn": "default", "args": ["1:2:3:4:5:6:7:8", {"no_separators": true}]}
+{"fn": "default", "args": ["AB:CD:EF:GH:01:02:03:04", {"no_separators": true}]}
+{"fn": "default", "args": ["ab:ab:ab:ab:ab:ab:ab:ab", {"no_separators": true}]}
+{"fn": "default", "args": ["FF:FF:FF:FF:FF:FF:FF:FF", {"no_separators": true}]}
+{"fn": "default", "args": ["01:02:03:04:05:06:07:ab", {"no_separators": true}]}
+{"fn": "default", "args": ["01:AB:03:04:05:06:07:08", {"no_separators": true}]}
+{"fn": "default", "args": ["01020304050607", {"no_separators": true}]}
+{"fn": "default", "args": ["010203040506ab", {"no_separators": true}]}
+{"fn": "default", "args": ["12345678", {"no_separators": true}]}
+{"fn": "default", "args": ["ABCDEFGH01020304", {"no_separators": true}]}
+{"fn": "default", "args": ["abababababab", {"no_separators": true, "eui": "48"}]}
+{"fn": "default", "args": ["FFFFFFFFFFFF", {"no_separators": true, "eui": "48"}]}
+{"fn": "default", "args": ["0102030405ab", {"no_separators": true, "eui": "48"}]}
+{"fn": "default", "args": ["01AB03040506", {"no_separators": true, "eui": "48"}]}
+{"fn": "default", "args": ["abababababababab", {"no_separators": true, "eui": "48"}]}
+{"fn": "default", "args": ["FFFFFFFFFFFFFFFF", {"no_separators": true, "eui": "48"}]}
+{"fn": "default", "args": ["01020304050607ab", {"no_separators": true, "eui": "48"}]}
+{"fn": "default", "args": ["01AB030405060708", {"no_separators": true, "eui": "48"}]}
+{"fn": "default", "args": ["abababababababab", {"no_separators": true, "eui": "64"}]}
+{"fn": "default", "args": ["FFFFFFFFFFFFFFFF", {"no_separators": true, "eui": "64"}]}
+{"fn": "default", "args": ["01020304050607ab", {"no_separators": true, "eui": "64"}]}
+{"fn": "default", "args": ["01AB030405060708", {"no_separators": true, "eui": "64"}]}
+{"fn": "default", "args": ["abababababab", {"no_separators": true, "eui": "64"}]}
+{"fn": "default", "args": ["FFFFFFFFFFFF", {"no_separators": true, "eui": "64"}]}
+{"fn": "default", "args": ["0102030405ab", {"no_separators": true, "eui": "64"}]}
+{"fn": "default", "args": ["01AB03040506", {"no_separators": true, "eui": "64"}]}
+{"fn": "default", "args": ["01:23:45:67:89:ab"]}
+{"fn": "default", "args": ["01-23-45-67-89-ab"]}
+{"fn": "default", "args": ["01 23 45 67 89 ab"]}
+{"fn": "default", "args": ["0123.4567.89ab"]}
+{"fn": "default", "args": ["0123456789ab", {"no_separators": true}]}
+{"fn": "default", "args": ["01:23:45:67:89:ab:cd:ef", {"eui": "64"}]}
+{"fn": "default", "args": ["01:23:45:67:89:ab:cd:ef", {"eui": 48}]}
+{"fn": "default", "args": ["01-23:45-67-89-ab"]}
+{"fn": "default", "args": ["01:23:45:67:89:ab", null]}
