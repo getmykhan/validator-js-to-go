@@ -1,0 +1,65 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isBase32.js"
+  ],
+  "target": "dest/lib_isbase32/lib_isbase32.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "ABCXYZ2567=0189",
+                "max": 17
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "crockford": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            {
+              "int": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
