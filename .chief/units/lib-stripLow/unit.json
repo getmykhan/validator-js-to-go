@@ -1,0 +1,64 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/stripLow.js"
+  ],
+  "target": "dest/lib_striplow/lib_striplow.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "a\u0000\u0001\n\r\u001f\u007fb \u0080",
+                "max": 8
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            "bool",
+            "null",
+            {
+              "int": [
+                0,
+                1
+              ]
+            },
+            {
+              "str": {
+                "chars": "ab",
+                "max": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

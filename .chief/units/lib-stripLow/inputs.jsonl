@@ -1,0 +1,2 @@
+{"fn": "default", "args": ["a\nb\r\u0000c"]}
+{"fn": "default", "args": ["a\nb\r\u0000c", true]}
