@@ -383,3 +383,7 @@
 {"fn": "default", "args": ["123456789", "XX"]}
 {"fn": "default", "args": [null, "DE"]}
 {"fn": "default", "args": ["123456789", null]}
+{"fn": "default", "args": [",12345678", "DO"]}
+{"fn": "default", "args": [",-12-34567-8", "DO"]}
+{"fn": "default", "args": [",-123456789", "VE"]}
+{"fn": "default", "args": [",-12345678-9", "VE"]}
