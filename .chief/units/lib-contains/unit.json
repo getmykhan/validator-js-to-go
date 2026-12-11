@@ -1,0 +1,96 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/contains.js"
+  ],
+  "target": "dest/lib_contains/lib_contains.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "abAB ",
+                "max": 8
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "abAB",
+                "max": 2
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            },
+            {
+              "list": {
+                "int": [
+                  0,
+                  2
+                ]
+              },
+              "max": 2
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "ignoreCase": "bool",
+                "minOccurrences": {
+                  "int": [
+                    0,
+                    3
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "ignoreCase": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

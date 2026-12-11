@@ -1,0 +1,5 @@
+{"fn": "default", "args": ["abc", "b"]}
+{"fn": "default", "args": ["abc"]}
+{"fn": "default", "args": ["aBc", "b", {"ignoreCase": true}]}
+{"fn": "default", "args": ["abab", "ab", {"minOccurrences": 2}]}
+{"fn": "default", "args": ["abc", ""]}
