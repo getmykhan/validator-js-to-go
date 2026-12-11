@@ -199,6 +199,8 @@ var byKey = func() map[string]*jsre.Re {
 	patterns = append(patterns, entry{"fr-CH", m["fr-CH"]})
 	m["it-CH"] = m["fr-CH"]
 	patterns = append(patterns, entry{"it-CH", m["it-CH"]})
+	m["en-CM"] = m["fr-CM"]
+	patterns = append(patterns, entry{"en-CM", m["en-CM"]})
 	return m
 }()
 

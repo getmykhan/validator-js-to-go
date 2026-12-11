@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 15016041, "source": "src/lib/isMobilePhone.js", "source_sha256": "058f4c8b93a5be90efb35bdd0384df303580fec209b3d85f78d86edd7f61e959", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 17643013, "source": "src/lib/isMobilePhone.js", "source_sha256": "5bb86cf0c74d39f779756cc4fb5f1f44633cafdc148d32dcb20d4478a71517d2", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["+37433123456", "am-AM"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["+37441123456", "am-AM"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["+37444123456", "am-AM"], "fn": "default"}, "expect": {"ok": true}}
@@ -3237,3 +3237,37 @@
 {"call": {"args": ["p&", ["ar-LY", "ar-OM", "ar-LY"], {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [2, ["ar-AE", "ar-JO", "ar-BH"], {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["+\u00e9yW\u0131{", null, {"strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9123456789", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+995798526662", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+23274560591", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+243902590221", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+37441123456", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+2301234123412", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["77675798", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+26628123456", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["59750202595", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["31234567", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["211929843238", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12345678", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Vml2YW11cyBmZXJtZtesting123", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+595974425864", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["923001234567", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["828540", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["87654321", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["82 19 1234 5678", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+249972662622", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["33612457898", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["016329712", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+50688888888", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+34754789321", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["35799123456", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+26652123456", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["258859229754", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+212522714782", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["montevideo", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+50273472492", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["97517265559", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0892405867", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12345", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["021234567", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
