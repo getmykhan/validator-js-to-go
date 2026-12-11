@@ -2,7 +2,6 @@
 package index
 
 import (
-	"validator/jsval"
 	"validator/lib_alpha"
 	"validator/lib_blacklist"
 	"validator/lib_contains"
@@ -105,6 +104,7 @@ import (
 	"validator/lib_toint"
 	"validator/lib_trim"
 	"validator/lib_unescape"
+	"validator/lib_util_toString"
 	"validator/lib_whitelist"
 )
 
@@ -217,7 +217,7 @@ var Validator = map[string]any{
 	"blacklist":             lib_blacklist.Blacklist,
 	"isWhitelisted":         lib_iswhitelisted.IsWhitelisted,
 	"normalizeEmail":        lib_normalizeemail.NormalizeEmail,
-	"toString":              jsval.ToString, // the global toString of the JS module scope
+	"toString":              lib_util_toString.ToString,
 	"isSlug":                lib_isslug.IsSlug,
 	"isStrongPassword":      lib_isstrongpassword.IsStrongPassword,
 	"isTaxID":               lib_istaxid.IsTaxID,

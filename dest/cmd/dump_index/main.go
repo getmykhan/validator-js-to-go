@@ -19,6 +19,13 @@ func main() {
 			out[k] = v
 		}
 	}
+	// Behavior probe: toString must be the real sanitizer, not Object.prototype.toString.
+	toString := index.Validator["toString"].(func(any) string)
+	probe := []string{}
+	for _, x := range []any{nil, nil, float64(123), "test", " bar ", ""} {
+		probe = append(probe, toString(x))
+	}
+	out["toStringProbe"] = probe
 	enc := json.NewEncoder(os.Stdout)
 	enc.SetEscapeHTML(false)
 	enc.Encode(out)
