@@ -1,0 +1,77 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isLicensePlate.js"
+  ],
+  "target": "dest/lib_islicenseplate/lib_islicenseplate.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "ABC0123456789 -\u00d6\u00c5",
+                "max": 10
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "enum": [
+                "cs-CZ",
+                "de-DE",
+                "de-LI",
+                "en-IN",
+                "en-SG",
+                "es-AR",
+                "fi-FI",
+                "hu-HU",
+                "pt-BR",
+                "pt-PT",
+                "sq-AL",
+                "sv-SE",
+                "en-PK",
+                "any",
+                "XX",
+                ""
+              ]
+            },
+            "null",
+            {
+              "int": [
+                0,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

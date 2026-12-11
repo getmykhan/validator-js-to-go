@@ -1,0 +1,287 @@
+{"fn": "default", "args": ["AB 123 CD", "es-AR"]}
+{"fn": "default", "args": ["AB123CD", "es-AR"]}
+{"fn": "default", "args": ["ABC 123", "es-AR"]}
+{"fn": "default", "args": ["ABC123", "es-AR"]}
+{"fn": "default", "args": ["", "es-AR"]}
+{"fn": "default", "args": ["notalicenseplate", "es-AR"]}
+{"fn": "default", "args": ["AB-123-CD", "es-AR"]}
+{"fn": "default", "args": ["ABC-123", "es-AR"]}
+{"fn": "default", "args": ["AABC 123", "es-AR"]}
+{"fn": "default", "args": ["AB CDE FG", "es-AR"]}
+{"fn": "default", "args": ["ABC DEF", "es-AR"]}
+{"fn": "default", "args": ["12 ABC 34", "es-AR"]}
+{"fn": "default", "args": ["AA-12-34", "pt-PT"]}
+{"fn": "default", "args": ["12-AA-34", "pt-PT"]}
+{"fn": "default", "args": ["12-34-AA", "pt-PT"]}
+{"fn": "default", "args": ["AA-12-AA", "pt-PT"]}
+{"fn": "default", "args": ["AA·12·34", "pt-PT"]}
+{"fn": "default", "args": ["12·AB·34", "pt-PT"]}
+{"fn": "default", "args": ["12·34·AB", "pt-PT"]}
+{"fn": "default", "args": ["AB·34·AB", "pt-PT"]}
+{"fn": "default", "args": ["AA 12 34", "pt-PT"]}
+{"fn": "default", "args": ["12 AA 34", "pt-PT"]}
+{"fn": "default", "args": ["12 34 AA", "pt-PT"]}
+{"fn": "default", "args": ["AB 12 CD", "pt-PT"]}
+{"fn": "default", "args": ["AA1234", "pt-PT"]}
+{"fn": "default", "args": ["12AA34", "pt-PT"]}
+{"fn": "default", "args": ["1234AA", "pt-PT"]}
+{"fn": "default", "args": ["AB12CD", "pt-PT"]}
+{"fn": "default", "args": ["", "pt-PT"]}
+{"fn": "default", "args": ["notalicenseplate", "pt-PT"]}
+{"fn": "default", "args": ["AA-AA-00", "pt-PT"]}
+{"fn": "default", "args": ["00-AA-AA", "pt-PT"]}
+{"fn": "default", "args": ["AA-AA-AA", "pt-PT"]}
+{"fn": "default", "args": ["00-00-00", "pt-PT"]}
+{"fn": "default", "args": ["AA·AA·00", "pt-PT"]}
+{"fn": "default", "args": ["00·AA·AA", "pt-PT"]}
+{"fn": "default", "args": ["AA·AA·AA", "pt-PT"]}
+{"fn": "default", "args": ["00·00·00", "pt-PT"]}
+{"fn": "default", "args": ["AA AA 00", "pt-PT"]}
+{"fn": "default", "args": ["00 AA AA", "pt-PT"]}
+{"fn": "default", "args": ["AA AA AA", "pt-PT"]}
+{"fn": "default", "args": ["00 00 00", "pt-PT"]}
+{"fn": "default", "args": ["A1-B2-C3", "pt-PT"]}
+{"fn": "default", "args": ["1A-2B-3C", "pt-PT"]}
+{"fn": "default", "args": ["ABC-1-EF", "pt-PT"]}
+{"fn": "default", "args": ["AB-C1D-EF", "pt-PT"]}
+{"fn": "default", "args": ["AB-C1-DEF", "pt-PT"]}
+{"fn": "default", "args": ["FL 1", "de-LI"]}
+{"fn": "default", "args": ["FL 99999", "de-LI"]}
+{"fn": "default", "args": ["FL 1337", "de-LI"]}
+{"fn": "default", "args": ["", "de-LI"]}
+{"fn": "default", "args": ["FL 999999", "de-LI"]}
+{"fn": "default", "args": ["AB 12345", "de-LI"]}
+{"fn": "default", "args": ["FL -1", "de-LI"]}
+{"fn": "default", "args": ["M A 1", "de-DE"]}
+{"fn": "default", "args": ["M A 12", "de-DE"]}
+{"fn": "default", "args": ["M A 123", "de-DE"]}
+{"fn": "default", "args": ["M A 1234", "de-DE"]}
+{"fn": "default", "args": ["M AB 1", "de-DE"]}
+{"fn": "default", "args": ["M AB 12", "de-DE"]}
+{"fn": "default", "args": ["M AB 123", "de-DE"]}
+{"fn": "default", "args": ["M AB 1234", "de-DE"]}
+{"fn": "default", "args": ["FS A 1", "de-DE"]}
+{"fn": "default", "args": ["FS A 12", "de-DE"]}
+{"fn": "default", "args": ["FS A 123", "de-DE"]}
+{"fn": "default", "args": ["FS A 1234", "de-DE"]}
+{"fn": "default", "args": ["FS AB 1", "de-DE"]}
+{"fn": "default", "args": ["FS AB 12", "de-DE"]}
+{"fn": "default", "args": ["FS AB 123", "de-DE"]}
+{"fn": "default", "args": ["FS AB 1234", "de-DE"]}
+{"fn": "default", "args": ["FSAB1234", "de-DE"]}
+{"fn": "default", "args": ["FS-AB-1234", "de-DE"]}
+{"fn": "default", "args": ["FS AB 1234 H", "de-DE"]}
+{"fn": "default", "args": ["FS AB 1234 E", "de-DE"]}
+{"fn": "default", "args": ["FSAB1234E", "de-DE"]}
+{"fn": "default", "args": ["FS-AB-1234-E", "de-DE"]}
+{"fn": "default", "args": ["FS AB-1234-E", "de-DE"]}
+{"fn": "default", "args": ["FSAB1234 E", "de-DE"]}
+{"fn": "default", "args": ["FS AB1234E", "de-DE"]}
+{"fn": "default", "args": ["LRO AB 123", "de-DE"]}
+{"fn": "default", "args": ["LRO-AB-123-E", "de-DE"]}
+{"fn": "default", "args": ["LRO-AB-123E", "de-DE"]}
+{"fn": "default", "args": ["LRO-AB-123 E", "de-DE"]}
+{"fn": "default", "args": ["LRO-AB-123-H", "de-DE"]}
+{"fn": "default", "args": ["LRO-AB-123H", "de-DE"]}
+{"fn": "default", "args": ["LRO-AB-123 H", "de-DE"]}
+{"fn": "default", "args": ["YY AB 123", "de-DE"]}
+{"fn": "default", "args": ["PAF AB 1234", "de-DE"]}
+{"fn": "default", "args": ["M ABC 123", "de-DE"]}
+{"fn": "default", "args": ["M AB 12345", "de-DE"]}
+{"fn": "default", "args": ["FS AB 1234 A", "de-DE"]}
+{"fn": "default", "args": ["LRO-AB-1234", "de-DE"]}
+{"fn": "default", "args": ["HRO ABC 123", "de-DE"]}
+{"fn": "default", "args": ["HRO ABC 1234", "de-DE"]}
+{"fn": "default", "args": ["LDK-AB-1234-E", "de-DE"]}
+{"fn": "default", "args": ["ÖHR FA 123D", "de-DE"]}
+{"fn": "default", "args": ["MZG-AB-123X", "de-DE"]}
+{"fn": "default", "args": ["OBG-ABD-123", "de-DE"]}
+{"fn": "default", "args": ["PAF-AB2-123", "de-DE"]}
+{"fn": "default", "args": ["ABC-123", "fi-FI"]}
+{"fn": "default", "args": ["ABC 123", "fi-FI"]}
+{"fn": "default", "args": ["ABC123", "fi-FI"]}
+{"fn": "default", "args": ["A100", "fi-FI"]}
+{"fn": "default", "args": ["A 100", "fi-FI"]}
+{"fn": "default", "args": ["A-100", "fi-FI"]}
+{"fn": "default", "args": ["C10001", "fi-FI"]}
+{"fn": "default", "args": ["C 10001", "fi-FI"]}
+{"fn": "default", "args": ["C-10001", "fi-FI"]}
+{"fn": "default", "args": ["123-ABC", "fi-FI"]}
+{"fn": "default", "args": ["123 ABC", "fi-FI"]}
+{"fn": "default", "args": ["123ABC", "fi-FI"]}
+{"fn": "default", "args": ["123-A", "fi-FI"]}
+{"fn": "default", "args": ["123 A", "fi-FI"]}
+{"fn": "default", "args": ["123A", "fi-FI"]}
+{"fn": "default", "args": ["199AA", "fi-FI"]}
+{"fn": "default", "args": ["199 AA", "fi-FI"]}
+{"fn": "default", "args": ["199-AA", "fi-FI"]}
+{"fn": "default", "args": [" ", "fi-FI"]}
+{"fn": "default", "args": ["A-1", "fi-FI"]}
+{"fn": "default", "args": ["A1A-100", "fi-FI"]}
+{"fn": "default", "args": ["1-A-2", "fi-FI"]}
+{"fn": "default", "args": ["C1234567", "fi-FI"]}
+{"fn": "default", "args": ["A B C 1 2 3", "fi-FI"]}
+{"fn": "default", "args": ["abc-123", "fi-FI"]}
+{"fn": "default", "args": ["AA 000 AA", "sq-AL"]}
+{"fn": "default", "args": ["ZZ 999 ZZ", "sq-AL"]}
+{"fn": "default", "args": ["", "sq-AL"]}
+{"fn": "default", "args": ["AA 0 A", "sq-AL"]}
+{"fn": "default", "args": ["AAA 00 AAA", "sq-AL"]}
+{"fn": "default", "args": ["ALA4011", "cs-CZ"]}
+{"fn": "default", "args": ["4A23000", "cs-CZ"]}
+{"fn": "default", "args": ["DICTAT0R", "cs-CZ"]}
+{"fn": "default", "args": ["VETERAN", "cs-CZ"]}
+{"fn": "default", "args": ["AZKVIZ8", "cs-CZ"]}
+{"fn": "default", "args": ["2A45876", "cs-CZ"]}
+{"fn": "default", "args": ["DIC-TAT0R", "cs-CZ"]}
+{"fn": "default", "args": ["", "cs-CZ"]}
+{"fn": "default", "args": ["invalidlicenseplate", "cs-CZ"]}
+{"fn": "default", "args": ["LN5758898", "cs-CZ"]}
+{"fn": "default", "args": ["X-|$|-X", "cs-CZ"]}
+{"fn": "default", "args": ["AE0F-OP4", "cs-CZ"]}
+{"fn": "default", "args": ["GO0MER", "cs-CZ"]}
+{"fn": "default", "args": ["2AAAAAAAA", "cs-CZ"]}
+{"fn": "default", "args": ["FS AB 1234 E", "cs-CZ"]}
+{"fn": "default", "args": ["GB999 9999 00", "cs-CZ"]}
+{"fn": "default", "args": ["ABC1234", "pt-BR"]}
+{"fn": "default", "args": ["ABC 1234", "pt-BR"]}
+{"fn": "default", "args": ["ABC-1234", "pt-BR"]}
+{"fn": "default", "args": ["ABC1D23", "pt-BR"]}
+{"fn": "default", "args": ["ABC1K23", "pt-BR"]}
+{"fn": "default", "args": ["ABC1Z23", "pt-BR"]}
+{"fn": "default", "args": ["ABC 1D23", "pt-BR"]}
+{"fn": "default", "args": ["ABC-1D23", "pt-BR"]}
+{"fn": "default", "args": ["", "pt-BR"]}
+{"fn": "default", "args": ["AA 0 A", "pt-BR"]}
+{"fn": "default", "args": ["AAA 00 AAA", "pt-BR"]}
+{"fn": "default", "args": ["ABCD123", "pt-BR"]}
+{"fn": "default", "args": ["AB12345", "pt-BR"]}
+{"fn": "default", "args": ["AB123DC", "pt-BR"]}
+{"fn": "default", "args": ["AAB-001", "hu-HU"]}
+{"fn": "default", "args": ["AVC-987", "hu-HU"]}
+{"fn": "default", "args": ["KOC-124", "hu-HU"]}
+{"fn": "default", "args": ["JCM-871", "hu-HU"]}
+{"fn": "default", "args": ["AWQ-777", "hu-HU"]}
+{"fn": "default", "args": ["BPO-001", "hu-HU"]}
+{"fn": "default", "args": ["BPI-002", "hu-HU"]}
+{"fn": "default", "args": ["UCO-342", "hu-HU"]}
+{"fn": "default", "args": ["UDO-385", "hu-HU"]}
+{"fn": "default", "args": ["XAO-987", "hu-HU"]}
+{"fn": "default", "args": ["AAI-789", "hu-HU"]}
+{"fn": "default", "args": ["ABI-789", "hu-HU"]}
+{"fn": "default", "args": ["ACI-789", "hu-HU"]}
+{"fn": "default", "args": ["AAO-789", "hu-HU"]}
+{"fn": "default", "args": ["ABO-789", "hu-HU"]}
+{"fn": "default", "args": ["ACO-789", "hu-HU"]}
+{"fn": "default", "args": ["YAA-123", "hu-HU"]}
+{"fn": "default", "args": ["XAA-123", "hu-HU"]}
+{"fn": "default", "args": ["WAA-258", "hu-HU"]}
+{"fn": "default", "args": ["XZZ-784", "hu-HU"]}
+{"fn": "default", "args": ["M123456", "hu-HU"]}
+{"fn": "default", "args": ["CK 12-34", "hu-HU"]}
+{"fn": "default", "args": ["DT 12-34", "hu-HU"]}
+{"fn": "default", "args": ["CD 12-34", "hu-HU"]}
+{"fn": "default", "args": ["HC 12-34", "hu-HU"]}
+{"fn": "default", "args": ["HB 12-34", "hu-HU"]}
+{"fn": "default", "args": ["HK 12-34", "hu-HU"]}
+{"fn": "default", "args": ["MA 12-34", "hu-HU"]}
+{"fn": "default", "args": ["OT 12-34", "hu-HU"]}
+{"fn": "default", "args": ["RR 17-87", "hu-HU"]}
+{"fn": "default", "args": ["CD 124-348", "hu-HU"]}
+{"fn": "default", "args": ["C-C 2021", "hu-HU"]}
+{"fn": "default", "args": ["C-X 2458", "hu-HU"]}
+{"fn": "default", "args": ["X-A 7842", "hu-HU"]}
+{"fn": "default", "args": ["E-72345", "hu-HU"]}
+{"fn": "default", "args": ["Z-07458", "hu-HU"]}
+{"fn": "default", "args": ["S ACF 83", "hu-HU"]}
+{"fn": "default", "args": ["SP 04-68", "hu-HU"]}
+{"fn": "default", "args": ["AAA-547", "hu-HU"]}
+{"fn": "default", "args": ["aab-001", "hu-HU"]}
+{"fn": "default", "args": ["AAB 001", "hu-HU"]}
+{"fn": "default", "args": ["AB34", "hu-HU"]}
+{"fn": "default", "args": ["789-LKJ", "hu-HU"]}
+{"fn": "default", "args": ["BBO-987", "hu-HU"]}
+{"fn": "default", "args": ["BBI-987", "hu-HU"]}
+{"fn": "default", "args": ["BWQ-777", "hu-HU"]}
+{"fn": "default", "args": ["BQW-987", "hu-HU"]}
+{"fn": "default", "args": ["BAI-789", "hu-HU"]}
+{"fn": "default", "args": ["BBI-789", "hu-HU"]}
+{"fn": "default", "args": ["BCI-789", "hu-HU"]}
+{"fn": "default", "args": ["BAO-789", "hu-HU"]}
+{"fn": "default", "args": ["BBO-789", "hu-HU"]}
+{"fn": "default", "args": ["BCO-789", "hu-HU"]}
+{"fn": "default", "args": ["ADI-789", "hu-HU"]}
+{"fn": "default", "args": ["ADO-789", "hu-HU"]}
+{"fn": "default", "args": ["KOC-1234", "hu-HU"]}
+{"fn": "default", "args": ["M1234567", "hu-HU"]}
+{"fn": "default", "args": ["W-12345", "hu-HU"]}
+{"fn": "default", "args": ["S BCF 83", "hu-HU"]}
+{"fn": "default", "args": ["X-D 1234", "hu-HU"]}
+{"fn": "default", "args": ["C-D 1234", "hu-HU"]}
+{"fn": "default", "args": ["HU 12-34", "hu-HU"]}
+{"fn": "default", "args": ["FL 1", "any"]}
+{"fn": "default", "args": ["FS AB 123", "any"]}
+{"fn": "default", "args": ["", "any"]}
+{"fn": "default", "args": ["FL 999999", "any"]}
+{"fn": "default", "args": ["FS AB 1234 A", "any"]}
+{"fn": "default", "args": ["FL 1", "asdfasdf"]}
+{"fn": "default", "args": ["FS AB 123", "asdfasdf"]}
+{"fn": "default", "args": ["FL 999999", "asdfasdf"]}
+{"fn": "default", "args": ["FS AB 1234 A", "asdfasdf"]}
+{"fn": "default", "args": ["ABC 123", "sv-SE"]}
+{"fn": "default", "args": ["ABC 12A", "sv-SE"]}
+{"fn": "default", "args": ["ABC123", "sv-SE"]}
+{"fn": "default", "args": ["ABC12A", "sv-SE"]}
+{"fn": "default", "args": ["A WORD", "sv-SE"]}
+{"fn": "default", "args": ["WORD", "sv-SE"]}
+{"fn": "default", "args": ["ÅSNA", "sv-SE"]}
+{"fn": "default", "args": ["EN VARG", "sv-SE"]}
+{"fn": "default", "args": ["CERISE", "sv-SE"]}
+{"fn": "default", "args": ["AA", "sv-SE"]}
+{"fn": "default", "args": ["ABCDEFG", "sv-SE"]}
+{"fn": "default", "args": ["ÅÄÖ", "sv-SE"]}
+{"fn": "default", "args": ["ÅÄÖ ÅÄÖ", "sv-SE"]}
+{"fn": "default", "args": ["", "sv-SE"]}
+{"fn": "default", "args": ["    ", "sv-SE"]}
+{"fn": "default", "args": ["IQV 123", "sv-SE"]}
+{"fn": "default", "args": ["IQV123", "sv-SE"]}
+{"fn": "default", "args": ["ABI 12Q", "sv-SE"]}
+{"fn": "default", "args": ["ÅÄÖ 123", "sv-SE"]}
+{"fn": "default", "args": ["ÅÄÖ 12A", "sv-SE"]}
+{"fn": "default", "args": ["AB1 A23", "sv-SE"]}
+{"fn": "default", "args": ["AB1 12A", "sv-SE"]}
+{"fn": "default", "args": ["lower", "sv-SE"]}
+{"fn": "default", "args": ["abc 123", "sv-SE"]}
+{"fn": "default", "args": ["abc 12A", "sv-SE"]}
+{"fn": "default", "args": ["abc 12a", "sv-SE"]}
+{"fn": "default", "args": ["AbC 12a", "sv-SE"]}
+{"fn": "default", "args": ["WORDLONGERTHANSEVENCHARACTERS", "sv-SE"]}
+{"fn": "default", "args": ["A", "sv-SE"]}
+{"fn": "default", "args": ["ABC-123", "sv-SE"]}
+{"fn": "default", "args": ["MH 04 AD 0001", "en-IN"]}
+{"fn": "default", "args": ["HR26DQ0001", "en-IN"]}
+{"fn": "default", "args": ["WB-04-ZU-2001", "en-IN"]}
+{"fn": "default", "args": ["KL 18 X 5800", "en-IN"]}
+{"fn": "default", "args": ["DL 4 CAF 4856", "en-IN"]}
+{"fn": "default", "args": ["KA-41CE-5289", "en-IN"]}
+{"fn": "default", "args": ["GJ 04-AD 5822", "en-IN"]}
+{"fn": "default", "args": ["mh04ad0045", "en-IN"]}
+{"fn": "default", "args": ["invalidlicenseplate", "en-IN"]}
+{"fn": "default", "args": ["4578", "en-IN"]}
+{"fn": "default", "args": ["", "en-IN"]}
+{"fn": "default", "args": ["GJ054GH4785", "en-IN"]}
+{"fn": "default", "args": ["SGX 1234 A", "en-SG"]}
+{"fn": "default", "args": ["SGX-1234-A", "en-SG"]}
+{"fn": "default", "args": ["SGB1234Z", "en-SG"]}
+{"fn": "default", "args": ["sg1234a", "en-SG"]}
+{"fn": "default", "args": ["invalidlicenseplate", "en-SG"]}
+{"fn": "default", "args": ["4578", "en-SG"]}
+{"fn": "default", "args": ["", "en-SG"]}
+{"fn": "default", "args": ["GJ054GH4785", "en-SG"]}
+{"fn": "default", "args": ["ABC 1234", "any"]}
+{"fn": "default", "args": ["ABC 12D", "sv-SE"]}
+{"fn": "default", "args": [" ABC 12D ", "sv-SE"]}
+{"fn": "default", "args": ["AB-1234", "en-PK"]}
+{"fn": "default", "args": ["AB-1234 ", "en-PK"]}
+{"fn": "default", "args": ["ABC", null]}
+{"fn": "default", "args": ["AB-123-AB", "fr-FR"]}
