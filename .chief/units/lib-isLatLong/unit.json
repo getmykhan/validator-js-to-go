@@ -1,0 +1,59 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isLatLong.js"
+  ],
+  "target": "dest/lib_islatlong/lib_islatlong.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789.,+-() NSEWo'\"",
+                "max": 14
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "checkDMS": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

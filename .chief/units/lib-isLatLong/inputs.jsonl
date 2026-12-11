@@ -1,0 +1,68 @@
+{"fn": "default", "args": ["(-17.738223, 85.605469)"]}
+{"fn": "default", "args": ["(-12.3456789, +12.3456789)"]}
+{"fn": "default", "args": ["(-60.978437, -0.175781)"]}
+{"fn": "default", "args": ["(77.719772, -37.529297)"]}
+{"fn": "default", "args": ["(7.264394, 165.058594)"]}
+{"fn": "default", "args": ["0.955766, -19.863281"]}
+{"fn": "default", "args": ["(31.269161,164.355469)"]}
+{"fn": "default", "args": ["+12.3456789, -12.3456789"]}
+{"fn": "default", "args": ["-15.379543, -137.285156"]}
+{"fn": "default", "args": ["(11.770570, -162.949219)"]}
+{"fn": "default", "args": ["-55.034319, 113.027344"]}
+{"fn": "default", "args": ["58.025555, 36.738281"]}
+{"fn": "default", "args": ["55.720923,-28.652344"]}
+{"fn": "default", "args": ["-90.00000,-180.00000"]}
+{"fn": "default", "args": ["(-71, -146)"]}
+{"fn": "default", "args": ["(-71.616864, -146.616864)"]}
+{"fn": "default", "args": ["-0.55, +0.22"]}
+{"fn": "default", "args": ["90, 180"]}
+{"fn": "default", "args": ["+90, -180"]}
+{"fn": "default", "args": ["-90,+180"]}
+{"fn": "default", "args": ["90,180"]}
+{"fn": "default", "args": ["0, 0"]}
+{"fn": "default", "args": ["(020.000000, 010.000000000)"]}
+{"fn": "default", "args": ["89.9999999989, 360.0000000"]}
+{"fn": "default", "args": ["90.1000000, 180.000000"]}
+{"fn": "default", "args": ["+90.000000, -180.00001"]}
+{"fn": "default", "args": ["090.0000, 0180.0000"]}
+{"fn": "default", "args": ["126, -158"]}
+{"fn": "default", "args": ["(-126.400010, -158.400010)"]}
+{"fn": "default", "args": ["-95, -96"]}
+{"fn": "default", "args": ["-95.738043, -96.738043"]}
+{"fn": "default", "args": ["137, -148"]}
+{"fn": "default", "args": ["(-137.5942, -148.5942)"]}
+{"fn": "default", "args": ["(-120, -203)"]}
+{"fn": "default", "args": ["(-119, -196)"]}
+{"fn": "default", "args": ["+119.821728, -196.821728"]}
+{"fn": "default", "args": ["(-110, -223)"]}
+{"fn": "default", "args": ["-110.369532, 223.369532"]}
+{"fn": "default", "args": ["(-120.969949, +203.969949)"]}
+{"fn": "default", "args": ["-116, -126"]}
+{"fn": "default", "args": ["-116.894222, -126.894222"]}
+{"fn": "default", "args": ["-112, -160"]}
+{"fn": "default", "args": ["-112.96381, -160.96381"]}
+{"fn": "default", "args": ["-90., -180."]}
+{"fn": "default", "args": ["+90.1, -180.1"]}
+{"fn": "default", "args": ["(-17.738223, 85.605469"]}
+{"fn": "default", "args": ["0.955766, -19.863281)"]}
+{"fn": "default", "args": ["+,-"]}
+{"fn": "default", "args": ["(,)"]}
+{"fn": "default", "args": [","]}
+{"fn": "default", "args": [" "]}
+{"fn": "default", "args": ["40° 26′ 46″ N, 79° 58′ 56″ W", {"checkDMS": true}]}
+{"fn": "default", "args": ["40° 26′ 46″ S, 79° 58′ 56″ E", {"checkDMS": true}]}
+{"fn": "default", "args": ["90° 0′ 0″ S, 180° 0′ 0″ E", {"checkDMS": true}]}
+{"fn": "default", "args": ["40° 26′ 45.9996″ N, 79° 58′ 55.2″ E", {"checkDMS": true}]}
+{"fn": "default", "args": ["40° 26′ 46″ n, 79° 58′ 56″ w", {"checkDMS": true}]}
+{"fn": "default", "args": ["40°26′46″s, 79°58′56″e", {"checkDMS": true}]}
+{"fn": "default", "args": ["11° 0′ 0.005″ S, 180° 0′ 0″ E", {"checkDMS": true}]}
+{"fn": "default", "args": ["40°26′45.9996″N, 79°58′55.2″E", {"checkDMS": true}]}
+{"fn": "default", "args": ["100° 26′ 46″ N, 79° 70′ 56″ W", {"checkDMS": true}]}
+{"fn": "default", "args": ["40° 89′ 46″ S, 79° 58′ 100″ E", {"checkDMS": true}]}
+{"fn": "default", "args": ["40° 26.445′ 45″ N, 79° 58′ 55.2″ E", {"checkDMS": true}]}
+{"fn": "default", "args": ["40° 46″ N, 79° 58′ 56″ W", {"checkDMS": true}]}
+{"fn": "default", "args": ["(20.123, -50.123)"]}
+{"fn": "default", "args": ["20.123,-50.123"]}
+{"fn": "default", "args": ["(20,10"]}
+{"fn": "default", "args": ["20,10)"]}
+{"fn": "default", "args": ["1,2,3"]}
