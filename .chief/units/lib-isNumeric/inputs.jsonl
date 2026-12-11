@@ -1,0 +1,47 @@
+{"fn": "default", "args": ["123"]}
+{"fn": "default", "args": ["00123"]}
+{"fn": "default", "args": ["-00123"]}
+{"fn": "default", "args": ["0"]}
+{"fn": "default", "args": ["-0"]}
+{"fn": "default", "args": ["+123"]}
+{"fn": "default", "args": ["123.123"]}
+{"fn": "default", "args": ["+000000"]}
+{"fn": "default", "args": [" "]}
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": ["."]}
+{"fn": "default", "args": ["123", {"no_symbols": true}]}
+{"fn": "default", "args": ["00123", {"no_symbols": true}]}
+{"fn": "default", "args": ["0", {"no_symbols": true}]}
+{"fn": "default", "args": ["-0", {"no_symbols": true}]}
+{"fn": "default", "args": ["+000000", {"no_symbols": true}]}
+{"fn": "default", "args": ["", {"no_symbols": true}]}
+{"fn": "default", "args": ["+123", {"no_symbols": true}]}
+{"fn": "default", "args": ["123.123", {"no_symbols": true}]}
+{"fn": "default", "args": ["-00123", {"no_symbols": true}]}
+{"fn": "default", "args": [" ", {"no_symbols": true}]}
+{"fn": "default", "args": [".", {"no_symbols": true}]}
+{"fn": "default", "args": ["123", {"locale": "fr-FR"}]}
+{"fn": "default", "args": ["00123", {"locale": "fr-FR"}]}
+{"fn": "default", "args": ["-00123", {"locale": "fr-FR"}]}
+{"fn": "default", "args": ["0", {"locale": "fr-FR"}]}
+{"fn": "default", "args": ["-0", {"locale": "fr-FR"}]}
+{"fn": "default", "args": ["+123", {"locale": "fr-FR"}]}
+{"fn": "default", "args": ["123,123", {"locale": "fr-FR"}]}
+{"fn": "default", "args": ["+000000", {"locale": "fr-FR"}]}
+{"fn": "default", "args": [" ", {"locale": "fr-FR"}]}
+{"fn": "default", "args": ["", {"locale": "fr-FR"}]}
+{"fn": "default", "args": [",", {"locale": "fr-FR"}]}
+{"fn": "default", "args": ["123", {"locale": "fr-CA"}]}
+{"fn": "default", "args": ["00123", {"locale": "fr-CA"}]}
+{"fn": "default", "args": ["-00123", {"locale": "fr-CA"}]}
+{"fn": "default", "args": ["0", {"locale": "fr-CA"}]}
+{"fn": "default", "args": ["-0", {"locale": "fr-CA"}]}
+{"fn": "default", "args": ["+123", {"locale": "fr-CA"}]}
+{"fn": "default", "args": ["123,123", {"locale": "fr-CA"}]}
+{"fn": "default", "args": ["+000000", {"locale": "fr-CA"}]}
+{"fn": "default", "args": [" ", {"locale": "fr-CA"}]}
+{"fn": "default", "args": ["", {"locale": "fr-CA"}]}
+{"fn": "default", "args": [".", {"locale": "fr-CA"}]}
+{"fn": "default", "args": ["1,5", {"locale": "de-DE"}]}
+{"fn": "default", "args": ["+12", {"no_symbols": true}]}
+{"fn": "default", "args": ["undefined5", {"locale": "xx-XX"}]}

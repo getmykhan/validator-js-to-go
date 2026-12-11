@@ -1,0 +1,79 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isNumeric.js"
+  ],
+  "target": "dest/lib_isnumeric/lib_isnumeric.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789.,+-\u066b",
+                "max": 7
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "no_symbols": "bool",
+                "locale": {
+                  "enum": [
+                    "en-US",
+                    "de-DE",
+                    "ar",
+                    "xx-XX",
+                    ""
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "locale": {
+                  "enum": [
+                    "de-DE",
+                    "ar",
+                    "xx-XX"
+                  ]
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
