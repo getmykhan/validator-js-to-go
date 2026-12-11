@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 833370, "source": "src/lib/isByteLength.js", "source_sha256": "cc2ca149e2da491bae6548f1008a7565c6e152c6ef61d6b431de59be79014dae", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 809873, "source": "src/lib/isByteLength.js", "source_sha256": "7da7d8f7fd782ee24ee0edbb665401ac0316c6afeeaf512cec7103474846d4da", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["abc", 2], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["de", 2], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["abcd", 2], "fn": "default"}, "expect": {"ok": true}}
@@ -40,6 +40,15 @@
 {"call": {"args": ["a", {"max": 0}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["abc", 1, 3], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud800", {"max": 3, "min": 3}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\udc00", {"max": 3, "min": 3}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\ud800", {"max": 2}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\udc00", {"max": 2}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d", {"max": 3, "min": 3}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["a\ud800b", {"max": 5, "min": 5}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\ude00\ud83d", {"max": 6, "min": 6}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\ud83d\ude00", {"max": 4, "min": 4}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\ud83d\ude00\ud800", {"max": 7, "min": 7}], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\u00b2\u01302", [0], null], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\u4e2d", null, 11], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [null, 0, 11], "fn": "default"}, "expect": {"err": "TypeError"}}

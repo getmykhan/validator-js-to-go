@@ -221,3 +221,5 @@
 {"fn": "default", "args": ["foo@bar.com\n"]}
 {"fn": "default", "args": ["foo@bar.com", {"host_blacklist": null}]}
 {"fn": "default", "args": ["foo@bar.com", {"host_whitelist": null}]}
+{"fn": "default", "args": ["\ud800@example.com"]}
+{"fn": "default", "args": ["\udc00@example.com"]}
