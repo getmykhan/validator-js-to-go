@@ -1,0 +1,8 @@
+{"fn": "default", "args": ["TRUE", true]}
+{"fn": "default", "args": ["falsE"]}
+{"fn": "default", "args": ["falſe"]}
+{"fn": "default", "args": ["trKue", true]}
+{"fn": "default", "args": ["true\n", true]}
+{"fn": "default", "args": ["1", true]}
+{"fn": "default", "args": ["yes"]}
+{"fn": "default", "args": [""]}

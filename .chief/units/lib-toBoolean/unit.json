@@ -1,0 +1,64 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/toBoolean.js"
+  ],
+  "target": "dest/lib_toboolean/lib_toboolean.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "01truefals",
+                "max": 5
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            "bool",
+            "null",
+            {
+              "int": [
+                0,
+                1
+              ]
+            },
+            {
+              "str": {
+                "chars": "ab",
+                "max": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
