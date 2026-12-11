@@ -1,0 +1,13 @@
+{
+  "kind": "module",
+  "sources": ["src/lib/util/checkHost.js"],
+  "target": "dest/lib_util_checkHost/lib_util_checkHost.go",
+  "api": {
+    "default": {"args": [
+      {"str": {"chars": "ab.", "max": 3}},
+      {"oneof": [{"list": {"str": {"chars": "ab.", "max": 3}}, "max": 4}, {"list": {"oneof": [{"str": {"chars": "ab.", "max": 3}}, {"int": [0, 2]}]}, "max": 4}, "null"]}
+    ]}
+  },
+  "world": {},
+  "notes": ["from chief plan", "regular expressions cannot travel over JSON, so only string entries are recorded"]
+}
