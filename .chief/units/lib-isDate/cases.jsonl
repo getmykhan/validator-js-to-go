@@ -1,0 +1,310 @@
+{"$chief": {"elapsed_ns": 1826281, "source": "src/lib/isDate.js", "source_sha256": "38a7dc18cbca76932c0bd16ddc408275b9a86e5a0da10a90c9ee261da3eac57d", "upstream": {"src/lib/util/merge.js": "725d32638397be9df152952d3ca8954ca50d6ac17f4a8a7547b5af34fd633046"}, "version": 1}}
+{"call": {"args": ["2020/02/29"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2021/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020-12-31"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2020/13/01"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/04/31"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/1/1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["25/02/2020", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["02-25-20", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["02-25-99", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2020/02/29", {"strictMode": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2020-02-29", {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020-02-29", {"delimiters": ["-"], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2020-02-29", {"delimiters": ["/"], "format": "YYYY-MM-DD"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-020/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0000/02/29"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2020/02/29", "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff12\uff10\uff12\uff10/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/02/29", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2020/02/29", 5], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2020/02/29", {"delimiters": [""], "format": "YYYY-MM-DD"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/02/29", {"delimiters": "x"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["hR", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1, 0, 0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["a*", "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["K1N*2iGG", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 1], "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": [".", "/"], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["/", "/"], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["477-", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"delimiters": ["/"], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], {"delimiters": [], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4a,ofCo$", "YY.MM.DD"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["K", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"delimiters": [], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["900", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["/841-5-.24", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["/204", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["U", {"delimiters": ["."], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "D/M/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["SGe0}F", {"delimiters": [], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["50.5.", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"delimiters": ["/"], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["e}\\{9S", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0, 1, 3], "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1], {"delimiters": ["-", "/", "."], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".49761091017", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"delimiters": [".", ".", "."], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["/"], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["t!7", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Jz/i6-Z", "dd-mm-yyyy"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "YY.MM.DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "YY.MM.DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["y:{:", {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["T", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"delimiters": ["."], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%", {"delimiters": ["."], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 3, 2], "D/M/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"delimiters": ["-", "/", "-"], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 3, 0], "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "dd-mm-yyyy"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"delimiters": ["."], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 2], {"delimiters": ["/"], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3T)pt1", "dd-mm-yyyy"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"delimiters": ["-", ".", "."], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["nP/1%E", "dd-mm-yyyy"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["cY>F,u*5", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["n", "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"delimiters": [".", "-", "/"], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["815653/", {"delimiters": ["-"], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["I\"w", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3", {"delimiters": ["-"], "format": "MM-DD-YY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["558344-", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"delimiters": ["/", "."], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["673/04--3459", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["um[", "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["`7y=", {"delimiters": ["."], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2.20-", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["iUznOk", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["/", "."], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "D/M/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["gP9U7k", {"delimiters": [], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 3], {"delimiters": ["/"], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6--6812678", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["03", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0#7;RzhA", {"delimiters": ["-", "-"], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["teD|fF~9", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8/-9948.2612", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"delimiters": ["/", "/", "-"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["^r", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [":Z@BmguT", {"delimiters": ["-", "/"], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["b*@3wIm", {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3", {"delimiters": ["/"], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["fjZ!hrUW", {"delimiters": [".", ".", "/"], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"delimiters": [], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 1, 1], {"delimiters": ["/", "/"], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["H%b", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, "dd-mm-yyyy"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6709", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4514/52.1-", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "D/M/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 3, 1], "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": [], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["t", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8-/186387233", "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], {"delimiters": ["-", "-", "/"], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["91-90", {"delimiters": [], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 3, 2], "D/M/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".2067-0", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"delimiters": ["-"], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["345.08.-065", {"delimiters": [".", "-"], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 2], {"delimiters": [], "format": "MM-DD-YY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Hsf", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 2, 1], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[1, 3], "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["/"], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "D/M/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["w=u", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["-", "."], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"delimiters": [".", "-"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["T3", {"delimiters": ["."], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [".", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"delimiters": ["."], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 3, 0], {"delimiters": [".", "/", "-"], "format": "MM-DD-YY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["32641454", {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5", "D/M/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["."], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": [".", "."], "format": "MM-DD-YY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 2, 0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["zE", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4494.11", {"delimiters": [".", "/"], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["}`pZp7", "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["-", "-"], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+# d6[", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"delimiters": ["-", "-"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15934416.824", {"delimiters": ["/", ".", "-"], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], {"delimiters": ["/", "."], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["z,6aH2", {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"delimiters": [], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2YE", "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["GCyfz.e", {"delimiters": ["-"], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3FRd", {"delimiters": ["."], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".82240", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["/", ".", "-"], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["051--764542/", {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["/"], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JXA2E", {"delimiters": ["."], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"delimiters": [".", "/"], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], {"delimiters": ["/", "-"], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0613-39478/", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {"delimiters": ["-"], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["/", ".", "."], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6qQZW", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["--2/349.554", {"delimiters": [], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["k]U%\"`Jz", {"delimiters": [".", "-", "-"], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-9", {"delimiters": [], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".89/84/-/608", "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 1], "dd-mm-yyyy"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": [], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 1, 0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["/", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8CY", "YY.MM.DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["03127169", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["u&@E&q6", {"delimiters": ["/"], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["-", "-"], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".1250", {"delimiters": ["-", "."], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["UYdEQ,4", {"delimiters": ["/", "-"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 1], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3&6", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [",95fwA!", {"delimiters": [".", "/", "."], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "D/M/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["13..", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[2], "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"delimiters": [], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5-7915", {"delimiters": [".", ".", "-"], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["38354.", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["@7;p<t.", {"delimiters": [".", "-"], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2894766-4", "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2/24.708", {"delimiters": [".", "."], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"delimiters": [], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["284", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["-", "-", "/"], "format": "MM-DD-YY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], {"delimiters": [".", "/", "."], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 0], "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], {"delimiters": [], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], "dd-mm-yyyy"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"delimiters": ["/", "/"], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 0], "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"delimiters": ["-"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Iv", {"delimiters": [], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"delimiters": ["/", "/", "-"], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["pWN?{D", {"delimiters": [], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "YY.MM.DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["?#A,", {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"delimiters": ["/", "/"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2], {"delimiters": ["-"], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["-", ".", "/"], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["=-8_15", {"delimiters": [], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Q2T?", "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["44-99./8", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["88335723021", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 2, 0], {"delimiters": ["-", "/", "-"], "format": "MM-DD-YY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["07859", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["m\\=", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"delimiters": [], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8.7.74-/9712", {"delimiters": [], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["/"], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Kn", {"delimiters": [".", ".", "."], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["sd/~703/", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["{+", {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["N&9B,fBP", "YY.MM.DD"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [";[*=eHh`", "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["`3F", "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"delimiters": ["-", ".", "."], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0, 2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, {"delimiters": ["-"], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1], {"delimiters": [".", "-", "/"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 3, 0], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"delimiters": ["/", "/", "-"], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3], {"delimiters": ["-"], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["}UMHw", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"delimiters": ["/"], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Cu", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2.9-5.6.-154", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[0, 1], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["685151/0", "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], {"delimiters": ["-"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"delimiters": [], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["(|i{}", {"delimiters": ["-"], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["#sZyzK|p", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": [".", ".", "/"], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"delimiters": ["/", ".", "/"], "format": "YYYY/MM/DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 2, 2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"delimiters": ["."], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-69170546950", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"delimiters": ["-", ".", "."], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], {"delimiters": ["/"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["/", "-", "/"], "format": "YYYY.MM.DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "D/M/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".78/088149", "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[1, 3], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"delimiters": ["/", ".", "-"], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 1, 3], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["12", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["_+SIb", "bogus"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["}+P", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["fl'qY", {"delimiters": ["-"], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "YYYY-MM-DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["330-8", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["tAB#`PB", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [[3], {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"delimiters": ["/"], "format": "YYYY.MM.DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": [".", "-", "-"], "format": "YYYY-MM-DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "YY.MM.DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"delimiters": ["/", "/", "/"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["F}8S[p{b", {"delimiters": [], "format": "DD/MM/YYYY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"delimiters": ["."], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1r.r?", "YY.MM.DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[0], "YYYY/MM/DD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[2, 2, 2], {"delimiters": ["-", ".", "."], "format": "YYYY-MM-DD", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], {"delimiters": ["/", ".", "/"], "format": "DD/MM/YYYY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["8", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["21", {"delimiters": [], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3", {"delimiters": ["/", "-", "-"], "format": "MM-DD-YY", "strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[3, 2], null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3", "MM-DD-YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [[], {"delimiters": ["/", ".", "-"], "format": "MM-DD-YY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["<x:En", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {"delimiters": ["-", "-", "-"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}

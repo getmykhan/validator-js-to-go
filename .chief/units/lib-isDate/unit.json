@@ -1,0 +1,14 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isDate.js"
+  ],
+  "target": "dest/lib_isdate/lib_isdate.go",
+  "api": {
+    "default": {"args": [{"oneof": [{"str": {"chars": "0123456789/-.", "max": 12}}, {"str": {"chars": "ascii", "max": 8}}, "null", {"int": [0, 3]}, {"list": {"int": [0, 3]}, "max": 3}]}, {"oneof": [{"enum": ["YYYY/MM/DD", "DD/MM/YYYY", "MM-DD-YY", "YY.MM.DD", "dd-mm-yyyy", "D/M/YYYY", "YYYY-MM-DD", "bogus"]}, "null", {"record": {"format": {"enum": ["YYYY/MM/DD", "DD/MM/YYYY", "MM-DD-YY", "YYYY.MM.DD", "YYYY-MM-DD"]}, "delimiters": {"list": {"enum": ["/", "-", "."]}, "max": 3}, "strictMode": "bool"}}]}], "count": 400}
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

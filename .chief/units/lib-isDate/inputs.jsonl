@@ -1,0 +1,22 @@
+{"fn": "default", "args": ["2020/02/29"]}
+{"fn": "default", "args": ["2021/02/29"]}
+{"fn": "default", "args": ["2020-12-31"]}
+{"fn": "default", "args": ["2020/13/01"]}
+{"fn": "default", "args": ["2020/04/31"]}
+{"fn": "default", "args": ["2020/1/1"]}
+{"fn": "default", "args": ["25/02/2020", "DD/MM/YYYY"]}
+{"fn": "default", "args": ["02-25-20", "MM-DD-YY"]}
+{"fn": "default", "args": ["02-25-99", "MM-DD-YY"]}
+{"fn": "default", "args": ["2020/02/29", {"strictMode": true}]}
+{"fn": "default", "args": ["2020-02-29", {"strictMode": true}]}
+{"fn": "default", "args": ["2020-02-29", {"strictMode": true, "format": "YYYY-MM-DD", "delimiters": ["-"]}]}
+{"fn": "default", "args": ["2020-02-29", {"format": "YYYY-MM-DD", "delimiters": ["/"]}]}
+{"fn": "default", "args": ["-020/02/29"]}
+{"fn": "default", "args": ["0000/02/29"]}
+{"fn": "default", "args": ["2020/02/29", "bogus"]}
+{"fn": "default", "args": ["２０２０/02/29"]}
+{"fn": "default", "args": ["2020/02/29", null]}
+{"fn": "default", "args": ["2020/02/29", 5]}
+{"fn": "default", "args": ["2020/02/29", {"format": "YYYY-MM-DD", "delimiters": [""]}]}
+{"fn": "default", "args": ["2020/02/29", {"delimiters": "x"}]}
+{"fn": "default", "args": [null, {"strictMode": true}]}
