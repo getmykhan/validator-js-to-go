@@ -1,0 +1,71 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/normalizeEmail.js"
+  ],
+  "target": "dest/lib_normalizeemail/lib_normalizeemail.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "aAbB.+-@_",
+                "max": 8
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "all_lowercase": "bool",
+                "gmail_lowercase": "bool",
+                "gmail_remove_dots": "bool",
+                "gmail_remove_subaddress": "bool",
+                "gmail_convert_googlemaildotcom": "bool",
+                "outlookdotcom_lowercase": "bool",
+                "outlookdotcom_remove_subaddress": "bool",
+                "yahoo_lowercase": "bool",
+                "yahoo_remove_subaddress": "bool",
+                "yandex_lowercase": "bool",
+                "yandex_convert_yandexru": "bool",
+                "icloud_lowercase": "bool",
+                "icloud_remove_subaddress": "bool"
+              }
+            },
+            {
+              "record": {
+                "all_lowercase": "bool",
+                "gmail_remove_dots": "bool"
+              }
+            },
+            {
+              "record": {
+                "yahoo_remove_subaddress": "bool",
+                "yandex_convert_yandexru": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
