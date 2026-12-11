@@ -1,0 +1,16 @@
+{
+  "kind": "command",
+  "sources": ["src/lib/alpha.js"],
+  "target": "dest/lib_alpha/lib_alpha.go",
+  "run": {
+    "source": "node --no-warnings --import {root}/.chief/tools/resolve.mjs {root}/.chief/tools/dump_alpha.mjs",
+    "target": "go -C {root}/dest run ./cmd/dump_alpha",
+    "source_cwd": ".",
+    "target_cwd": ".",
+    "timeout": 120
+  },
+  "outputs": {"stdout": "json"},
+  "api": {"args": [], "count": 1},
+  "world": {},
+  "notes": ["alpha.js exports data tables only, so the unit compares a JSON dump of every table: pattern sources, flags, decimal marks and key order"]
+}
