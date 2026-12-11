@@ -12,3 +12,12 @@
 {"fn": "default", "args": ["_not-slug"]}
 {"fn": "default", "args": ["not-slug_"]}
 {"fn": "default", "args": ["not slug"]}
+{"fn": "default", "args": ["f"]}
+{"fn": "default", "args": ["fo"]}
+{"fn": "default", "args": ["foo-75-b4r-foo"]}
+{"fn": "default", "args": ["a1-b2_c3"]}
+{"fn": "default", "args": ["i.am.not.a.slug"]}
+{"fn": "default", "args": ["Foo-Bar"]}
+{"fn": "default", "args": ["a:b"]}
+{"fn": "default", "args": ["a\n"]}
+{"fn": "default", "args": ["a-_b"]}

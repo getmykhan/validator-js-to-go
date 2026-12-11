@@ -5,7 +5,7 @@ import (
 	"validator/lib_util_assertString"
 )
 
-var re = jsre.New(`^[^\s-_](?!.*?[-_]{2,})[a-z0-9-\\][^\s]*[^-_\s]$`, "")
+var re = jsre.New(`^[a-z0-9](?!.*[-_]{2,})(?:[a-z0-9_-]*[a-z0-9])?$`, "")
 
 func IsSlug(str any) (bool, error) {
 	if err := lib_util_assertString.AssertString(str); err != nil {
