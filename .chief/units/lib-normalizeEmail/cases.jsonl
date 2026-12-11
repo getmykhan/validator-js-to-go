@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1797340, "source": "src/lib/normalizeEmail.js", "source_sha256": "1139f4691812f9fda116b27cc6616894a4676dffa73829a090750b76edf9dad6", "upstream": {"src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1714165, "source": "src/lib/normalizeEmail.js", "source_sha256": "1c6996bdad4dd1656698efe2cd7d693162a6140c5d41fd03639f127369798727", "upstream": {"src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["Foo.Bar+baz@gmail.com"], "fn": "default"}, "expect": {"ok": "foobar@gmail.com"}}
 {"call": {"args": ["Foo.Bar+baz@googlemail.com"], "fn": "default"}, "expect": {"ok": "foobar@gmail.com"}}
 {"call": {"args": ["Foo.Bar+baz@icloud.com"], "fn": "default"}, "expect": {"ok": "foo.bar@icloud.com"}}
