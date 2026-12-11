@@ -1,0 +1,9 @@
+{"fn": "default", "args": [" \t abc \n "]}
+{"fn": "default", "args": ["xxabcxx", "x"]}
+{"fn": "default", "args": ["-.-a.-", ".-"]}
+{"fn": "default", "args": ["abc"]}
+{"fn": "default", "args": ["a]b]", "]"]}
+{"fn": "default", "args": ["﻿ a "]}
+{"fn": "default", "args": ["abc", "z-a"]}
+{"fn": "default", "args": ["^ab^", "^"]}
+{"fn": "default", "args": ["\\a\\", "\\"]}
