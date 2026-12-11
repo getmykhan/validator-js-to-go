@@ -56,7 +56,7 @@ var patterns = []entry{
 	{"MT", jsre.New(`^\d{7}$`, "")},
 	{"MZ", jsre.New(`^([A-Z]{2}\d{7})|(\d{2}[A-Z]{2}\d{5})$`, "")},
 	{"MY", jsre.New(`^[AHK]\d{8}$`, "")},
-	{"MX", jsre.New(`^\d{10,11}$`, "")},
+	{"MX", jsre.New(`^[A-Z]\d{8}$`, "")},
 	{"NL", jsre.New(`^[A-Z]{2}[A-Z0-9]{6}\d$`, "")},
 	{"NZ", jsre.New(`^([Ll]([Aa]|[Dd]|[Ff]|[Hh])|[Ee]([Aa]|[Pp])|[Nn])\d{6}$`, "")},
 	{"PH", jsre.New(`^([A-Z](\d{6}|\d{7}[A-Z]))|([A-Z]{2}(\d{6}|\d{7}))$`, "")},

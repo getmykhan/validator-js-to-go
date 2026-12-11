@@ -284,3 +284,12 @@
 {"fn": "default", "args": ["123456789"]}
 {"fn": "default", "args": ["123456789", "XX"]}
 {"fn": "default", "args": ["123456789", null]}
+{"fn": "default", "args": ["G98639222", "MX"]}
+{"fn": "default", "args": ["N23457890", "MX"]}
+{"fn": "default", "args": ["N234578909", "MX"]}
+{"fn": "default", "args": ["43986369222", "MX"]}
+{"fn": "default", "args": ["01234567890", "MX"]}
+{"fn": "default", "args": ["A12345678", "MX"]}
+{"fn": "default", "args": ["a12345678", "MX"]}
+{"fn": "default", "args": ["ABC34567890", "MX"]}
+{"fn": "default", "args": ["34567890", "MX"]}

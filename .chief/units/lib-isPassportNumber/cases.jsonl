@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1831031, "source": "src/lib/isPassportNumber.js", "source_sha256": "b2c1124e2bfd337af0f7c5cc12b0f2904933e0d7ccee9e492bb471fa6138348a", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1912257, "source": "src/lib/isPassportNumber.js", "source_sha256": "b4627a642e67125f26369d06d85d5ccbc7dd5bc8f0d780e4f0b6bfb23ce4840f", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["AF0549358", "AM"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["A1054935", "AM"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["C1253473", "ID"], "fn": "default"}, "expect": {"ok": true}}
@@ -184,8 +184,8 @@
 {"call": {"args": ["K43143233", "MY"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["A1234567", "MY"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["C01234567", "MY"], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["43986369222", "MX"], "fn": "default"}, "expect": {"ok": true}}
-{"call": {"args": ["01234567890", "MX"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["43986369222", "MX"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01234567890", "MX"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["ABC34567890", "MX"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["34567890", "MX"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["XTR110131", "NL"], "fn": "default"}, "expect": {"ok": true}}
@@ -285,6 +285,11 @@
 {"call": {"args": ["123456789"], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["123456789", "XX"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["123456789", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["G98639222", "MX"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["N23457890", "MX"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["N234578909", "MX"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["A12345678", "MX"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["a12345678", "MX"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\u00b2\u01302", "SK"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["", null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["u2hR[k", "CN"], "fn": "default"}, "expect": {"ok": false}}
