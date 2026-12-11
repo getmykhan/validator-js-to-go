@@ -14,6 +14,7 @@ type entry struct {
 
 var patterns = []entry{
 	{"AD", jsre.New(`^AD\d{3}$`, "")},
+	{"AR", jsre.New(`^([A-HJ-NP-Z]\d{4}[A-Z]{3}|[1-9]\d{3})$`, "i")},
 	{"AT", jsre.New(`^\d{4}$`, "")},
 	{"AU", jsre.New(`^\d{4}$`, "")},
 	{"AZ", jsre.New(`^AZ\d{4}$`, "")},

@@ -578,3 +578,19 @@
 {"fn": "default", "args": ["111111", "JO"]}
 {"fn": "default", "args": ["1111a", "JO"]}
 {"fn": "default", "args": ["", "JO"]}
+{"fn": "default", "args": ["1000", "AR"]}
+{"fn": "default", "args": ["9999", "AR"]}
+{"fn": "default", "args": ["0123", "AR"]}
+{"fn": "default", "args": ["C1425ABC", "AR"]}
+{"fn": "default", "args": ["c1425abc", "AR"]}
+{"fn": "default", "args": ["A1234BCD", "AR"]}
+{"fn": "default", "args": ["I1234ABC", "AR"]}
+{"fn": "default", "args": ["O1234ABC", "AR"]}
+{"fn": "default", "args": ["Z9999ZZZ", "AR"]}
+{"fn": "default", "args": ["B1234AB", "AR"]}
+{"fn": "default", "args": ["12345", "AR"]}
+{"fn": "default", "args": ["1000 ", "AR"]}
+{"fn": "default", "args": ["C1425AB1", "AR"]}
+{"fn": "default", "args": ["", "AR"]}
+{"fn": "default", "args": ["1000", "any"]}
+{"fn": "default", "args": ["C1425ABC", "any"]}
