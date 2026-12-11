@@ -1,0 +1,76 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isUUID.js"
+  ],
+  "target": "dest/lib_isuuid/lib_isuuid.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789abcdefABCDEF-",
+                "max": 40
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "enum": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "all",
+                "nil",
+                "max",
+                "loose",
+                "x",
+                "",
+                "9"
+              ]
+            },
+            "null",
+            {
+              "int": [
+                0,
+                9
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
