@@ -1,0 +1,69 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isDivisibleBy.js"
+  ],
+  "target": "dest/lib_isdivisibleby/lib_isdivisibleby.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789.-",
+                "max": 5
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "int": [
+                -4,
+                12
+              ]
+            },
+            {
+              "float": [
+                -4,
+                12
+              ]
+            },
+            {
+              "str": {
+                "chars": "0123456789.x -",
+                "max": 3
+              }
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

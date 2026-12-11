@@ -1,0 +1,17 @@
+{"fn": "default", "args": ["2", 2]}
+{"fn": "default", "args": ["4", 2]}
+{"fn": "default", "args": ["100", 2]}
+{"fn": "default", "args": ["1000", 2]}
+{"fn": "default", "args": ["1", 2]}
+{"fn": "default", "args": ["2.5", 2]}
+{"fn": "default", "args": ["101", 2]}
+{"fn": "default", "args": ["foo", 2]}
+{"fn": "default", "args": ["", 2]}
+{"fn": "default", "args": ["2020-01-06T14:31:00.135Z", 2]}
+{"fn": "default", "args": ["10", 5]}
+{"fn": "default", "args": ["10", "3"]}
+{"fn": "default", "args": ["10"]}
+{"fn": "default", "args": ["10", 0]}
+{"fn": "default", "args": ["-0", 3]}
+{"fn": "default", "args": ["7.5", 2.9]}
+{"fn": "default", "args": ["1e21", 1e+21]}
