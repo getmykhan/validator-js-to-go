@@ -1,0 +1,79 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isISO6346.js"
+  ],
+  "target": "dest/lib_isiso6346/lib_isiso6346.go",
+  "api": {
+    "isISO6346": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "ABCUJZ0123456789,!\u00e9",
+                "max": 12
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "isFreightContainerID": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "ABCUJZ0123456789,!\u00e9",
+                "max": 12
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
