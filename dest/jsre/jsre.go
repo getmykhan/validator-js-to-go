@@ -47,7 +47,55 @@ func New(pattern, flags string) *Re {
 		n, _ := strconv.ParseUint(m[2:], 16, 32)
 		return fmt.Sprintf(`\u%04X`, shiftUnit(rune(n)))
 	})
-	return &Re{regexp2.MustCompile(pattern, opts)}
+	return &Re{regexp2.MustCompile(translate(pattern, strings.Contains(flags, "s")), opts)}
+}
+
+const jsSpace = `\u0009\u000a\u000b\u000c\u000d\u0020\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000\ufeff`
+
+// translate rewrites the parts of a JS pattern where regexp2's ECMAScript mode differs from JS:
+// \s covers the full JS whitespace set, and . excludes all four JS line terminators.
+func translate(p string, dotAll bool) string {
+	var b strings.Builder
+	inClass := false
+	rs := []rune(p)
+	for i := 0; i < len(rs); i++ {
+		c := rs[i]
+		switch {
+		case c == '\\' && i+1 < len(rs):
+			i++
+			switch n := rs[i]; {
+			case n == 's' && inClass:
+				// JS reads a hyphen next to a class escape as a literal hyphen, not a range
+				if cur := b.String(); strings.HasSuffix(cur, "-") && !strings.HasSuffix(cur, `\-`) && !strings.HasSuffix(cur, "[-") && !strings.HasSuffix(cur, "[^-") {
+					b.Reset()
+					b.WriteString(cur[:len(cur)-1] + `\-`)
+				}
+				b.WriteString(jsSpace)
+				if i+2 < len(rs) && rs[i+1] == '-' && rs[i+2] != ']' {
+					b.WriteString(`\-`)
+					i++
+				}
+			case n == 's':
+				b.WriteString("[" + jsSpace + "]")
+			case n == 'S' && !inClass:
+				b.WriteString("[^" + jsSpace + "]")
+			default:
+				b.WriteRune('\\')
+				b.WriteRune(n)
+			}
+		case c == '[' && !inClass:
+			inClass = true
+			b.WriteRune(c)
+		case c == ']' && inClass:
+			inClass = false
+			b.WriteRune(c)
+		case c == '.' && !inClass && !dotAll:
+			b.WriteString(`[^\n\r  ]`)
+		default:
+			b.WriteRune(c)
+		}
+	}
+	return b.String()
 }
 
 // SyntaxError is a JS SyntaxError raised by an invalid dynamic pattern or flags.
@@ -130,13 +178,25 @@ func (r *Re) Exec(s string) *Match {
 
 // ReplaceAll replaces every match with the literal text repl (JS str.replace(/re/g, repl) without $ patterns).
 func (r *Re) ReplaceAll(s, repl string) string {
+	return r.ReplaceFunc(s, func([]string) string { return repl })
+}
+
+// ReplaceFunc replaces every match with f(groups), groups[0] being the whole match ("$1" is groups[1]).
+func (r *Re) ReplaceFunc(s string, f func(groups []string) string) string {
 	u := Units(s)
 	var b []rune
 	last := 0
 	m, _ := r.re.FindRunesMatch(u)
 	for m != nil {
 		b = append(b, u[last:m.Index]...)
-		b = append(b, Units(repl)...)
+		gs := make([]string, len(m.Groups()))
+		for i, g := range m.Groups() {
+			if len(g.Captures) > 0 {
+				c := g.Captures[len(g.Captures)-1]
+				gs[i] = FromUnits(u[c.Index : c.Index+c.Length])
+			}
+		}
+		b = append(b, Units(f(gs))...)
 		last = m.Index + m.Length
 		if m.Length == 0 {
 			if last < len(u) {
