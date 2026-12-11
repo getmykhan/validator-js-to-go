@@ -1,0 +1,13 @@
+{
+  "kind": "module",
+  "sources": ["src/lib/util/includesString.js"],
+  "target": "dest/lib_util_includesString/lib_util_includesString.go",
+  "api": {
+    "default": {"args": [
+      {"oneof": [{"str": {"chars": "ab1.", "max": 6}}, "null"]},
+      {"oneof": [{"str": {"chars": "ab1.", "max": 2}}, {"int": [0, 12]}, "null", "bool"]}
+    ]}
+  },
+  "world": {},
+  "notes": ["from chief plan"]
+}
