@@ -1,0 +1,46 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isFullWidth.js"
+  ],
+  "target": "dest/lib_isfullwidth/lib_isfullwidth.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "ab \uff21\uff61",
+                "max": 14
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
