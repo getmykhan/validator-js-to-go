@@ -1,0 +1,35 @@
+{"fn": "default", "args": ["0378-5955"]}
+{"fn": "default", "args": ["0000-0000"]}
+{"fn": "default", "args": ["2434-561X"]}
+{"fn": "default", "args": ["2434-561x"]}
+{"fn": "default", "args": ["01896016"]}
+{"fn": "default", "args": ["20905076"]}
+{"fn": "default", "args": ["0378-5954"]}
+{"fn": "default", "args": ["0000-0001"]}
+{"fn": "default", "args": ["0378-123"]}
+{"fn": "default", "args": ["037-1234"]}
+{"fn": "default", "args": ["0"]}
+{"fn": "default", "args": ["2434-561c"]}
+{"fn": "default", "args": ["1684-5370"]}
+{"fn": "default", "args": ["19960791"]}
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": ["2434-561X", {"case_sensitive": true}]}
+{"fn": "default", "args": ["2434561X", {"case_sensitive": true}]}
+{"fn": "default", "args": ["0378-5955", {"case_sensitive": true}]}
+{"fn": "default", "args": ["03785955", {"case_sensitive": true}]}
+{"fn": "default", "args": ["2434-561x", {"case_sensitive": true}]}
+{"fn": "default", "args": ["2434561x", {"case_sensitive": true}]}
+{"fn": "default", "args": ["2434-561X", {"require_hyphen": true}]}
+{"fn": "default", "args": ["2434-561x", {"require_hyphen": true}]}
+{"fn": "default", "args": ["0378-5955", {"require_hyphen": true}]}
+{"fn": "default", "args": ["2434561X", {"require_hyphen": true}]}
+{"fn": "default", "args": ["2434561x", {"require_hyphen": true}]}
+{"fn": "default", "args": ["03785955", {"require_hyphen": true}]}
+{"fn": "default", "args": ["2434-561X", {"case_sensitive": true, "require_hyphen": true}]}
+{"fn": "default", "args": ["0378-5955", {"case_sensitive": true, "require_hyphen": true}]}
+{"fn": "default", "args": ["2434-561x", {"case_sensitive": true, "require_hyphen": true}]}
+{"fn": "default", "args": ["2434561X", {"case_sensitive": true, "require_hyphen": true}]}
+{"fn": "default", "args": ["2434561x", {"case_sensitive": true, "require_hyphen": true}]}
+{"fn": "default", "args": ["03785955", {"case_sensitive": true, "require_hyphen": true}]}
+{"fn": "default", "args": ["03785955"]}
+{"fn": "default", "args": ["2434-561X", null]}

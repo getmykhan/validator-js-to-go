@@ -1,0 +1,65 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isISSN.js"
+  ],
+  "target": "dest/lib_isissn/lib_isissn.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789-xX",
+                "max": 10
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "require_hyphen": "bool",
+                "case_sensitive": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            {
+              "record": {
+                "case_sensitive": "bool"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
