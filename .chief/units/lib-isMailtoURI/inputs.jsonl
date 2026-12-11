@@ -1,0 +1,61 @@
+{"fn": "default", "args": ["mailto:?subject=something&cc=valid@mail.com"]}
+{"fn": "default", "args": ["mailto:?subject=something&cc=valid@mail.com,another@mail.com,"]}
+{"fn": "default", "args": ["mailto:?subject=something&bcc=valid@mail.com"]}
+{"fn": "default", "args": ["mailto:?subject=something&bcc=valid@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:?bcc=valid@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:?cc=valid@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:?cc=valid@mail.com"]}
+{"fn": "default", "args": ["mailto:?bcc=valid@mail.com"]}
+{"fn": "default", "args": ["mailto:?subject=something&body=something else"]}
+{"fn": "default", "args": ["mailto:?subject=something&body=something else&cc=hello@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:?subject=something&body=something else&bcc=hello@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:?subject=something&body=something else&cc=something@mail.com&bcc=hello@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:hello@mail.com"]}
+{"fn": "default", "args": ["mailto:info@mail.com?"]}
+{"fn": "default", "args": ["mailto:hey@mail.com?subject=something"]}
+{"fn": "default", "args": ["mailto:info@mail.com?subject=something&cc=valid@mail.com"]}
+{"fn": "default", "args": ["mailto:info@mail.com?subject=something&cc=valid@mail.com,another@mail.com,"]}
+{"fn": "default", "args": ["mailto:info@mail.com?subject=something&bcc=valid@mail.com"]}
+{"fn": "default", "args": ["mailto:info@mail.com?subject=something&bcc=valid@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:info@mail.com?bcc=valid@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:info@mail.com?cc=valid@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:info@mail.com?cc=valid@mail.com"]}
+{"fn": "default", "args": ["mailto:info@mail.com?bcc=valid@mail.com&"]}
+{"fn": "default", "args": ["mailto:info@mail.com?subject=something&body=something else"]}
+{"fn": "default", "args": ["mailto:info@mail.com?subject=something&body=something else&cc=hello@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:info@mail.com?subject=something&body=something else&bcc=hello@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:info@mail.com?subject=something&body=something else&cc=something@mail.com&bcc=hello@mail.com,another@mail.com"]}
+{"fn": "default", "args": ["mailto:"]}
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": ["something"]}
+{"fn": "default", "args": ["valid@gmail.com"]}
+{"fn": "default", "args": ["mailto:?subject=okay&subject=444"]}
+{"fn": "default", "args": ["mailto:?subject=something&wrong=888"]}
+{"fn": "default", "args": ["mailto:somename@ｇｍａｉｌ.com"]}
+{"fn": "default", "args": ["mailto:hello@world.com?cc=somename@ｇｍａｉｌ.com"]}
+{"fn": "default", "args": ["mailto:hello@world.com?bcc=somename@ｇｍａｉｌ.com"]}
+{"fn": "default", "args": ["mailto:hello@world.com?bcc=somename@ｇｍａｉｌ.com&bcc"]}
+{"fn": "default", "args": ["mailto:valid@gmail.com?subject=anything&body=nothing&cc=&bcc=&key="]}
+{"fn": "default", "args": ["mailto:hello@world.com?cc=somename"]}
+{"fn": "default", "args": ["mailto:somename"]}
+{"fn": "default", "args": ["mailto:info@mail.com?subject=something&body=something else&cc=something@mail.com&bcc=hello@mail.com,another@mail.com&"]}
+{"fn": "default", "args": ["mailto:?subject=something&body=something else&cc=something@mail.com&bcc=hello@mail.com,another@mail.com&"]}
+{"fn": "default", "args": ["mailto:?subject=x"]}
+{"fn": "default", "args": ["mailto:a@b.com"]}
+{"fn": "default", "args": ["mailto:a@b.com,c@d.com"]}
+{"fn": "default", "args": ["mailto:a@b.com?subject=hi&body=x"]}
+{"fn": "default", "args": ["mailto:a@b.com?cc=c@d.com&bcc=e@f.com"]}
+{"fn": "default", "args": ["mailto:a@b.com?cc=c@d.com,x@y.org"]}
+{"fn": "default", "args": ["mailto:a@b.com?foo=bar"]}
+{"fn": "default", "args": ["mailto:a@b.com?subject=1&subject=2"]}
+{"fn": "default", "args": ["mailto:a@b.com?subject=1&body=2&cc=x@y.zz&bcc=u@v.ww&extra=1"]}
+{"fn": "default", "args": ["mailto:a@b.com?cc=bad"]}
+{"fn": "default", "args": ["mailto: a@b.com , c@d.com "]}
+{"fn": "default", "args": ["mailto:,,"]}
+{"fn": "default", "args": ["mailto:a@b.com?x?y"]}
+{"fn": "default", "args": ["mailto:Foo <a@b.com>"]}
+{"fn": "default", "args": ["http://a@b.com"]}
+{"fn": "default", "args": ["mailto:a@b.com?cc="]}
+{"fn": "default", "args": ["mailto:Foo <a@b.com>", {"allow_display_name": true}]}
+{"fn": "default", "args": ["mailto:a@b.com", null]}
+{"fn": "default", "args": ["mailto:", null]}

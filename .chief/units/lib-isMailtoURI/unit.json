@@ -1,0 +1,193 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isMailtoURI.js"
+  ],
+  "target": "dest/lib_ismailtouri/lib_ismailtouri.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "mailto:ab@c.om?&=,subjectbodycc ",
+                "max": 28
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "allow_display_name": "bool",
+                "require_display_name": "bool",
+                "allow_utf8_local_part": "bool",
+                "require_tld": "bool",
+                "ignore_max_length": "bool",
+                "allow_underscores": "bool",
+                "allow_ip_domain": "bool",
+                "domain_specific_validation": "bool",
+                "blacklisted_chars": {
+                  "str": {
+                    "chars": "a.-_+",
+                    "max": 3
+                  }
+                },
+                "host_blacklist": {
+                  "oneof": [
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "gmailco.xy",
+                          "max": 9
+                        }
+                      },
+                      "max": 3
+                    },
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "ab.",
+                          "max": 3
+                        }
+                      },
+                      "max": 1
+                    },
+                    {
+                      "const": []
+                    }
+                  ]
+                },
+                "host_whitelist": {
+                  "oneof": [
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "gmailco.xy",
+                          "max": 9
+                        }
+                      },
+                      "max": 3
+                    },
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "ab.",
+                          "max": 3
+                        }
+                      },
+                      "max": 1
+                    },
+                    {
+                      "const": []
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "allow_display_name": "bool",
+                "allow_utf8_local_part": "bool"
+              }
+            },
+            {
+              "record": {
+                "allow_ip_domain": "bool",
+                "require_tld": "bool",
+                "domain_specific_validation": "bool"
+              }
+            },
+            {
+              "record": {
+                "host_blacklist": {
+                  "oneof": [
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "gmailco.xy",
+                          "max": 9
+                        }
+                      },
+                      "max": 3
+                    },
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "ab.",
+                          "max": 3
+                        }
+                      },
+                      "max": 1
+                    },
+                    {
+                      "const": []
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "host_whitelist": {
+                  "oneof": [
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "gmailco.xy",
+                          "max": 9
+                        }
+                      },
+                      "max": 3
+                    },
+                    {
+                      "list": {
+                        "str": {
+                          "chars": "ab.",
+                          "max": 3
+                        }
+                      },
+                      "max": 1
+                    },
+                    {
+                      "const": []
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
