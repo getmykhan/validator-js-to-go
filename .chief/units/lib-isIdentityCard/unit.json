@@ -1,0 +1,80 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isIdentityCard.js"
+  ],
+  "target": "dest/lib_isidentitycard/lib_isidentitycard.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789XYZABCV-+ ()[]\u00e9",
+                "max": 18
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "enum": [
+                "PL",
+                "ES",
+                "FI",
+                "IN",
+                "IR",
+                "IT",
+                "NO",
+                "TH",
+                "LK",
+                "he-IL",
+                "ar-LY",
+                "ar-TN",
+                "zh-CN",
+                "zh-HK",
+                "zh-TW",
+                "PK",
+                "any",
+                "XX",
+                ""
+              ]
+            },
+            "null",
+            {
+              "int": [
+                0,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
