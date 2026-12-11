@@ -1247,3 +1247,15 @@
 {"fn": "default", "args": ["0101597121", "dk-DK"]}
 {"fn": "default", "args": ["0101598004", "dk-DK"]}
 {"fn": "default", "args": ["0101598128", "dk-DK"]}
+{"fn": "default", "args": ["AAAAA1111A", "en-IN"]}
+{"fn": "default", "args": ["BBBBB1111B", "en-IN"]}
+{"fn": "default", "args": ["FFFFF0001F", "en-IN"]}
+{"fn": "default", "args": ["ZZZFZ9999Z", "en-IN"]}
+{"fn": "default", "args": ["DDDDD1111D", "en-IN"]}
+{"fn": "default", "args": ["1234567890", "en-IN"]}
+{"fn": "default", "args": ["ABCDE1234F", "en-IN"]}
+{"fn": "default", "args": ["AAAAA0000A", "en-IN"]}
+{"fn": "default", "args": ["aaaaa1111a", "en-IN"]}
+{"fn": "default", "args": ["AAAAA00001A", "en-IN"]}
+{"fn": "default", "args": ["AAAAA1110A", "en-IN"]}
+{"fn": "default", "args": ["AAAAA1111A\n", "en-IN"]}

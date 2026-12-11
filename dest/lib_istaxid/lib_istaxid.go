@@ -968,7 +968,14 @@ func mtMtFormat(s string) bool {
 
 const itL = `[L-NP-Vl-np-v0-9]`
 
-var taxIdFormat = map[string]func(string) bool{
+var enInPattern = regexp.MustCompile(`^[A-Z]{3}[ABCFGHLJPT][A-Z][0-9]{4}[A-Z]$`)
+
+// enInFormat is /^[A-Z]{3}[ABCFGHLJPT][A-Z](?!0000)[0-9]{4}[A-Z]$/; Go has no lookahead.
+func enInFormat(s string) bool {
+	return enInPattern.MatchString(s) && s[5:9] != "0000"
+}
+
+var taxIdFormat =map[string]func(string) bool{
 	"bg-BG": re(`^[0-9]{10}$`),
 	"cs-CZ": re(`^[0-9]{6}/{0,1}[0-9]{3,4}$`),
 	"de-AT": re(`^[0-9]{9}$`),
@@ -979,6 +986,7 @@ var taxIdFormat = map[string]func(string) bool{
 	"en-CA": re(`^[0-9]{9}$`),
 	"en-GB": enGbFormat,
 	"en-IE": re(`^[0-9]{7}[A-Wa-w][A-IWa-iw]{0,1}$`),
+	"en-IN": enInFormat,
 	"en-US": re(`^[0-9]{2}[- ]{0,1}[0-9]{7}$`),
 	"es-AR": re(`(20|23|24|27|30|33|34)[0-9]{8}[0-9]`),
 	"es-ES": re(`^([0-9]{0,8}|[XYZKLMxyzklm][0-9]{7})[A-HJ-NP-TV-Za-hj-np-tv-z]$`),

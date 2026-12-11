@@ -5,7 +5,7 @@
   ],
   "target": "dest/lib_istaxid/lib_istaxid.go",
   "api": {
-    "default": {"args": [{"oneof": [{"str": {"chars": "0123456789-/ ", "min": 8, "max": 14}}, {"str": {"chars": "0123456789", "min": 9, "max": 13}}, {"str": {"chars": "0123456789ABCDEFGHJKLMNPRSTVWXYZ+-", "min": 8, "max": 16}}, "null", {"int": [0, 3]}, {"list": {"int": [0, 3]}, "max": 3}]}, {"optional": {"enum": ["en-US", "bg-BG", "cs-CZ", "de-AT", "de-DE", "dk-DK", "el-CY", "el-GR", "en-CA", "en-GB", "en-IE", "es-AR", "es-ES", "et-EE", "fi-FI", "fr-BE", "fr-FR", "fr-LU", "hr-HR", "hu-HU", "it-IT", "lv-LV", "mt-MT", "nl-NL", "pl-PL", "pt-BR", "pt-PT", "ro-RO", "sk-SK", "sl-SI", "sv-SE", "uk-UA", "lb-LU", "lt-LT", "nl-BE", "fr-CA", "is-NOT"]}}], "count": 1500}
+    "default": {"args": [{"oneof": [{"str": {"chars": "0123456789-/ ", "min": 8, "max": 14}}, {"str": {"chars": "0123456789", "min": 9, "max": 13}}, {"str": {"chars": "0123456789ABCDEFGHJKLMNPRSTVWXYZ+-", "min": 8, "max": 16}}, {"str": {"chars": "ABCFGHLJPTZ0", "min": 10, "max": 10}}, "null", {"int": [0, 3]}, {"list": {"int": [0, 3]}, "max": 3}]}, {"optional": {"enum": ["en-US", "bg-BG", "cs-CZ", "de-AT", "de-DE", "dk-DK", "el-CY", "el-GR", "en-CA", "en-GB", "en-IE", "en-IN", "es-AR", "es-ES", "et-EE", "fi-FI", "fr-BE", "fr-FR", "fr-LU", "hr-HR", "hu-HU", "it-IT", "lv-LV", "mt-MT", "nl-NL", "pl-PL", "pt-BR", "pt-PT", "ro-RO", "sk-SK", "sl-SI", "sv-SE", "uk-UA", "lb-LU", "lt-LT", "nl-BE", "fr-CA", "is-NOT"]}}], "count": 1500}
   },
   "world": {},
   "notes": [
