@@ -1,0 +1,40 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/unescape.js"
+  ],
+  "target": "dest/lib_unescape/lib_unescape.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "&;#xamplqtgu0-9275CF",
+                "max": 14
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
