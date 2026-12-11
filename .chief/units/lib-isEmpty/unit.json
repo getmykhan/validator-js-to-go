@@ -1,0 +1,68 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isEmpty.js"
+  ],
+  "target": "dest/lib_isempty/lib_isempty.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": " \t\u00a0a",
+                "max": 3
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "ignore_whitespace": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            {
+              "list": {
+                "int": [
+                  0,
+                  1
+                ]
+              },
+              "max": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

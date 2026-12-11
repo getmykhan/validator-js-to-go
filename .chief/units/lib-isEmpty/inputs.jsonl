@@ -1,0 +1,18 @@
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": [" "]}
+{"fn": "default", "args": ["foo"]}
+{"fn": "default", "args": ["3"]}
+{"fn": "default", "args": ["", {"ignore_whitespace": false}]}
+{"fn": "default", "args": [" ", {"ignore_whitespace": false}]}
+{"fn": "default", "args": ["foo", {"ignore_whitespace": false}]}
+{"fn": "default", "args": ["3", {"ignore_whitespace": false}]}
+{"fn": "default", "args": ["", {"ignore_whitespace": true}]}
+{"fn": "default", "args": [" ", {"ignore_whitespace": true}]}
+{"fn": "default", "args": ["foo", {"ignore_whitespace": true}]}
+{"fn": "default", "args": ["3", {"ignore_whitespace": true}]}
+{"fn": "default", "args": [null]}
+{"fn": "default", "args": [[]]}
+{"fn": "default", "args": [{"$float": "NaN"}]}
+{"fn": "default", "args": ["  "]}
+{"fn": "default", "args": ["  ", {"ignore_whitespace": true}]}
+{"fn": "default", "args": ["﻿", {"ignore_whitespace": true}]}
