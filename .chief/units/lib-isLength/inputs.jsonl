@@ -1,0 +1,73 @@
+{"fn": "default", "args": ["abc", 2]}
+{"fn": "default", "args": ["de", 2]}
+{"fn": "default", "args": ["abcd", 2]}
+{"fn": "default", "args": ["", 2]}
+{"fn": "default", "args": ["a", 2]}
+{"fn": "default", "args": ["abc", 2, 3]}
+{"fn": "default", "args": ["de", 2, 3]}
+{"fn": "default", "args": ["", 2, 3]}
+{"fn": "default", "args": ["a", 2, 3]}
+{"fn": "default", "args": ["abcd", 2, 3]}
+{"fn": "default", "args": ["干𩸽", 2, 3]}
+{"fn": "default", "args": ["𠮷野家", 2, 3]}
+{"fn": "default", "args": ["𠀋", 2, 3]}
+{"fn": "default", "args": ["千竈通り", 2, 3]}
+{"fn": "default", "args": ["", 0, 0]}
+{"fn": "default", "args": ["a", 0, 0]}
+{"fn": "default", "args": ["ab", 0, 0]}
+{"fn": "default", "args": ["abc", {"min": 2}]}
+{"fn": "default", "args": ["de", {"min": 2}]}
+{"fn": "default", "args": ["abcd", {"min": 2}]}
+{"fn": "default", "args": ["", {"min": 2}]}
+{"fn": "default", "args": ["a", {"min": 2}]}
+{"fn": "default", "args": ["abc", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["de", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["a", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["abcd", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["干𩸽", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["𠮷野家", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["𠀋", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["千竈通り", {"min": 2, "max": 3}]}
+{"fn": "default", "args": ["abc", {"max": 3}]}
+{"fn": "default", "args": ["de", {"max": 3}]}
+{"fn": "default", "args": ["a", {"max": 3}]}
+{"fn": "default", "args": ["", {"max": 3}]}
+{"fn": "default", "args": ["abcd", {"max": 3}]}
+{"fn": "default", "args": ["abcd", {"max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["vfd", {"max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["ff", {"max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["", {"max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["k", {"max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["abcdefgh", {"max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["hfjdksks", {"max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["bsa", {"min": 2, "max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["vfvd", {"min": 2, "max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["ff", {"min": 2, "max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["", {"min": 2, "max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": [" ", {"min": 2, "max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": ["hfskdunvc", {"min": 2, "max": 6, "discreteLengths": 5}]}
+{"fn": "default", "args": [" ", {"min": 1, "discreteLengths": 2}]}
+{"fn": "default", "args": ["hello", {"min": 1, "discreteLengths": 2}]}
+{"fn": "default", "args": ["bsa", {"min": 1, "discreteLengths": 2}]}
+{"fn": "default", "args": ["", {"min": 1, "discreteLengths": 2}]}
+{"fn": "default", "args": ["", {"max": 0}]}
+{"fn": "default", "args": ["a", {"max": 0}]}
+{"fn": "default", "args": ["ab", {"max": 0}]}
+{"fn": "default", "args": ["helloguy", {"min": 5, "max": 10, "discreteLengths": [2, 6, 8, 9]}]}
+{"fn": "default", "args": ["shopping", {"min": 5, "max": 10, "discreteLengths": [2, 6, 8, 9]}]}
+{"fn": "default", "args": ["validator", {"min": 5, "max": 10, "discreteLengths": [2, 6, 8, 9]}]}
+{"fn": "default", "args": ["length", {"min": 5, "max": 10, "discreteLengths": [2, 6, 8, 9]}]}
+{"fn": "default", "args": ["abcde", {"min": 5, "max": 10, "discreteLengths": [2, 6, 8, 9]}]}
+{"fn": "default", "args": ["abcdefg", {"min": 5, "max": 10, "discreteLengths": [2, 6, 8, 9]}]}
+{"fn": "default", "args": ["a", {"discreteLengths": "9"}]}
+{"fn": "default", "args": ["abcd", {"discreteLengths": "9"}]}
+{"fn": "default", "args": ["abcdefghijkl", {"discreteLengths": "9"}]}
+{"fn": "default", "args": ["a"]}
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": ["asds"]}
+{"fn": "default", "args": ["👩🦰👩👩👦👦🏳️🌈", {"max": 8}]}
+{"fn": "default", "args": ["⏩︎⏩︎⏪︎⏪︎⏭︎⏭︎⏮︎⏮︎", {"max": 8}]}
+{"fn": "default", "args": ["abc", 1, 3]}
+{"fn": "default", "args": ["abc"]}
+{"fn": "default", "args": ["a️😀", {"min": 1}]}
