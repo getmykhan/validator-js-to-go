@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "canonical": "go",
+  "sources": ["src"],
+  "exempt": {},
+  "people": {},
+  "languages": {
+    "go": {"cwd": "dest"},
+    "javascript": {"driver": "node --import {root}/.chief/tools/resolve.mjs {chief}/drivers/node_driver.mjs {file}"}
+  }
+}

@@ -1,0 +1,3468 @@
+{
+  "version": 1,
+  "canonical": "go",
+  "sources": [
+    "src"
+  ],
+  "generated": "2026-12-11T01:19:37Z",
+  "units": [
+    {
+      "name": "lib-alpha",
+      "kind": "module",
+      "files": [
+        "src/lib/alpha.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_alpha/lib_alpha.go"
+    },
+    {
+      "name": "lib-util-algorithms",
+      "kind": "module",
+      "files": [
+        "src/lib/util/algorithms.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_util_algorithms/lib_util_algorithms.go"
+    },
+    {
+      "name": "lib-util-assertString",
+      "kind": "module",
+      "files": [
+        "src/lib/util/assertString.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_util_assertstring/lib_util_assertstring.go"
+    },
+    {
+      "name": "lib-blacklist",
+      "kind": "module",
+      "files": [
+        "src/lib/blacklist.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/blacklist.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_blacklist/lib_blacklist.go"
+    },
+    {
+      "name": "lib-equals",
+      "kind": "module",
+      "files": [
+        "src/lib/equals.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/equals.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_equals/lib_equals.go"
+    },
+    {
+      "name": "lib-escape",
+      "kind": "module",
+      "files": [
+        "src/lib/escape.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/escape.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_escape/lib_escape.go"
+    },
+    {
+      "name": "lib-isAbaRouting",
+      "kind": "module",
+      "files": [
+        "src/lib/isAbaRouting.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isAbaRouting.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isabarouting/lib_isabarouting.go"
+    },
+    {
+      "name": "lib-isAlpha",
+      "kind": "module",
+      "files": [
+        "src/lib/isAlpha.js"
+      ],
+      "deps": [
+        "lib-alpha",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-alpha",
+          "via": "import",
+          "evidence": "src/lib/isAlpha.js:2 import { alpha } from './alpha';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isAlpha.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isalpha/lib_isalpha.go"
+    },
+    {
+      "name": "lib-isAlphanumeric",
+      "kind": "module",
+      "files": [
+        "src/lib/isAlphanumeric.js"
+      ],
+      "deps": [
+        "lib-alpha",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-alpha",
+          "via": "import",
+          "evidence": "src/lib/isAlphanumeric.js:2 import { alphanumeric } from './alpha';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isAlphanumeric.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isalphanumeric/lib_isalphanumeric.go"
+    },
+    {
+      "name": "lib-isAscii",
+      "kind": "module",
+      "files": [
+        "src/lib/isAscii.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isAscii.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isascii/lib_isascii.go"
+    },
+    {
+      "name": "lib-isBase58",
+      "kind": "module",
+      "files": [
+        "src/lib/isBase58.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isBase58.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isbase58/lib_isbase58.go"
+    },
+    {
+      "name": "lib-isBtcAddress",
+      "kind": "module",
+      "files": [
+        "src/lib/isBtcAddress.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isBtcAddress.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isbtcaddress/lib_isbtcaddress.go"
+    },
+    {
+      "name": "lib-isByteLength",
+      "kind": "module",
+      "files": [
+        "src/lib/isByteLength.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isByteLength.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isbytelength/lib_isbytelength.go"
+    },
+    {
+      "name": "lib-isDataURI",
+      "kind": "module",
+      "files": [
+        "src/lib/isDataURI.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isDataURI.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isdatauri/lib_isdatauri.go"
+    },
+    {
+      "name": "lib-isEAN",
+      "kind": "module",
+      "files": [
+        "src/lib/isEAN.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isEAN.js:15 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isean/lib_isean.go"
+    },
+    {
+      "name": "lib-isEthereumAddress",
+      "kind": "module",
+      "files": [
+        "src/lib/isEthereumAddress.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isEthereumAddress.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isethereumaddress/lib_isethereumaddress.go"
+    },
+    {
+      "name": "lib-isFullWidth",
+      "kind": "module",
+      "files": [
+        "src/lib/isFullWidth.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isFullWidth.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isfullwidth/lib_isfullwidth.go"
+    },
+    {
+      "name": "lib-isHSL",
+      "kind": "module",
+      "files": [
+        "src/lib/isHSL.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isHSL.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ishsl/lib_ishsl.go"
+    },
+    {
+      "name": "lib-isHalfWidth",
+      "kind": "module",
+      "files": [
+        "src/lib/isHalfWidth.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isHalfWidth.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ishalfwidth/lib_ishalfwidth.go"
+    },
+    {
+      "name": "lib-isHash",
+      "kind": "module",
+      "files": [
+        "src/lib/isHash.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isHash.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ishash/lib_ishash.go"
+    },
+    {
+      "name": "lib-isHexColor",
+      "kind": "module",
+      "files": [
+        "src/lib/isHexColor.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isHexColor.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ishexcolor/lib_ishexcolor.go"
+    },
+    {
+      "name": "lib-isHexadecimal",
+      "kind": "module",
+      "files": [
+        "src/lib/isHexadecimal.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isHexadecimal.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ishexadecimal/lib_ishexadecimal.go"
+    },
+    {
+      "name": "lib-isIMEI",
+      "kind": "module",
+      "files": [
+        "src/lib/isIMEI.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isIMEI.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isimei/lib_isimei.go"
+    },
+    {
+      "name": "lib-isIP",
+      "kind": "module",
+      "files": [
+        "src/lib/isIP.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isIP.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isip/lib_isip.go"
+    },
+    {
+      "name": "lib-isIPRange",
+      "kind": "module",
+      "files": [
+        "src/lib/isIPRange.js"
+      ],
+      "deps": [
+        "lib-isIP",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-isIP",
+          "via": "import",
+          "evidence": "src/lib/isIPRange.js:2 import isIP from './isIP';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isIPRange.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isiprange/lib_isiprange.go"
+    },
+    {
+      "name": "lib-isISBN",
+      "kind": "module",
+      "files": [
+        "src/lib/isISBN.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISBN.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isisbn/lib_isisbn.go"
+    },
+    {
+      "name": "lib-isISIN",
+      "kind": "module",
+      "files": [
+        "src/lib/isISIN.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISIN.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isisin/lib_isisin.go"
+    },
+    {
+      "name": "lib-isISO15924",
+      "kind": "module",
+      "files": [
+        "src/lib/isISO15924.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISO15924.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isiso15924/lib_isiso15924.go"
+    },
+    {
+      "name": "lib-isISO31661Alpha2",
+      "kind": "module",
+      "files": [
+        "src/lib/isISO31661Alpha2.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISO31661Alpha2.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isiso31661alpha2/lib_isiso31661alpha2.go"
+    },
+    {
+      "name": "lib-isBIC",
+      "kind": "module",
+      "files": [
+        "src/lib/isBIC.js"
+      ],
+      "deps": [
+        "lib-isISO31661Alpha2",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-isISO31661Alpha2",
+          "via": "import",
+          "evidence": "src/lib/isBIC.js:2 import { CountryCodes } from './isISO31661Alpha2';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isBIC.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isbic/lib_isbic.go"
+    },
+    {
+      "name": "lib-isISO31661Alpha3",
+      "kind": "module",
+      "files": [
+        "src/lib/isISO31661Alpha3.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISO31661Alpha3.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isiso31661alpha3/lib_isiso31661alpha3.go"
+    },
+    {
+      "name": "lib-isISO31661Numeric",
+      "kind": "module",
+      "files": [
+        "src/lib/isISO31661Numeric.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISO31661Numeric.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isiso31661numeric/lib_isiso31661numeric.go"
+    },
+    {
+      "name": "lib-isISO4217",
+      "kind": "module",
+      "files": [
+        "src/lib/isISO4217.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISO4217.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isiso4217/lib_isiso4217.go"
+    },
+    {
+      "name": "lib-isISO6346",
+      "kind": "module",
+      "files": [
+        "src/lib/isISO6346.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISO6346.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isiso6346/lib_isiso6346.go"
+    },
+    {
+      "name": "lib-isISO6391",
+      "kind": "module",
+      "files": [
+        "src/lib/isISO6391.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISO6391.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isiso6391/lib_isiso6391.go"
+    },
+    {
+      "name": "lib-isISO8601",
+      "kind": "module",
+      "files": [
+        "src/lib/isISO8601.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISO8601.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isiso8601/lib_isiso8601.go"
+    },
+    {
+      "name": "lib-isISRC",
+      "kind": "module",
+      "files": [
+        "src/lib/isISRC.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISRC.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isisrc/lib_isisrc.go"
+    },
+    {
+      "name": "lib-isISSN",
+      "kind": "module",
+      "files": [
+        "src/lib/isISSN.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isISSN.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isissn/lib_isissn.go"
+    },
+    {
+      "name": "lib-isLength",
+      "kind": "module",
+      "files": [
+        "src/lib/isLength.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isLength.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_islength/lib_islength.go"
+    },
+    {
+      "name": "lib-isLicensePlate",
+      "kind": "module",
+      "files": [
+        "src/lib/isLicensePlate.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isLicensePlate.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_islicenseplate/lib_islicenseplate.go"
+    },
+    {
+      "name": "lib-isLocale",
+      "kind": "module",
+      "files": [
+        "src/lib/isLocale.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isLocale.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_islocale/lib_islocale.go"
+    },
+    {
+      "name": "lib-isLowercase",
+      "kind": "module",
+      "files": [
+        "src/lib/isLowercase.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isLowercase.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_islowercase/lib_islowercase.go"
+    },
+    {
+      "name": "lib-isLuhnNumber",
+      "kind": "module",
+      "files": [
+        "src/lib/isLuhnNumber.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isLuhnNumber.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isluhnnumber/lib_isluhnnumber.go"
+    },
+    {
+      "name": "lib-isCreditCard",
+      "kind": "module",
+      "files": [
+        "src/lib/isCreditCard.js"
+      ],
+      "deps": [
+        "lib-isLuhnNumber",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-isLuhnNumber",
+          "via": "import",
+          "evidence": "src/lib/isCreditCard.js:2 import isLuhnValid from './isLuhnNumber';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isCreditCard.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_iscreditcard/lib_iscreditcard.go"
+    },
+    {
+      "name": "lib-isMACAddress",
+      "kind": "module",
+      "files": [
+        "src/lib/isMACAddress.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isMACAddress.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ismacaddress/lib_ismacaddress.go"
+    },
+    {
+      "name": "lib-isMD5",
+      "kind": "module",
+      "files": [
+        "src/lib/isMD5.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isMD5.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ismd5/lib_ismd5.go"
+    },
+    {
+      "name": "lib-isMagnetURI",
+      "kind": "module",
+      "files": [
+        "src/lib/isMagnetURI.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isMagnetURI.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ismagneturi/lib_ismagneturi.go"
+    },
+    {
+      "name": "lib-isMimeType",
+      "kind": "module",
+      "files": [
+        "src/lib/isMimeType.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isMimeType.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ismimetype/lib_ismimetype.go"
+    },
+    {
+      "name": "lib-isMobilePhone",
+      "kind": "module",
+      "files": [
+        "src/lib/isMobilePhone.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isMobilePhone.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ismobilephone/lib_ismobilephone.go"
+    },
+    {
+      "name": "lib-isMongoId",
+      "kind": "module",
+      "files": [
+        "src/lib/isMongoId.js"
+      ],
+      "deps": [
+        "lib-isHexadecimal",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-isHexadecimal",
+          "via": "import",
+          "evidence": "src/lib/isMongoId.js:3 import isHexadecimal from './isHexadecimal';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isMongoId.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ismongoid/lib_ismongoid.go"
+    },
+    {
+      "name": "lib-isMultibyte",
+      "kind": "module",
+      "files": [
+        "src/lib/isMultibyte.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isMultibyte.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ismultibyte/lib_ismultibyte.go"
+    },
+    {
+      "name": "lib-isNumeric",
+      "kind": "module",
+      "files": [
+        "src/lib/isNumeric.js"
+      ],
+      "deps": [
+        "lib-alpha",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-alpha",
+          "via": "import",
+          "evidence": "src/lib/isNumeric.js:2 import { decimal } from './alpha';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isNumeric.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isnumeric/lib_isnumeric.go"
+    },
+    {
+      "name": "lib-isOctal",
+      "kind": "module",
+      "files": [
+        "src/lib/isOctal.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isOctal.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isoctal/lib_isoctal.go"
+    },
+    {
+      "name": "lib-isPassportNumber",
+      "kind": "module",
+      "files": [
+        "src/lib/isPassportNumber.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isPassportNumber.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ispassportnumber/lib_ispassportnumber.go"
+    },
+    {
+      "name": "lib-isPostalCode",
+      "kind": "module",
+      "files": [
+        "src/lib/isPostalCode.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isPostalCode.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ispostalcode/lib_ispostalcode.go"
+    },
+    {
+      "name": "lib-isRFC3339",
+      "kind": "module",
+      "files": [
+        "src/lib/isRFC3339.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isRFC3339.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isrfc3339/lib_isrfc3339.go"
+    },
+    {
+      "name": "lib-isRgbColor",
+      "kind": "module",
+      "files": [
+        "src/lib/isRgbColor.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isRgbColor.js:2 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isrgbcolor/lib_isrgbcolor.go"
+    },
+    {
+      "name": "lib-isSlug",
+      "kind": "module",
+      "files": [
+        "src/lib/isSlug.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isSlug.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isslug/lib_isslug.go"
+    },
+    {
+      "name": "lib-isSurrogatePair",
+      "kind": "module",
+      "files": [
+        "src/lib/isSurrogatePair.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isSurrogatePair.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_issurrogatepair/lib_issurrogatepair.go"
+    },
+    {
+      "name": "lib-isULID",
+      "kind": "module",
+      "files": [
+        "src/lib/isULID.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isULID.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isulid/lib_isulid.go"
+    },
+    {
+      "name": "lib-isUUID",
+      "kind": "module",
+      "files": [
+        "src/lib/isUUID.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isUUID.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isuuid/lib_isuuid.go"
+    },
+    {
+      "name": "lib-isUppercase",
+      "kind": "module",
+      "files": [
+        "src/lib/isUppercase.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isUppercase.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isuppercase/lib_isuppercase.go"
+    },
+    {
+      "name": "lib-isVAT",
+      "kind": "module",
+      "files": [
+        "src/lib/isVAT.js"
+      ],
+      "deps": [
+        "lib-util-algorithms",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-algorithms",
+          "via": "import",
+          "evidence": "src/lib/isVAT.js:2 import * as algorithms from './util/algorithms';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isVAT.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isvat/lib_isvat.go"
+    },
+    {
+      "name": "lib-isVariableWidth",
+      "kind": "module",
+      "files": [
+        "src/lib/isVariableWidth.js"
+      ],
+      "deps": [
+        "lib-isFullWidth",
+        "lib-isHalfWidth",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-isFullWidth",
+          "via": "import",
+          "evidence": "src/lib/isVariableWidth.js:3 import { fullWidth } from './isFullWidth';"
+        },
+        {
+          "to": "lib-isHalfWidth",
+          "via": "import",
+          "evidence": "src/lib/isVariableWidth.js:4 import { halfWidth } from './isHalfWidth';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isVariableWidth.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isvariablewidth/lib_isvariablewidth.go"
+    },
+    {
+      "name": "lib-isWhitelisted",
+      "kind": "module",
+      "files": [
+        "src/lib/isWhitelisted.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isWhitelisted.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_iswhitelisted/lib_iswhitelisted.go"
+    },
+    {
+      "name": "lib-ltrim",
+      "kind": "module",
+      "files": [
+        "src/lib/ltrim.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/ltrim.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ltrim/lib_ltrim.go"
+    },
+    {
+      "name": "lib-matches",
+      "kind": "module",
+      "files": [
+        "src/lib/matches.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/matches.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_matches/lib_matches.go"
+    },
+    {
+      "name": "lib-rtrim",
+      "kind": "module",
+      "files": [
+        "src/lib/rtrim.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/rtrim.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_rtrim/lib_rtrim.go"
+    },
+    {
+      "name": "lib-stripLow",
+      "kind": "module",
+      "files": [
+        "src/lib/stripLow.js"
+      ],
+      "deps": [
+        "lib-blacklist",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-blacklist",
+          "via": "import",
+          "evidence": "src/lib/stripLow.js:3 import blacklist from './blacklist';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/stripLow.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_striplow/lib_striplow.go"
+    },
+    {
+      "name": "lib-toBoolean",
+      "kind": "module",
+      "files": [
+        "src/lib/toBoolean.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/toBoolean.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_toboolean/lib_toboolean.go"
+    },
+    {
+      "name": "lib-toDate",
+      "kind": "module",
+      "files": [
+        "src/lib/toDate.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/toDate.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_todate/lib_todate.go"
+    },
+    {
+      "name": "lib-isAfter",
+      "kind": "module",
+      "files": [
+        "src/lib/isAfter.js"
+      ],
+      "deps": [
+        "lib-toDate"
+      ],
+      "edges": [
+        {
+          "to": "lib-toDate",
+          "via": "import",
+          "evidence": "src/lib/isAfter.js:1 import toDate from './toDate';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isafter/lib_isafter.go"
+    },
+    {
+      "name": "lib-isBefore",
+      "kind": "module",
+      "files": [
+        "src/lib/isBefore.js"
+      ],
+      "deps": [
+        "lib-toDate"
+      ],
+      "edges": [
+        {
+          "to": "lib-toDate",
+          "via": "import",
+          "evidence": "src/lib/isBefore.js:1 import toDate from './toDate';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isbefore/lib_isbefore.go"
+    },
+    {
+      "name": "lib-toInt",
+      "kind": "module",
+      "files": [
+        "src/lib/toInt.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/toInt.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_toint/lib_toint.go"
+    },
+    {
+      "name": "lib-trim",
+      "kind": "module",
+      "files": [
+        "src/lib/trim.js"
+      ],
+      "deps": [
+        "lib-ltrim",
+        "lib-rtrim"
+      ],
+      "edges": [
+        {
+          "to": "lib-ltrim",
+          "via": "import",
+          "evidence": "src/lib/trim.js:2 import ltrim from './ltrim';"
+        },
+        {
+          "to": "lib-rtrim",
+          "via": "import",
+          "evidence": "src/lib/trim.js:1 import rtrim from './rtrim';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_trim/lib_trim.go"
+    },
+    {
+      "name": "lib-unescape",
+      "kind": "module",
+      "files": [
+        "src/lib/unescape.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/unescape.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_unescape/lib_unescape.go"
+    },
+    {
+      "name": "lib-util-checkHost",
+      "kind": "module",
+      "files": [
+        "src/lib/util/checkHost.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_util_checkhost/lib_util_checkhost.go"
+    },
+    {
+      "name": "lib-util-includesArray",
+      "kind": "module",
+      "files": [
+        "src/lib/util/includesArray.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_util_includesarray/lib_util_includesarray.go"
+    },
+    {
+      "name": "lib-isBoolean",
+      "kind": "module",
+      "files": [
+        "src/lib/isBoolean.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-includesArray"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isBoolean.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-includesArray",
+          "via": "import",
+          "evidence": "src/lib/isBoolean.js:2 import includes from './util/includesArray';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isboolean/lib_isboolean.go"
+    },
+    {
+      "name": "lib-isIBAN",
+      "kind": "module",
+      "files": [
+        "src/lib/isIBAN.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-includesArray"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isIBAN.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-includesArray",
+          "via": "import",
+          "evidence": "src/lib/isIBAN.js:2 import includes from './util/includesArray';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isiban/lib_isiban.go"
+    },
+    {
+      "name": "lib-util-includesString",
+      "kind": "module",
+      "files": [
+        "src/lib/util/includesString.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_util_includesstring/lib_util_includesstring.go"
+    },
+    {
+      "name": "lib-util-merge",
+      "kind": "module",
+      "files": [
+        "src/lib/util/merge.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_util_merge/lib_util_merge.go"
+    },
+    {
+      "name": "lib-isBase32",
+      "kind": "module",
+      "files": [
+        "src/lib/isBase32.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isBase32.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isBase32.js:2 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isbase32/lib_isbase32.go"
+    },
+    {
+      "name": "lib-isBase64",
+      "kind": "module",
+      "files": [
+        "src/lib/isBase64.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isBase64.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isBase64.js:2 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isbase64/lib_isbase64.go"
+    },
+    {
+      "name": "lib-isCurrency",
+      "kind": "module",
+      "files": [
+        "src/lib/isCurrency.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isCurrency.js:2 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isCurrency.js:1 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_iscurrency/lib_iscurrency.go"
+    },
+    {
+      "name": "lib-isDate",
+      "kind": "module",
+      "files": [
+        "src/lib/isDate.js"
+      ],
+      "deps": [
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isDate.js:1 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [
+        "nondeterministic: clock; pass it in as an argument"
+      ],
+      "target": "dest/lib_isdate/lib_isdate.go"
+    },
+    {
+      "name": "lib-isDecimal",
+      "kind": "module",
+      "files": [
+        "src/lib/isDecimal.js"
+      ],
+      "deps": [
+        "lib-alpha",
+        "lib-util-assertString",
+        "lib-util-includesArray",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-alpha",
+          "via": "import",
+          "evidence": "src/lib/isDecimal.js:4 import { decimal } from './alpha';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isDecimal.js:2 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-includesArray",
+          "via": "import",
+          "evidence": "src/lib/isDecimal.js:3 import includes from './util/includesArray';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isDecimal.js:1 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isdecimal/lib_isdecimal.go"
+    },
+    {
+      "name": "lib-isEmpty",
+      "kind": "module",
+      "files": [
+        "src/lib/isEmpty.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isEmpty.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isEmpty.js:2 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isempty/lib_isempty.go"
+    },
+    {
+      "name": "lib-isFQDN",
+      "kind": "module",
+      "files": [
+        "src/lib/isFQDN.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isFQDN.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isFQDN.js:2 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isfqdn/lib_isfqdn.go"
+    },
+    {
+      "name": "lib-isEmail",
+      "kind": "module",
+      "files": [
+        "src/lib/isEmail.js"
+      ],
+      "deps": [
+        "lib-isByteLength",
+        "lib-isFQDN",
+        "lib-isIP",
+        "lib-util-assertString",
+        "lib-util-checkHost",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-isByteLength",
+          "via": "import",
+          "evidence": "src/lib/isEmail.js:4 import isByteLength from './isByteLength';"
+        },
+        {
+          "to": "lib-isFQDN",
+          "via": "import",
+          "evidence": "src/lib/isEmail.js:5 import isFQDN from './isFQDN';"
+        },
+        {
+          "to": "lib-isIP",
+          "via": "import",
+          "evidence": "src/lib/isEmail.js:6 import isIP from './isIP';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isEmail.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-checkHost",
+          "via": "import",
+          "evidence": "src/lib/isEmail.js:2 import checkHost from './util/checkHost';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isEmail.js:7 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isemail/lib_isemail.go"
+    },
+    {
+      "name": "lib-isJSON",
+      "kind": "module",
+      "files": [
+        "src/lib/isJSON.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-includesArray",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isJSON.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-includesArray",
+          "via": "import",
+          "evidence": "src/lib/isJSON.js:2 import includes from './util/includesArray';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isJSON.js:3 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isjson/lib_isjson.go"
+    },
+    {
+      "name": "lib-isJWT",
+      "kind": "module",
+      "files": [
+        "src/lib/isJWT.js"
+      ],
+      "deps": [
+        "lib-isBase64",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-isBase64",
+          "via": "import",
+          "evidence": "src/lib/isJWT.js:2 import isBase64 from './isBase64';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isJWT.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isjwt/lib_isjwt.go"
+    },
+    {
+      "name": "lib-isLatLong",
+      "kind": "module",
+      "files": [
+        "src/lib/isLatLong.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-includesString",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isLatLong.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-includesString",
+          "via": "import",
+          "evidence": "src/lib/isLatLong.js:3 import includes from './util/includesString';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isLatLong.js:2 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_islatlong/lib_islatlong.go"
+    },
+    {
+      "name": "lib-isMailtoURI",
+      "kind": "module",
+      "files": [
+        "src/lib/isMailtoURI.js"
+      ],
+      "deps": [
+        "lib-isEmail",
+        "lib-trim",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-isEmail",
+          "via": "import",
+          "evidence": "src/lib/isMailtoURI.js:2 import isEmail from './isEmail';"
+        },
+        {
+          "to": "lib-trim",
+          "via": "import",
+          "evidence": "src/lib/isMailtoURI.js:1 import trim from './trim';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isMailtoURI.js:3 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_ismailtouri/lib_ismailtouri.go"
+    },
+    {
+      "name": "lib-isStrongPassword",
+      "kind": "module",
+      "files": [
+        "src/lib/isStrongPassword.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isStrongPassword.js:2 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isStrongPassword.js:1 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isstrongpassword/lib_isstrongpassword.go"
+    },
+    {
+      "name": "lib-isTaxID",
+      "kind": "module",
+      "files": [
+        "src/lib/isTaxID.js"
+      ],
+      "deps": [
+        "lib-isDate",
+        "lib-util-algorithms",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-isDate",
+          "via": "import",
+          "evidence": "src/lib/isTaxID.js:3 import isDate from './isDate';"
+        },
+        {
+          "to": "lib-util-algorithms",
+          "via": "import",
+          "evidence": "src/lib/isTaxID.js:2 import * as algorithms from './util/algorithms';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isTaxID.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [
+        "nondeterministic: clock; pass it in as an argument"
+      ],
+      "target": "dest/lib_istaxid/lib_istaxid.go"
+    },
+    {
+      "name": "lib-isTime",
+      "kind": "module",
+      "files": [
+        "src/lib/isTime.js"
+      ],
+      "deps": [
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isTime.js:1 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_istime/lib_istime.go"
+    },
+    {
+      "name": "lib-isURL",
+      "kind": "module",
+      "files": [
+        "src/lib/isURL.js"
+      ],
+      "deps": [
+        "lib-isFQDN",
+        "lib-isIP",
+        "lib-util-assertString",
+        "lib-util-checkHost",
+        "lib-util-includesString",
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-isFQDN",
+          "via": "import",
+          "evidence": "src/lib/isURL.js:5 import isFQDN from './isFQDN';"
+        },
+        {
+          "to": "lib-isIP",
+          "via": "import",
+          "evidence": "src/lib/isURL.js:6 import isIP from './isIP';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isURL.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-checkHost",
+          "via": "import",
+          "evidence": "src/lib/isURL.js:2 import checkHost from './util/checkHost';"
+        },
+        {
+          "to": "lib-util-includesString",
+          "via": "import",
+          "evidence": "src/lib/isURL.js:3 import includes from './util/includesString';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/isURL.js:7 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isurl/lib_isurl.go"
+    },
+    {
+      "name": "lib-normalizeEmail",
+      "kind": "module",
+      "files": [
+        "src/lib/normalizeEmail.js"
+      ],
+      "deps": [
+        "lib-util-merge"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/normalizeEmail.js:1 import merge from './util/merge';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_normalizeemail/lib_normalizeemail.go"
+    },
+    {
+      "name": "lib-util-multilineRegex",
+      "kind": "module",
+      "files": [
+        "src/lib/util/multilineRegex.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_util_multilineregex/lib_util_multilineregex.go"
+    },
+    {
+      "name": "lib-isSemVer",
+      "kind": "module",
+      "files": [
+        "src/lib/isSemVer.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-multilineRegex"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isSemVer.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-multilineRegex",
+          "via": "import",
+          "evidence": "src/lib/isSemVer.js:2 import multilineRegexp from './util/multilineRegex';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_issemver/lib_issemver.go"
+    },
+    {
+      "name": "lib-util-nullUndefinedCheck",
+      "kind": "module",
+      "files": [
+        "src/lib/util/nullUndefinedCheck.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_util_nullundefinedcheck/lib_util_nullundefinedcheck.go"
+    },
+    {
+      "name": "lib-isFloat",
+      "kind": "module",
+      "files": [
+        "src/lib/isFloat.js"
+      ],
+      "deps": [
+        "lib-alpha",
+        "lib-util-assertString",
+        "lib-util-nullUndefinedCheck"
+      ],
+      "edges": [
+        {
+          "to": "lib-alpha",
+          "via": "import",
+          "evidence": "src/lib/isFloat.js:3 import { decimal } from './alpha';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isFloat.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-nullUndefinedCheck",
+          "via": "import",
+          "evidence": "src/lib/isFloat.js:2 import isNullOrUndefined from './util/nullUndefinedCheck';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isfloat/lib_isfloat.go"
+    },
+    {
+      "name": "lib-isInt",
+      "kind": "module",
+      "files": [
+        "src/lib/isInt.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-nullUndefinedCheck"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isInt.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-nullUndefinedCheck",
+          "via": "import",
+          "evidence": "src/lib/isInt.js:2 import isNullOrUndefined from './util/nullUndefinedCheck';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isint/lib_isint.go"
+    },
+    {
+      "name": "lib-isIdentityCard",
+      "kind": "module",
+      "files": [
+        "src/lib/isIdentityCard.js"
+      ],
+      "deps": [
+        "lib-isInt",
+        "lib-util-assertString",
+        "lib-util-includesArray"
+      ],
+      "edges": [
+        {
+          "to": "lib-isInt",
+          "via": "import",
+          "evidence": "src/lib/isIdentityCard.js:3 import isInt from './isInt';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isIdentityCard.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-includesArray",
+          "via": "import",
+          "evidence": "src/lib/isIdentityCard.js:2 import includes from './util/includesArray';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [
+        "nondeterministic: clock; pass it in as an argument"
+      ],
+      "target": "dest/lib_isidentitycard/lib_isidentitycard.go"
+    },
+    {
+      "name": "lib-isPort",
+      "kind": "module",
+      "files": [
+        "src/lib/isPort.js"
+      ],
+      "deps": [
+        "lib-isInt"
+      ],
+      "edges": [
+        {
+          "to": "lib-isInt",
+          "via": "import",
+          "evidence": "src/lib/isPort.js:1 import isInt from './isInt';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isport/lib_isport.go"
+    },
+    {
+      "name": "lib-toFloat",
+      "kind": "module",
+      "files": [
+        "src/lib/toFloat.js"
+      ],
+      "deps": [
+        "lib-isFloat"
+      ],
+      "edges": [
+        {
+          "to": "lib-isFloat",
+          "via": "import",
+          "evidence": "src/lib/toFloat.js:1 import isFloat from './isFloat';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_tofloat/lib_tofloat.go"
+    },
+    {
+      "name": "lib-isDivisibleBy",
+      "kind": "module",
+      "files": [
+        "src/lib/isDivisibleBy.js"
+      ],
+      "deps": [
+        "lib-toFloat",
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-toFloat",
+          "via": "import",
+          "evidence": "src/lib/isDivisibleBy.js:2 import toFloat from './toFloat';"
+        },
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isDivisibleBy.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isdivisibleby/lib_isdivisibleby.go"
+    },
+    {
+      "name": "lib-util-toString",
+      "kind": "module",
+      "files": [
+        "src/lib/util/toString.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_util_tostring/lib_util_tostring.go"
+    },
+    {
+      "name": "lib-contains",
+      "kind": "module",
+      "files": [
+        "src/lib/contains.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-merge",
+        "lib-util-toString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/contains.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-merge",
+          "via": "import",
+          "evidence": "src/lib/contains.js:3 import merge from './util/merge';"
+        },
+        {
+          "to": "lib-util-toString",
+          "via": "import",
+          "evidence": "src/lib/contains.js:2 import toString from './util/toString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_contains/lib_contains.go"
+    },
+    {
+      "name": "lib-isIn",
+      "kind": "module",
+      "files": [
+        "src/lib/isIn.js"
+      ],
+      "deps": [
+        "lib-util-assertString",
+        "lib-util-toString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/isIn.js:1 import assertString from './util/assertString';"
+        },
+        {
+          "to": "lib-util-toString",
+          "via": "import",
+          "evidence": "src/lib/isIn.js:2 import toString from './util/toString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_isin/lib_isin.go"
+    },
+    {
+      "name": "lib-util-typeOf",
+      "kind": "module",
+      "files": [
+        "src/lib/util/typeOf.js"
+      ],
+      "deps": [],
+      "edges": [],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_util_typeof/lib_util_typeof.go"
+    },
+    {
+      "name": "lib-whitelist",
+      "kind": "module",
+      "files": [
+        "src/lib/whitelist.js"
+      ],
+      "deps": [
+        "lib-util-assertString"
+      ],
+      "edges": [
+        {
+          "to": "lib-util-assertString",
+          "via": "import",
+          "evidence": "src/lib/whitelist.js:1 import assertString from './util/assertString';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/lib_whitelist/lib_whitelist.go"
+    },
+    {
+      "name": "index",
+      "kind": "module",
+      "files": [
+        "src/index.js"
+      ],
+      "deps": [
+        "lib-blacklist",
+        "lib-contains",
+        "lib-equals",
+        "lib-escape",
+        "lib-isAbaRouting",
+        "lib-isAfter",
+        "lib-isAlpha",
+        "lib-isAlphanumeric",
+        "lib-isAscii",
+        "lib-isBIC",
+        "lib-isBase32",
+        "lib-isBase58",
+        "lib-isBase64",
+        "lib-isBefore",
+        "lib-isBoolean",
+        "lib-isBtcAddress",
+        "lib-isByteLength",
+        "lib-isCreditCard",
+        "lib-isCurrency",
+        "lib-isDataURI",
+        "lib-isDate",
+        "lib-isDecimal",
+        "lib-isDivisibleBy",
+        "lib-isEAN",
+        "lib-isEmail",
+        "lib-isEmpty",
+        "lib-isEthereumAddress",
+        "lib-isFQDN",
+        "lib-isFloat",
+        "lib-isFullWidth",
+        "lib-isHSL",
+        "lib-isHalfWidth",
+        "lib-isHash",
+        "lib-isHexColor",
+        "lib-isHexadecimal",
+        "lib-isIBAN",
+        "lib-isIMEI",
+        "lib-isIP",
+        "lib-isIPRange",
+        "lib-isISBN",
+        "lib-isISIN",
+        "lib-isISO15924",
+        "lib-isISO31661Alpha2",
+        "lib-isISO31661Alpha3",
+        "lib-isISO31661Numeric",
+        "lib-isISO4217",
+        "lib-isISO6346",
+        "lib-isISO6391",
+        "lib-isISO8601",
+        "lib-isISRC",
+        "lib-isISSN",
+        "lib-isIdentityCard",
+        "lib-isIn",
+        "lib-isInt",
+        "lib-isJSON",
+        "lib-isJWT",
+        "lib-isLatLong",
+        "lib-isLength",
+        "lib-isLicensePlate",
+        "lib-isLocale",
+        "lib-isLowercase",
+        "lib-isLuhnNumber",
+        "lib-isMACAddress",
+        "lib-isMD5",
+        "lib-isMagnetURI",
+        "lib-isMailtoURI",
+        "lib-isMimeType",
+        "lib-isMobilePhone",
+        "lib-isMongoId",
+        "lib-isMultibyte",
+        "lib-isNumeric",
+        "lib-isOctal",
+        "lib-isPassportNumber",
+        "lib-isPort",
+        "lib-isPostalCode",
+        "lib-isRFC3339",
+        "lib-isRgbColor",
+        "lib-isSemVer",
+        "lib-isSlug",
+        "lib-isStrongPassword",
+        "lib-isSurrogatePair",
+        "lib-isTaxID",
+        "lib-isTime",
+        "lib-isULID",
+        "lib-isURL",
+        "lib-isUUID",
+        "lib-isUppercase",
+        "lib-isVAT",
+        "lib-isVariableWidth",
+        "lib-isWhitelisted",
+        "lib-ltrim",
+        "lib-matches",
+        "lib-normalizeEmail",
+        "lib-rtrim",
+        "lib-stripLow",
+        "lib-toBoolean",
+        "lib-toDate",
+        "lib-toFloat",
+        "lib-toInt",
+        "lib-trim",
+        "lib-unescape",
+        "lib-whitelist"
+      ],
+      "edges": [
+        {
+          "to": "lib-blacklist",
+          "via": "import",
+          "evidence": "src/index.js:122 import blacklist from './lib/blacklist';"
+        },
+        {
+          "to": "lib-contains",
+          "via": "import",
+          "evidence": "src/index.js:6 import contains from './lib/contains';"
+        },
+        {
+          "to": "lib-equals",
+          "via": "import",
+          "evidence": "src/index.js:5 import equals from './lib/equals';"
+        },
+        {
+          "to": "lib-escape",
+          "via": "import",
+          "evidence": "src/index.js:118 import escape from './lib/escape';"
+        },
+        {
+          "to": "lib-isAbaRouting",
+          "via": "import",
+          "evidence": "src/index.js:21 import isAbaRouting from './lib/isAbaRouting';"
+        },
+        {
+          "to": "lib-isAfter",
+          "via": "import",
+          "evidence": "src/index.js:70 import isAfter from './lib/isAfter';"
+        },
+        {
+          "to": "lib-isAlpha",
+          "via": "import",
+          "evidence": "src/index.js:22 import isAlpha, { locales as isAlphaLocales } from './lib/isAlpha';"
+        },
+        {
+          "to": "lib-isAlphanumeric",
+          "via": "import",
+          "evidence": "src/index.js:23 import isAlphanumeric, { locales as isAlphanumericLocales } from './lib/isAlphanumeric';"
+        },
+        {
+          "to": "lib-isAscii",
+          "via": "import",
+          "evidence": "src/index.js:32 import isAscii from './lib/isAscii';"
+        },
+        {
+          "to": "lib-isBIC",
+          "via": "import",
+          "evidence": "src/index.js:54 import isBIC from './lib/isBIC';"
+        },
+        {
+          "to": "lib-isBase32",
+          "via": "import",
+          "evidence": "src/index.js:103 import isBase32 from './lib/isBase32';"
+        },
+        {
+          "to": "lib-isBase58",
+          "via": "import",
+          "evidence": "src/index.js:104 import isBase58 from './lib/isBase58';"
+        },
+        {
+          "to": "lib-isBase64",
+          "via": "import",
+          "evidence": "src/index.js:105 import isBase64 from './lib/isBase64';"
+        },
+        {
+          "to": "lib-isBefore",
+          "via": "import",
+          "evidence": "src/index.js:71 import isBefore from './lib/isBefore';"
+        },
+        {
+          "to": "lib-isBoolean",
+          "via": "import",
+          "evidence": "src/index.js:18 import isBoolean from './lib/isBoolean';"
+        },
+        {
+          "to": "lib-isBtcAddress",
+          "via": "import",
+          "evidence": "src/index.js:91 import isBtcAddress from './lib/isBtcAddress';"
+        },
+        {
+          "to": "lib-isByteLength",
+          "via": "import",
+          "evidence": "src/index.js:64 import isByteLength from './lib/isByteLength';"
+        },
+        {
+          "to": "lib-isCreditCard",
+          "via": "import",
+          "evidence": "src/index.js:76 import isCreditCard from './lib/isCreditCard';"
+        },
+        {
+          "to": "lib-isCurrency",
+          "via": "import",
+          "evidence": "src/index.js:89 import isCurrency from './lib/isCurrency';"
+        },
+        {
+          "to": "lib-isDataURI",
+          "via": "import",
+          "evidence": "src/index.js:106 import isDataURI from './lib/isDataURI';"
+        },
+        {
+          "to": "lib-isDate",
+          "via": "import",
+          "evidence": "src/index.js:15 import isDate from './lib/isDate';"
+        },
+        {
+          "to": "lib-isDecimal",
+          "via": "import",
+          "evidence": "src/index.js:42 import isDecimal from './lib/isDecimal';"
+        },
+        {
+          "to": "lib-isDivisibleBy",
+          "via": "import",
+          "evidence": "src/index.js:45 import isDivisibleBy from './lib/isDivisibleBy';"
+        },
+        {
+          "to": "lib-isEAN",
+          "via": "import",
+          "evidence": "src/index.js:79 import isEAN from './lib/isEAN';"
+        },
+        {
+          "to": "lib-isEmail",
+          "via": "import",
+          "evidence": "src/index.js:9 import isEmail from './lib/isEmail';"
+        },
+        {
+          "to": "lib-isEmpty",
+          "via": "import",
+          "evidence": "src/index.js:61 import isEmpty from './lib/isEmpty';"
+        },
+        {
+          "to": "lib-isEthereumAddress",
+          "via": "import",
+          "evidence": "src/index.js:87 import isEthereumAddress from './lib/isEthereumAddress';"
+        },
+        {
+          "to": "lib-isFQDN",
+          "via": "import",
+          "evidence": "src/index.js:14 import isFQDN from './lib/isFQDN';"
+        },
+        {
+          "to": "lib-isFloat",
+          "via": "import",
+          "evidence": "src/index.js:41 import isFloat, { locales as isFloatLocales } from './lib/isFloat';"
+        },
+        {
+          "to": "lib-isFullWidth",
+          "via": "import",
+          "evidence": "src/index.js:33 import isFullWidth from './lib/isFullWidth';"
+        },
+        {
+          "to": "lib-isHSL",
+          "via": "import",
+          "evidence": "src/index.js:49 import isHSL from './lib/isHSL';"
+        },
+        {
+          "to": "lib-isHalfWidth",
+          "via": "import",
+          "evidence": "src/index.js:34 import isHalfWidth from './lib/isHalfWidth';"
+        },
+        {
+          "to": "lib-isHash",
+          "via": "import",
+          "evidence": "src/index.js:57 import isHash from './lib/isHash';"
+        },
+        {
+          "to": "lib-isHexColor",
+          "via": "import",
+          "evidence": "src/index.js:47 import isHexColor from './lib/isHexColor';"
+        },
+        {
+          "to": "lib-isHexadecimal",
+          "via": "import",
+          "evidence": "src/index.js:43 import isHexadecimal from './lib/isHexadecimal';"
+        },
+        {
+          "to": "lib-isIBAN",
+          "via": "import",
+          "evidence": "src/index.js:53 import isIBAN, { locales as ibanLocales } from './lib/isIBAN';"
+        },
+        {
+          "to": "lib-isIMEI",
+          "via": "import",
+          "evidence": "src/index.js:30 import isIMEI from './lib/isIMEI';"
+        },
+        {
+          "to": "lib-isIP",
+          "via": "import",
+          "evidence": "src/index.js:12 import isIP from './lib/isIP';"
+        },
+        {
+          "to": "lib-isIPRange",
+          "via": "import",
+          "evidence": "src/index.js:13 import isIPRange from './lib/isIPRange';"
+        },
+        {
+          "to": "lib-isISBN",
+          "via": "import",
+          "evidence": "src/index.js:81 import isISBN from './lib/isISBN';"
+        },
+        {
+          "to": "lib-isISIN",
+          "via": "import",
+          "evidence": "src/index.js:80 import isISIN from './lib/isISIN';"
+        },
+        {
+          "to": "lib-isISO15924",
+          "via": "import",
+          "evidence": "src/index.js:97 import isISO15924 from './lib/isISO15924';"
+        },
+        {
+          "to": "lib-isISO31661Alpha2",
+          "via": "import",
+          "evidence": "src/index.js:98 import isISO31661Alpha2 from './lib/isISO31661Alpha2';"
+        },
+        {
+          "to": "lib-isISO31661Alpha3",
+          "via": "import",
+          "evidence": "src/index.js:99 import isISO31661Alpha3 from './lib/isISO31661Alpha3';"
+        },
+        {
+          "to": "lib-isISO31661Numeric",
+          "via": "import",
+          "evidence": "src/index.js:100 import isISO31661Numeric from './lib/isISO31661Numeric';"
+        },
+        {
+          "to": "lib-isISO4217",
+          "via": "import",
+          "evidence": "src/index.js:101 import isISO4217 from './lib/isISO4217';"
+        },
+        {
+          "to": "lib-isISO6346",
+          "via": "import",
+          "evidence": "src/index.js:93 import { isISO6346, isFreightContainerID } from './lib/isISO6346';"
+        },
+        {
+          "to": "lib-isISO6391",
+          "via": "import",
+          "evidence": "src/index.js:94 import isISO6391 from './lib/isISO6391';"
+        },
+        {
+          "to": "lib-isISO8601",
+          "via": "import",
+          "evidence": "src/index.js:95 import isISO8601 from './lib/isISO8601';"
+        },
+        {
+          "to": "lib-isISRC",
+          "via": "import",
+          "evidence": "src/index.js:51 import isISRC from './lib/isISRC';"
+        },
+        {
+          "to": "lib-isISSN",
+          "via": "import",
+          "evidence": "src/index.js:82 import isISSN from './lib/isISSN';"
+        },
+        {
+          "to": "lib-isIdentityCard",
+          "via": "import",
+          "evidence": "src/index.js:77 import isIdentityCard from './lib/isIdentityCard';"
+        },
+        {
+          "to": "lib-isIn",
+          "via": "import",
+          "evidence": "src/index.js:73 import isIn from './lib/isIn';"
+        },
+        {
+          "to": "lib-isInt",
+          "via": "import",
+          "evidence": "src/index.js:40 import isInt from './lib/isInt';"
+        },
+        {
+          "to": "lib-isJSON",
+          "via": "import",
+          "evidence": "src/index.js:60 import isJSON from './lib/isJSON';"
+        },
+        {
+          "to": "lib-isJWT",
+          "via": "import",
+          "evidence": "src/index.js:58 import isJWT from './lib/isJWT';"
+        },
+        {
+          "to": "lib-isLatLong",
+          "via": "import",
+          "evidence": "src/index.js:112 import isLatLong from './lib/isLatLong';"
+        },
+        {
+          "to": "lib-isLength",
+          "via": "import",
+          "evidence": "src/index.js:63 import isLength from './lib/isLength';"
+        },
+        {
+          "to": "lib-isLicensePlate",
+          "via": "import",
+          "evidence": "src/index.js:128 import isLicensePlate from './lib/isLicensePlate';"
+        },
+        {
+          "to": "lib-isLocale",
+          "via": "import",
+          "evidence": "src/index.js:19 import isLocale from './lib/isLocale';"
+        },
+        {
+          "to": "lib-isLowercase",
+          "via": "import",
+          "evidence": "src/index.js:27 import isLowercase from './lib/isLowercase';"
+        },
+        {
+          "to": "lib-isLuhnNumber",
+          "via": "import",
+          "evidence": "src/index.js:75 import isLuhnNumber from './lib/isLuhnNumber';"
+        },
+        {
+          "to": "lib-isMACAddress",
+          "via": "import",
+          "evidence": "src/index.js:11 import isMACAddress from './lib/isMACAddress';"
+        },
+        {
+          "to": "lib-isMD5",
+          "via": "import",
+          "evidence": "src/index.js:56 import isMD5 from './lib/isMD5';"
+        },
+        {
+          "to": "lib-isMagnetURI",
+          "via": "import",
+          "evidence": "src/index.js:107 import isMagnetURI from './lib/isMagnetURI';"
+        },
+        {
+          "to": "lib-isMailtoURI",
+          "via": "import",
+          "evidence": "src/index.js:108 import isMailtoURI from './lib/isMailtoURI';"
+        },
+        {
+          "to": "lib-isMimeType",
+          "via": "import",
+          "evidence": "src/index.js:110 import isMimeType from './lib/isMimeType';"
+        },
+        {
+          "to": "lib-isMobilePhone",
+          "via": "import",
+          "evidence": "src/index.js:85 import isMobilePhone, { locales as isMobilePhoneLocales } from './lib/isMobilePhone';"
+        },
+        {
+          "to": "lib-isMongoId",
+          "via": "import",
+          "evidence": "src/index.js:68 import isMongoId from './lib/isMongoId';"
+        },
+        {
+          "to": "lib-isMultibyte",
+          "via": "import",
+          "evidence": "src/index.js:36 import isMultibyte from './lib/isMultibyte';"
+        },
+        {
+          "to": "lib-isNumeric",
+          "via": "import",
+          "evidence": "src/index.js:24 import isNumeric from './lib/isNumeric';"
+        },
+        {
+          "to": "lib-isOctal",
+          "via": "import",
+          "evidence": "src/index.js:44 import isOctal from './lib/isOctal';"
+        },
+        {
+          "to": "lib-isPassportNumber",
+          "via": "import",
+          "evidence": "src/index.js:25 import isPassportNumber, { locales as passportNumberLocales } from './lib/isPassportNumber';"
+        },
+        {
+          "to": "lib-isPort",
+          "via": "import",
+          "evidence": "src/index.js:26 import isPort from './lib/isPort';"
+        },
+        {
+          "to": "lib-isPostalCode",
+          "via": "import",
+          "evidence": "src/index.js:113 import isPostalCode, { locales as isPostalCodeLocales } from './lib/isPostalCode';"
+        },
+        {
+          "to": "lib-isRFC3339",
+          "via": "import",
+          "evidence": "src/index.js:96 import isRFC3339 from './lib/isRFC3339';"
+        },
+        {
+          "to": "lib-isRgbColor",
+          "via": "import",
+          "evidence": "src/index.js:48 import isRgbColor from './lib/isRgbColor';"
+        },
+        {
+          "to": "lib-isSemVer",
+          "via": "import",
+          "evidence": "src/index.js:37 import isSemVer from './lib/isSemVer';"
+        },
+        {
+          "to": "lib-isSlug",
+          "via": "import",
+          "evidence": "src/index.js:127 import isSlug from './lib/isSlug';"
+        },
+        {
+          "to": "lib-isStrongPassword",
+          "via": "import",
+          "evidence": "src/index.js:129 import isStrongPassword from './lib/isStrongPassword';"
+        },
+        {
+          "to": "lib-isSurrogatePair",
+          "via": "import",
+          "evidence": "src/index.js:38 import isSurrogatePair from './lib/isSurrogatePair';"
+        },
+        {
+          "to": "lib-isTaxID",
+          "via": "import",
+          "evidence": "src/index.js:83 import isTaxID from './lib/isTaxID';"
+        },
+        {
+          "to": "lib-isTime",
+          "via": "import",
+          "evidence": "src/index.js:16 import isTime from './lib/isTime';"
+        },
+        {
+          "to": "lib-isULID",
+          "via": "import",
+          "evidence": "src/index.js:66 import isULID from './lib/isULID';"
+        },
+        {
+          "to": "lib-isURL",
+          "via": "import",
+          "evidence": "src/index.js:10 import isURL from './lib/isURL';"
+        },
+        {
+          "to": "lib-isUUID",
+          "via": "import",
+          "evidence": "src/index.js:67 import isUUID from './lib/isUUID';"
+        },
+        {
+          "to": "lib-isUppercase",
+          "via": "import",
+          "evidence": "src/index.js:28 import isUppercase from './lib/isUppercase';"
+        },
+        {
+          "to": "lib-isVAT",
+          "via": "import",
+          "evidence": "src/index.js:131 import isVAT from './lib/isVAT';"
+        },
+        {
+          "to": "lib-isVariableWidth",
+          "via": "import",
+          "evidence": "src/index.js:35 import isVariableWidth from './lib/isVariableWidth';"
+        },
+        {
+          "to": "lib-isWhitelisted",
+          "via": "import",
+          "evidence": "src/index.js:123 import isWhitelisted from './lib/isWhitelisted';"
+        },
+        {
+          "to": "lib-ltrim",
+          "via": "import",
+          "evidence": "src/index.js:115 import ltrim from './lib/ltrim';"
+        },
+        {
+          "to": "lib-matches",
+          "via": "import",
+          "evidence": "src/index.js:7 import matches from './lib/matches';"
+        },
+        {
+          "to": "lib-normalizeEmail",
+          "via": "import",
+          "evidence": "src/index.js:125 import normalizeEmail from './lib/normalizeEmail';"
+        },
+        {
+          "to": "lib-rtrim",
+          "via": "import",
+          "evidence": "src/index.js:116 import rtrim from './lib/rtrim';"
+        },
+        {
+          "to": "lib-stripLow",
+          "via": "import",
+          "evidence": "src/index.js:120 import stripLow from './lib/stripLow';"
+        },
+        {
+          "to": "lib-toBoolean",
+          "via": "import",
+          "evidence": "src/index.js:4 import toBoolean from './lib/toBoolean';"
+        },
+        {
+          "to": "lib-toDate",
+          "via": "import",
+          "evidence": "src/index.js:1 import toDate from './lib/toDate';"
+        },
+        {
+          "to": "lib-toFloat",
+          "via": "import",
+          "evidence": "src/index.js:2 import toFloat from './lib/toFloat';"
+        },
+        {
+          "to": "lib-toInt",
+          "via": "import",
+          "evidence": "src/index.js:3 import toInt from './lib/toInt';"
+        },
+        {
+          "to": "lib-trim",
+          "via": "import",
+          "evidence": "src/index.js:117 import trim from './lib/trim';"
+        },
+        {
+          "to": "lib-unescape",
+          "via": "import",
+          "evidence": "src/index.js:119 import unescape from './lib/unescape';"
+        },
+        {
+          "to": "lib-whitelist",
+          "via": "import",
+          "evidence": "src/index.js:121 import whitelist from './lib/whitelist';"
+        }
+      ],
+      "status": "ready",
+      "why": null,
+      "world": {},
+      "packages": [],
+      "warnings": [],
+      "target": "dest/index/index.go"
+    }
+  ]
+}

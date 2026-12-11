@@ -11,3 +11,6 @@ yarn.lock
 validator.js
 validator.min.js
 
+.chief/local.json
+.chief/views/
+.chief/map.html
