@@ -1,0 +1,153 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isStrongPassword.js"
+  ],
+  "target": "dest/lib_isstrongpassword/lib_isstrongpassword.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "aBc1!@ _\u00a3\u00e9\ud83d\ude00\u00df",
+                "max": 14
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "minLength": {
+                  "int": [
+                    0,
+                    12
+                  ]
+                },
+                "minLowercase": {
+                  "int": [
+                    0,
+                    3
+                  ]
+                },
+                "minUppercase": {
+                  "int": [
+                    0,
+                    3
+                  ]
+                },
+                "minNumbers": {
+                  "int": [
+                    0,
+                    3
+                  ]
+                },
+                "minSymbols": {
+                  "int": [
+                    0,
+                    3
+                  ]
+                },
+                "returnScore": "bool",
+                "pointsPerUnique": {
+                  "int": [
+                    0,
+                    3
+                  ]
+                },
+                "pointsPerRepeat": {
+                  "float": [
+                    0,
+                    2
+                  ]
+                },
+                "pointsForContainingLower": {
+                  "int": [
+                    0,
+                    20
+                  ]
+                },
+                "pointsForContainingUpper": {
+                  "int": [
+                    0,
+                    20
+                  ]
+                },
+                "pointsForContainingNumber": {
+                  "int": [
+                    0,
+                    20
+                  ]
+                },
+                "pointsForContainingSymbol": {
+                  "int": [
+                    0,
+                    20
+                  ]
+                }
+              }
+            },
+            {
+              "record": {
+                "returnScore": "bool"
+              }
+            },
+            {
+              "record": {
+                "minLength": {
+                  "int": [
+                    0,
+                    10
+                  ]
+                },
+                "minSymbols": {
+                  "int": [
+                    0,
+                    2
+                  ]
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            "bool",
+            {
+              "int": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

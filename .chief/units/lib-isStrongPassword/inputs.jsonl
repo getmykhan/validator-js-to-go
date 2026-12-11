@@ -1,0 +1,25 @@
+{"fn": "default", "args": ["%2%k{7BsL\"M%Kd6e", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["EXAMPLE of very long_password123!", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["mxH_+2vs&54_+H3P", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["+&DxJ=X7-4L8jRCD", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["etV*p%Nr6w&H%FeF", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["£3.ndSau_7", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["VaLIDWith\\Symb0l", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["password", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["hunter2", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["hello world", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["passw0rd", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["password!", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["PASSWORD!", {"minLength": 8, "minLowercase": 1, "minUppercase": 1, "minNumbers": 1, "minSymbols": 1}]}
+{"fn": "default", "args": ["Passw0rd!"]}
+{"fn": "default", "args": ["password"]}
+{"fn": "default", "args": ["Passw0rd!", {"returnScore": true}]}
+{"fn": "default", "args": ["aaaaaaaa", {"returnScore": true}]}
+{"fn": "default", "args": ["Abc1!Abc1!", {"returnScore": true, "pointsPerRepeat": 0}]}
+{"fn": "default", "args": ["£A1abcdef"]}
+{"fn": "default", "args": ["Abcdef1`"]}
+{"fn": "default", "args": ["Abcdef1\\"]}
+{"fn": "default", "args": ["Abcdef1 "]}
+{"fn": "default", "args": ["Abcd😀1!"]}
+{"fn": "default", "args": ["Abc1!", null]}
