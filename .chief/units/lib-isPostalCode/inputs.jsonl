@@ -560,3 +560,15 @@
 {"fn": "default", "args": ["12345\n", "US"]}
 {"fn": "default", "args": ["12345", ["US"]]}
 {"fn": "default", "args": ["12345", null]}
+{"fn": "default", "args": ["98000", "MC"]}
+{"fn": "default", "args": ["98025", "MC"]}
+{"fn": "default", "args": ["98099", "MC"]}
+{"fn": "default", "args": ["98100", "MC"]}
+{"fn": "default", "args": ["97999", "MC"]}
+{"fn": "default", "args": ["980", "MC"]}
+{"fn": "default", "args": ["980123", "MC"]}
+{"fn": "default", "args": ["123412", "MC"]}
+{"fn": "default", "args": ["ab1234", "MC"]}
+{"fn": "default", "args": ["98000\n", "MC"]}
+{"fn": "default", "args": ["9800a", "MC"]}
+{"fn": "default", "args": ["98000", "any"]}

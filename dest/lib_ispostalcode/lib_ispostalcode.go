@@ -56,6 +56,7 @@ var patterns = []entry{
 	{"LU", jsre.New(`^\d{4}$`, "")},
 	{"LV", jsre.New(`^LV\-\d{4}$`, "")},
 	{"LK", jsre.New(`^\d{5}$`, "")},
+	{"MC", jsre.New(`^980\d{2}$`, "")},
 	{"MG", jsre.New(`^\d{3}$`, "")},
 	{"MX", jsre.New(`^\d{5}$`, "")},
 	{"MT", jsre.New(`^[A-Za-z]{3}\s{0,1}\d{4}$`, "")},
