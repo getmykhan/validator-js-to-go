@@ -1,0 +1,46 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isLuhnNumber.js"
+  ],
+  "target": "dest/lib_isluhnnumber/lib_isluhnnumber.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789- ",
+                "max": 12
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
