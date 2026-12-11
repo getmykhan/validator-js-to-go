@@ -1,0 +1,180 @@
+{"$chief": {"elapsed_ns": 642833, "source": "src/lib/toInt.js", "source_sha256": "e8f9fc85e517ddd58b2a983c150f1328e4ba609c66253499951a16f0afddca25", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"call": {"args": ["0x1f"], "fn": "default"}, "expect": {"ok": 0}}
+{"call": {"args": ["0x1f", 16], "fn": "default"}, "expect": {"ok": 31}}
+{"call": {"args": ["  42abc"], "fn": "default"}, "expect": {"ok": 42}}
+{"call": {"args": ["z", 36], "fn": "default"}, "expect": {"ok": 35}}
+{"call": {"args": ["12345678901234567890"], "fn": "default"}, "expect": {"ok": 12345678901234567000}}
+{"call": {"args": ["101", 2], "fn": "default"}, "expect": {"ok": 5}}
+{"call": {"args": ["\u00b2\u01302", 25], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["", 1.0], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["[k4+E$", 39], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["", 4294967299], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [0, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1N", 0], "fn": "default"}, "expect": {"ok": 1}}
+{"call": {"args": ["", 4294967295], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["ov", 4294967295], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [1, 3.777165422017541], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00c98}'(", 15], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["\u0130y\ud83d\udc4d\ud83c\udffd", 4294967299], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["`", 4294967298], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["x4", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["a", 37], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [0, 16.72], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 4294967291], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 20.0], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [0, 16.0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["M*E&", 1.0], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["=0CjUd", 31], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["vsY{>/", 0.0], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [3, 14.549810574934643], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, -1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["b1b8x", 4294967292], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["W", 4294967295], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["\u0130", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["\\=X", 39], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, 4294967300], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["e\u0301\ud83d\udc4d\ud83c\udffdR", 4294967299], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["\u00b2", 4294967300], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["68Xb", null], "fn": "default"}, "expect": {"ok": 68}}
+{"call": {"args": ["+-", 8.84122506351278], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["", 0], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["< 1", 1], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [0, 37], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 0.5], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["71", null], "fn": "default"}, "expect": {"ok": 71}}
+{"call": {"args": ["", 4294967291], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [1, 15], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 11], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, -2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3+Z4;}", 0.1], "fn": "default"}, "expect": {"ok": 3}}
+{"call": {"args": ["R/}", 1.0], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["U^y&?Q", 24], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, -2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["w\"\t", 4294967292], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [3, 39], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u0663b\\", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["56539", -2], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [".", 4294967290], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [2, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, 4294967291], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 34], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 0.0], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["", 13.994762782794778], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["i2@", 15.72683088647203], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["!r6S\u01313", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["s", 8.402841113335784], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["| (h)Y", 4294967298], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["u}{dzQ", 13.8], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["3", null], "fn": "default"}, "expect": {"ok": 3}}
+{"call": {"args": ["4+8zz3", null], "fn": "default"}, "expect": {"ok": 4}}
+{"call": {"args": ["42z-", 4294967291], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["13", null], "fn": "default"}, "expect": {"ok": 13}}
+{"call": {"args": ["", 7], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["uRiP(", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, 19], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Psl4", 3.976649434263728], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["-C\u03a9_yN", 4294967290], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, 4294967295], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 4294967300], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, 1.0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["i", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [";1/>", 8.882824216686604], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["l", 15.54], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["9", 31], "fn": "default"}, "expect": {"ok": 9}}
+{"call": {"args": ["K1", 4294967293], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [1, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 15.904255828826663], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 4294967293], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, 4.195685803758615], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 4294967290], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["\u0627~F4", 11.06], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["=I", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, 4294967293], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 31], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, 0.1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 5.0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, 24], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, -0.0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0#7;Rz", 10.626273192722827], "fn": "default"}, "expect": {"ok": 0}}
+{"call": {"args": [null, 18.976317895465225], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, 4294967292], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9+964302", 37], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [3, 4294967291], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["O\u0627m\t\\", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["8`d", null], "fn": "default"}, "expect": {"ok": 8}}
+{"call": {"args": [null, 0.5], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, 4294967294], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\ufb01", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["5", 0.0], "fn": "default"}, "expect": {"ok": 5}}
+{"call": {"args": [0, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u0130\ud83d\ude001Oe\u0301\u00df", -2], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [3, 40], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["fjZ!hr", 4294967293], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["6a.3.932", null], "fn": "default"}, "expect": {"ok": 6}}
+{"call": {"args": [2, 4294967299], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 21], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9{", null], "fn": "default"}, "expect": {"ok": 9}}
+{"call": {"args": ["*\u00dfe\u0301~%c", 0.0], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["X18", 4294967290], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [2, 0.0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["bz1+a", 4294967299], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [1, 20], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", -1], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["e+|?", 4294967292], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, 39], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [":\u00c9\u03a9Ze\u0301", 4294967300], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["PN^S", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["", 25], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["xz9271a", 14.9], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3h", 4294967299], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, 16.7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["d\u0131>\tG*", 4294967290], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["", 4294967297], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["8UW%", null], "fn": "default"}, "expect": {"ok": 8}}
+{"call": {"args": ["", 30], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["aCj\\c", 8], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["\u00a0w\r\n,J", 4294967295], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [1, 4294967297], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 10.0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, 12.74], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3x8", null], "fn": "default"}, "expect": {"ok": 3}}
+{"call": {"args": [".", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["zb81 ", 1.5050203085835556], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["\u00b2", 13.706761781584412], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["xh", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["g8W{", 4294967295], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["'lCpUF", 4294967300], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["n", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [2, 4294967290], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1\u0130.\u00e9;4", 4294967298], "fn": "default"}, "expect": {"ok": 1}}
+{"call": {"args": ["z", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["mz", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["--4+5+5x", 4294967290], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [0, 19.420308684084254], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["bx2 ", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["", 16.79327587803529], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["crid$U", 4], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["\u0663Z\ud83d\udc4d\ud83c\udffdR\tb", 39], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["j\u200bh\u0130c\ud83d\ude00", 20], "fn": "default"}, "expect": {"ok": 19}}
+{"call": {"args": ["4z149x8", null], "fn": "default"}, "expect": {"ok": 4}}
+{"call": {"args": ["?>\u00e9\u0130zl", 9.864378951063674], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["}`p", 4294967292], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["a8+1", 4294967294], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["S", 0.0], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [null, 13.44], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["O-};s\u00b2", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["\u03a9Ke", 4294967296], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["ebq", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["a28-x16", 4294967296], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["Pz,6a", 20.0], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [2, 4294967293], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 9], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [">T5f_G", 13.910393349631075], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["a7z4794", 18.334187269043316], "fn": "default"}, "expect": {"ok": 187}}
+{"call": {"args": [0, 16.09757020620719], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["'/", null], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}

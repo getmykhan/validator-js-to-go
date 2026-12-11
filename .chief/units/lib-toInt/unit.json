@@ -1,0 +1,69 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/toInt.js"
+  ],
+  "target": "dest/lib_toint/lib_toint.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789abzxX -+.",
+                "max": 8
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "int": [
+                -2,
+                40
+              ]
+            },
+            "null",
+            {
+              "float": [
+                0,
+                20
+              ]
+            },
+            {
+              "int": [
+                4294967290,
+                4294967300
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
