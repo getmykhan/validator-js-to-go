@@ -1,0 +1,46 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isHSL.js"
+  ],
+  "target": "dest/lib_ishsl/lib_ishsl.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "hsla(),0123456789.%+-e /deg",
+                "max": 20
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

@@ -1,0 +1,43 @@
+{"fn": "default", "args": ["hsl(360,0000000000100%,000000100%)"]}
+{"fn": "default", "args": ["hsl(000010, 00000000001%, 00000040%)"]}
+{"fn": "default", "args": ["HSL(00000,0000000000100%,000000100%)"]}
+{"fn": "default", "args": ["hsL(0, 0%, 0%)"]}
+{"fn": "default", "args": ["hSl(  360  , 100%  , 100%   )"]}
+{"fn": "default", "args": ["Hsl(  00150  , 000099%  , 01%   )"]}
+{"fn": "default", "args": ["hsl(01080, 03%, 4%)"]}
+{"fn": "default", "args": ["hsl(-540, 03%, 4%)"]}
+{"fn": "default", "args": ["hsla(+540, 03%, 4%)"]}
+{"fn": "default", "args": ["hsla(+540, 03%, 4%, 500)"]}
+{"fn": "default", "args": ["hsl(+540deg, 03%, 4%, 500)"]}
+{"fn": "default", "args": ["hsl(+540gRaD, 03%, 4%, 500)"]}
+{"fn": "default", "args": ["hsl(+540.01e-98rad, 03%, 4%, 500)"]}
+{"fn": "default", "args": ["hsl(-540.5turn, 03%, 4%, 500)"]}
+{"fn": "default", "args": ["hsl(+540, 03%, 4%, 500e-01)"]}
+{"fn": "default", "args": ["hsl(+540, 03%, 4%, 500e+80)"]}
+{"fn": "default", "args": ["hsl(4.71239rad, 60%, 70%)"]}
+{"fn": "default", "args": ["hsl(270deg, 60%, 70%)"]}
+{"fn": "default", "args": ["hsl(200, +.1%, 62%, 1)"]}
+{"fn": "default", "args": ["hsl(270 60% 70%)"]}
+{"fn": "default", "args": ["hsl(200, +.1e-9%, 62e10%, 1)"]}
+{"fn": "default", "args": ["hsl(.75turn, 60%, 70%)"]}
+{"fn": "default", "args": ["hsl(200grad +.1% 62% / 1)"]}
+{"fn": "default", "args": ["hsl(270, 60%, 50%, .15)"]}
+{"fn": "default", "args": ["hsl(270, 60%, 50%, 15%)"]}
+{"fn": "default", "args": ["hsl(270 60% 50% / .15)"]}
+{"fn": "default", "args": ["hsl(270 60% 50% / 15%)"]}
+{"fn": "default", "args": ["hsl (360,0000000000100%,000000100%)"]}
+{"fn": "default", "args": ["hsl(0260, 100 %, 100%)"]}
+{"fn": "default", "args": ["hsl(0160, 100%, 100%, 100 %)"]}
+{"fn": "default", "args": ["hsl(-0160, 100%, 100a)"]}
+{"fn": "default", "args": ["hsl(-0160, 100%, 100)"]}
+{"fn": "default", "args": ["hsl(-0160 100%, 100%, )"]}
+{"fn": "default", "args": ["hsl(270 deg, 60%, 70%)"]}
+{"fn": "default", "args": ["hsl( deg, 60%, 70%)"]}
+{"fn": "default", "args": ["hsl(, 60%, 70%)"]}
+{"fn": "default", "args": ["hsl(3000deg, 70%)"]}
+{"fn": "default", "args": ["hsl(360,100%,50%)"]}
+{"fn": "default", "args": ["hsla(360, 100%, 50%, 0.5)"]}
+{"fn": "default", "args": ["hsl(360 100% 50%)"]}
+{"fn": "default", "args": ["hsl(360deg 100% 50% / 0.5)"]}
+{"fn": "default", "args": ["HSL( 1e2 , 3% , 4% )"]}
+{"fn": "default", "args": ["hsl(360,100%,50%) "]}
