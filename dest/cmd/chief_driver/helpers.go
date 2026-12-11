@@ -71,6 +71,18 @@ func arg(a []json.RawMessage, i int) any {
 	return jsValue(decode(a[i]))
 }
 
+// first is the first argument (nil when absent) and rest the arguments after it, as passed: len(rest) tells
+// how many were given, so a port can tell JS undefined (not passed) from null.
+func first(a []json.RawMessage) any { return arg(a, 0) }
+
+func rest(a []json.RawMessage) []any {
+	out := []any{}
+	for i := 1; i < len(a); i++ {
+		out = append(out, arg(a, i))
+	}
+	return out
+}
+
 // present reports whether the i-th argument was passed at all (JS undefined when it was not).
 // arg returns nil for both undefined and null; use present when the source tells them apart (default parameters, `=== undefined`).
 func present(a []json.RawMessage, i int) bool { return i < len(a) }
