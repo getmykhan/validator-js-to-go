@@ -1,0 +1,5 @@
+{"fn": "default", "args": ["abc", "^a"]}
+{"fn": "default", "args": ["abc"]}
+{"fn": "default", "args": ["abc", "B", "i"]}
+{"fn": "default", "args": ["abc", "b", null]}
+{"fn": "default", "args": ["abc", null]}

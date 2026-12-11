@@ -1,0 +1,75 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/matches.js"
+  ],
+  "target": "dest/lib_matches/lib_matches.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "abAB1.",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "ab.*|()^$",
+                "max": 4
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "enum": [
+            "",
+            "i",
+            "g",
+            "m",
+            "gi",
+            "s",
+            "z",
+            "gg"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
