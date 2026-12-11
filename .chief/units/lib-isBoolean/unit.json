@@ -1,0 +1,69 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isBoolean.js"
+  ],
+  "target": "dest/lib_isboolean/lib_isboolean.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "truefals10yesnoTRUE",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "loose": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            {
+              "record": {
+                "loose": {
+                  "int": [
+                    0,
+                    1
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

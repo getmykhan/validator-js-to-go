@@ -1,0 +1,29 @@
+{"fn": "default", "args": ["true"]}
+{"fn": "default", "args": ["false"]}
+{"fn": "default", "args": ["0"]}
+{"fn": "default", "args": ["1"]}
+{"fn": "default", "args": ["1.0"]}
+{"fn": "default", "args": ["0.0"]}
+{"fn": "default", "args": ["true "]}
+{"fn": "default", "args": ["False"]}
+{"fn": "default", "args": ["True"]}
+{"fn": "default", "args": ["yes"]}
+{"fn": "default", "args": ["true", {"loose": true}]}
+{"fn": "default", "args": ["True", {"loose": true}]}
+{"fn": "default", "args": ["TRUE", {"loose": true}]}
+{"fn": "default", "args": ["false", {"loose": true}]}
+{"fn": "default", "args": ["False", {"loose": true}]}
+{"fn": "default", "args": ["FALSE", {"loose": true}]}
+{"fn": "default", "args": ["0", {"loose": true}]}
+{"fn": "default", "args": ["1", {"loose": true}]}
+{"fn": "default", "args": ["yes", {"loose": true}]}
+{"fn": "default", "args": ["Yes", {"loose": true}]}
+{"fn": "default", "args": ["YES", {"loose": true}]}
+{"fn": "default", "args": ["no", {"loose": true}]}
+{"fn": "default", "args": ["No", {"loose": true}]}
+{"fn": "default", "args": ["NO", {"loose": true}]}
+{"fn": "default", "args": ["1.0", {"loose": true}]}
+{"fn": "default", "args": ["0.0", {"loose": true}]}
+{"fn": "default", "args": ["true ", {"loose": true}]}
+{"fn": "default", "args": [" false", {"loose": true}]}
+{"fn": "default", "args": ["YES"]}
