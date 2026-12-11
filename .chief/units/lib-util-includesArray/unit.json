@@ -1,0 +1,13 @@
+{
+  "kind": "module",
+  "sources": ["src/lib/util/includesArray.js"],
+  "target": "dest/lib_util_includesArray/lib_util_includesArray.go",
+  "api": {
+    "default": {"args": [
+      {"oneof": [{"list": {"int": [0, 4]}, "max": 5}, {"list": {"str": {"chars": "ab", "max": 2}}, "max": 5}, {"list": {"oneof": ["null", "bool", {"int": [0, 2]}]}, "max": 4}, "null", {"str": {"chars": "ab", "max": 3}}]},
+      {"oneof": [{"int": [0, 4]}, {"str": {"chars": "ab", "max": 2}}, "null", "bool"]}
+    ]}
+  },
+  "world": {},
+  "notes": ["from chief plan"]
+}
