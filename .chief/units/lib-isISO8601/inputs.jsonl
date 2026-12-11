@@ -1,0 +1,265 @@
+{"fn": "default", "args": ["2009-12T12:34"]}
+{"fn": "default", "args": ["2009"]}
+{"fn": "default", "args": ["2009-05-19"]}
+{"fn": "default", "args": ["20090519"]}
+{"fn": "default", "args": ["2009123"]}
+{"fn": "default", "args": ["2009-05"]}
+{"fn": "default", "args": ["2009-123"]}
+{"fn": "default", "args": ["2009-222"]}
+{"fn": "default", "args": ["2009-001"]}
+{"fn": "default", "args": ["2009-W01-1"]}
+{"fn": "default", "args": ["2009-W51-1"]}
+{"fn": "default", "args": ["2009-W511"]}
+{"fn": "default", "args": ["2009-W33"]}
+{"fn": "default", "args": ["2009W511"]}
+{"fn": "default", "args": ["2009-05-19 00:00"]}
+{"fn": "default", "args": ["2009-05-19 14"]}
+{"fn": "default", "args": ["2009-05-19 14:31"]}
+{"fn": "default", "args": ["2009-05-19 14:39:22"]}
+{"fn": "default", "args": ["2009-05-19T14:39Z"]}
+{"fn": "default", "args": ["2009-W21-2"]}
+{"fn": "default", "args": ["2009-W21-2T01:22"]}
+{"fn": "default", "args": ["2009-139"]}
+{"fn": "default", "args": ["2009-05-19 14:39:22-06:00"]}
+{"fn": "default", "args": ["2009-05-19 14:39:22+0600"]}
+{"fn": "default", "args": ["2009-05-19 14:39:22-01"]}
+{"fn": "default", "args": ["20090621T0545Z"]}
+{"fn": "default", "args": ["2007-04-06T00:00"]}
+{"fn": "default", "args": ["2007-04-05T24:00"]}
+{"fn": "default", "args": ["2010-02-18T16:23:48.5"]}
+{"fn": "default", "args": ["2010-02-18T16:23:48,444"]}
+{"fn": "default", "args": ["2010-02-18T16:23:48,3-06:00"]}
+{"fn": "default", "args": ["2010-02-18T16:23.4"]}
+{"fn": "default", "args": ["2010-02-18T16:23,25"]}
+{"fn": "default", "args": ["2010-02-18T16:23.33+0600"]}
+{"fn": "default", "args": ["2010-02-18T16.23334444"]}
+{"fn": "default", "args": ["2010-02-18T16,2283"]}
+{"fn": "default", "args": ["2009-05-19 143922.500"]}
+{"fn": "default", "args": ["2009-05-19 1439,55"]}
+{"fn": "default", "args": ["2009-10-10"]}
+{"fn": "default", "args": ["2020-366"]}
+{"fn": "default", "args": ["2000-366"]}
+{"fn": "default", "args": ["200905"]}
+{"fn": "default", "args": ["2009367"]}
+{"fn": "default", "args": ["2009-"]}
+{"fn": "default", "args": ["2007-04-05T24:50"]}
+{"fn": "default", "args": ["2009-000"]}
+{"fn": "default", "args": ["2009-M511"]}
+{"fn": "default", "args": ["2009M511"]}
+{"fn": "default", "args": ["2009-05-19T14a39r"]}
+{"fn": "default", "args": ["2009-05-19T14:3924"]}
+{"fn": "default", "args": ["2009-0519"]}
+{"fn": "default", "args": ["2009-05-1914:39"]}
+{"fn": "default", "args": ["2009-05-19 14:"]}
+{"fn": "default", "args": ["2009-05-19r14:39"]}
+{"fn": "default", "args": ["2009-05-19 14a39a22"]}
+{"fn": "default", "args": ["200912-01"]}
+{"fn": "default", "args": ["2009-05-19 14:39:22+06a00"]}
+{"fn": "default", "args": ["2009-05-19 146922.500"]}
+{"fn": "default", "args": ["2010-02-18T16.5:23.35:48"]}
+{"fn": "default", "args": ["2010-02-18T16:23.35:48"]}
+{"fn": "default", "args": ["2010-02-18T16:23.35:48.45"]}
+{"fn": "default", "args": ["2009-05-19 14.5.44"]}
+{"fn": "default", "args": ["2010-02-18T16:23.33.600"]}
+{"fn": "default", "args": ["2010-02-18T16,25:23:48,444"]}
+{"fn": "default", "args": ["2010-13-1"]}
+{"fn": "default", "args": ["nonsense2021-01-01T00:00:00Z"]}
+{"fn": "default", "args": ["2021-01-01T00:00:00Znonsense"]}
+{"fn": "default", "args": ["2009-12T12:34", {"strict": true}]}
+{"fn": "default", "args": ["2009", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19", {"strict": true}]}
+{"fn": "default", "args": ["20090519", {"strict": true}]}
+{"fn": "default", "args": ["2009123", {"strict": true}]}
+{"fn": "default", "args": ["2009-05", {"strict": true}]}
+{"fn": "default", "args": ["2009-123", {"strict": true}]}
+{"fn": "default", "args": ["2009-222", {"strict": true}]}
+{"fn": "default", "args": ["2009-001", {"strict": true}]}
+{"fn": "default", "args": ["2009-W01-1", {"strict": true}]}
+{"fn": "default", "args": ["2009-W51-1", {"strict": true}]}
+{"fn": "default", "args": ["2009-W511", {"strict": true}]}
+{"fn": "default", "args": ["2009-W33", {"strict": true}]}
+{"fn": "default", "args": ["2009W511", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 00:00", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 14", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 14:31", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19T14:39Z", {"strict": true}]}
+{"fn": "default", "args": ["2009-W21-2", {"strict": true}]}
+{"fn": "default", "args": ["2009-W21-2T01:22", {"strict": true}]}
+{"fn": "default", "args": ["2009-139", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22-06:00", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22+0600", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22-01", {"strict": true}]}
+{"fn": "default", "args": ["20090621T0545Z", {"strict": true}]}
+{"fn": "default", "args": ["2007-04-06T00:00", {"strict": true}]}
+{"fn": "default", "args": ["2007-04-05T24:00", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23:48.5", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23:48,444", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23:48,3-06:00", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23.4", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23,25", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23.33+0600", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16.23334444", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16,2283", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 143922.500", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 1439,55", {"strict": true}]}
+{"fn": "default", "args": ["2009-10-10", {"strict": true}]}
+{"fn": "default", "args": ["2020-366", {"strict": true}]}
+{"fn": "default", "args": ["2000-366", {"strict": true}]}
+{"fn": "default", "args": ["200905", {"strict": true}]}
+{"fn": "default", "args": ["2009367", {"strict": true}]}
+{"fn": "default", "args": ["2009-", {"strict": true}]}
+{"fn": "default", "args": ["2007-04-05T24:50", {"strict": true}]}
+{"fn": "default", "args": ["2009-000", {"strict": true}]}
+{"fn": "default", "args": ["2009-M511", {"strict": true}]}
+{"fn": "default", "args": ["2009M511", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19T14a39r", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19T14:3924", {"strict": true}]}
+{"fn": "default", "args": ["2009-0519", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-1914:39", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 14:", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19r14:39", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 14a39a22", {"strict": true}]}
+{"fn": "default", "args": ["200912-01", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22+06a00", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 146922.500", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16.5:23.35:48", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23.35:48", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23.35:48.45", {"strict": true}]}
+{"fn": "default", "args": ["2009-05-19 14.5.44", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23.33.600", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-18T16,25:23:48,444", {"strict": true}]}
+{"fn": "default", "args": ["2010-13-1", {"strict": true}]}
+{"fn": "default", "args": ["nonsense2021-01-01T00:00:00Z", {"strict": true}]}
+{"fn": "default", "args": ["2021-01-01T00:00:00Znonsense", {"strict": true}]}
+{"fn": "default", "args": ["2000-02-29", {"strict": true}]}
+{"fn": "default", "args": ["2400-366", {"strict": true}]}
+{"fn": "default", "args": ["2010-02-30", {"strict": true}]}
+{"fn": "default", "args": ["2009-02-29", {"strict": true}]}
+{"fn": "default", "args": ["2009-366", {"strict": true}]}
+{"fn": "default", "args": ["2019-02-31", {"strict": true}]}
+{"fn": "default", "args": ["2009-12T12:34", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19", {"strictSeparator": true}]}
+{"fn": "default", "args": ["20090519", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009123", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-123", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-222", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-001", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-W01-1", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-W51-1", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-W511", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-W33", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009W511", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19T14:39Z", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-W21-2", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-W21-2T01:22", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-139", {"strictSeparator": true}]}
+{"fn": "default", "args": ["20090621T0545Z", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2007-04-06T00:00", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2007-04-05T24:00", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23:48.5", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23:48,444", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23:48,3-06:00", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23.4", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23,25", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23.33+0600", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16.23334444", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16,2283", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-10-10", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2020-366", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2000-366", {"strictSeparator": true}]}
+{"fn": "default", "args": ["200905", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009367", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2007-04-05T24:50", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-000", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-M511", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009M511", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19T14a39r", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19T14:3924", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-0519", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-1914:39", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19r14:39", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14a39a22", {"strictSeparator": true}]}
+{"fn": "default", "args": ["200912-01", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22+06a00", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 146922.500", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16.5:23.35:48", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23.35:48", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23.35:48.45", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14.5.44", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16:23.33.600", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-18T16,25:23:48,444", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2010-13-1", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 00:00", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:31", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22-06:00", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22+0600", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22-01", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2000-02-29", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-123", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-222", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2020-366", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2400-366", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2010-02-30", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-02-29", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-366", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2019-02-31", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:31", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22-06:00", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22+0600", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19 14:39:22-01", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19T14:39:22Z"]}
+{"fn": "default", "args": ["2009-05-19T14:39:22+0200"]}
+{"fn": "default", "args": ["2009-05-19T14:39:22.123456-05:30"]}
+{"fn": "default", "args": ["2009139"]}
+{"fn": "default", "args": ["2008-366"]}
+{"fn": "default", "args": ["2009-366"]}
+{"fn": "default", "args": ["2009-02-30"]}
+{"fn": "default", "args": ["2009-13-01"]}
+{"fn": "default", "args": ["2009-02-29T10:00"]}
+{"fn": "default", "args": ["2012-02-29"]}
+{"fn": "default", "args": ["2000-02-29"]}
+{"fn": "default", "args": ["1900-02-29"]}
+{"fn": "default", "args": ["2009-05-19T24:00"]}
+{"fn": "default", "args": ["2009-05-19T24:01"]}
+{"fn": "default", "args": ["+002009-05-19"]}
+{"fn": "default", "args": ["-2009-05-19"]}
+{"fn": "default", "args": ["2009-05-19T14"]}
+{"fn": "default", "args": ["2009-05-19\n"]}
+{"fn": "default", "args": ["2009-05-19 14:39:22", null]}
+{"fn": "default", "args": ["2009-05-19 14:39:22", {}]}
+{"fn": "default", "args": ["2009-02-30", {"strict": true}]}
+{"fn": "default", "args": ["2009-02-30", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-02-30", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-02-30", null]}
+{"fn": "default", "args": ["2009-02-30", {}]}
+{"fn": "default", "args": ["2009-02-29", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-02-29", null]}
+{"fn": "default", "args": ["2009-02-29", {}]}
+{"fn": "default", "args": ["2009-366", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2009-366", null]}
+{"fn": "default", "args": ["2009-366", {}]}
+{"fn": "default", "args": ["2008-366", {"strict": true}]}
+{"fn": "default", "args": ["2008-366", {"strictSeparator": true}]}
+{"fn": "default", "args": ["2008-366", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2008-366", null]}
+{"fn": "default", "args": ["2008-366", {}]}
+{"fn": "default", "args": ["20090229", {"strict": true}]}
+{"fn": "default", "args": ["20090229", {"strictSeparator": true}]}
+{"fn": "default", "args": ["20090229", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["20090229", null]}
+{"fn": "default", "args": ["20090229", {}]}
+{"fn": "default", "args": ["2009-05-19", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-05-19", null]}
+{"fn": "default", "args": ["2009-05-19", {}]}
+{"fn": "default", "args": ["2009-W21-2", {"strict": true, "strictSeparator": true}]}
+{"fn": "default", "args": ["2009-W21-2", null]}
+{"fn": "default", "args": ["2009-W21-2", {}]}

@@ -1,0 +1,417 @@
+{"$chief": {"elapsed_ns": 2223496, "source": "src/lib/isISO8601.js", "source_sha256": "624f9bf920aa350c69f2bba6f4e2db3c22438ba93824f355144eedcbede567b4", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"call": {"args": ["2009-12T12:34"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20090519"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009123"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-123"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-222"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-001"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W01-1"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W51-1"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W511"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W33"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009W511"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 00:00"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:31"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:39:22"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19T14:39Z"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W21-2"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W21-2T01:22"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-139"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:39:22-06:00"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:39:22+0600"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:39:22-01"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20090621T0545Z"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2007-04-06T00:00"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2007-04-05T24:00"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23:48.5"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23:48,444"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23:48,3-06:00"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23.4"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23,25"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23.33+0600"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16.23334444"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16,2283"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 143922.500"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 1439,55"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-10-10"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2020-366"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2000-366"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["200905"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009367"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2007-04-05T24:50"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-000"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-M511"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009M511"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19T14a39r"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19T14:3924"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-0519"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-1914:39"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19r14:39"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14a39a22"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["200912-01"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22+06a00"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 146922.500"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16.5:23.35:48"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16:23.35:48"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16:23.35:48.45"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14.5.44"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16:23.33.600"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16,25:23:48,444"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-13-1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["nonsense2021-01-01T00:00:00Z"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2021-01-01T00:00:00Znonsense"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-12T12:34", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20090519", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009123", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-123", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-222", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-001", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W01-1", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W51-1", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W511", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W33", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009W511", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 00:00", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:31", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:39:22", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19T14:39Z", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W21-2", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W21-2T01:22", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-139", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:39:22-06:00", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:39:22+0600", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:39:22-01", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20090621T0545Z", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2007-04-06T00:00", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2007-04-05T24:00", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23:48.5", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23:48,444", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23:48,3-06:00", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23.4", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23,25", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23.33+0600", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16.23334444", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16,2283", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 143922.500", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 1439,55", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-10-10", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2020-366", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2000-366", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["200905", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009367", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2007-04-05T24:50", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-000", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-M511", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009M511", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19T14a39r", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19T14:3924", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-0519", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-1914:39", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19r14:39", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14a39a22", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["200912-01", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22+06a00", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 146922.500", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16.5:23.35:48", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16:23.35:48", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16:23.35:48.45", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14.5.44", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16:23.33.600", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16,25:23:48,444", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-13-1", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["nonsense2021-01-01T00:00:00Z", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2021-01-01T00:00:00Znonsense", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2000-02-29", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2400-366", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-30", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-02-29", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-366", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2019-02-31", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-12T12:34", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20090519", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009123", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-123", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-222", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-001", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W01-1", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W51-1", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W511", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W33", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009W511", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19T14:39Z", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W21-2", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W21-2T01:22", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-139", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20090621T0545Z", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2007-04-06T00:00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2007-04-05T24:00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23:48.5", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23:48,444", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23:48,3-06:00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23.4", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23,25", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16:23.33+0600", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16.23334444", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-18T16,2283", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-10-10", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2020-366", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2000-366", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["200905", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009367", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2007-04-05T24:50", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-000", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-M511", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009M511", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19T14a39r", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19T14:3924", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-0519", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-1914:39", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19r14:39", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14a39a22", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["200912-01", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22+06a00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 146922.500", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16.5:23.35:48", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16:23.35:48", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16:23.35:48.45", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14.5.44", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16:23.33.600", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-02-18T16,25:23:48,444", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-13-1", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 00:00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:31", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22-06:00", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22+0600", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22-01", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2000-02-29", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-123", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-222", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2020-366", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2400-366", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2010-02-30", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-02-29", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-366", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2019-02-31", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:31", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22-06:00", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22+0600", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19 14:39:22-01", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-05-19T14:39:22Z"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19T14:39:22+0200"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19T14:39:22.123456-05:30"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009139"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2008-366"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-366"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-02-30"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-13-01"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-02-29T10:00"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2012-02-29"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2000-02-29"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1900-02-29"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19T24:00"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19T24:01"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+002009-05-19"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-2009-05-19"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19T14"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19\n"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19 14:39:22", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2009-05-19 14:39:22", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-02-30", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-02-30", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-02-30", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2009-02-30", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2009-02-30", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-02-29", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-02-29", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2009-02-29", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-366", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-366", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2009-366", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2008-366", {"strict": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2008-366", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2008-366", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2008-366", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2008-366", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20090229", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["20090229", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["20090229", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["20090229", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["20090229", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-05-19", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2009-05-19", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W21-2", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2009-W21-2", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2009-W21-2", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\u00b2\u01302", {"strict": false, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["[k4+E$", {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["n4a*", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1N", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["u\\sL", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {"strict": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u4e2dtOe\u0301h", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00c98}'(", {"strict": false, "strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["e\u0301\u0130y", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, true], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["`", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Z4.74", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {"strict": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["r", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u03a9(/\u00b2", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1193+6", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, true], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"strictSeparator": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["D-oz[", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7 +73 -5:ZT9,49.", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["5\r\n", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["e\u0301Cu", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["OC", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {"strict": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [null, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ys", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["!I>", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"strictSeparator": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, {"strict": false, "strictSeparator": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, true], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, false], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [":1115+-", {"strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4W.21W-,-.-:", {"strict": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["71605", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["[Jz/i6", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"strict": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [".:+002", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Yo\u0627\ud83d\ude00?x", {"strict": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["U^y&?Q", {"strict": false, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"strictSeparator": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["WWZ877W..3", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"strict": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["56539.1 Z02", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, {"strict": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"strict": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(WA", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, {"strictSeparator": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["_Y", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["@i\tf*1", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["26.27:5-9Z", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["| (h)Y", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["u}{dzQ", {"strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3", {"strict": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Q3dC", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2T.+", {"strict": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["13513", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["uRiP(", {"strict": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".3:T-7.T59-66-", {"strict": false, "strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["?{L7", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Yba\u0130", {"strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, false], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["L", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"strictSeparator": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Z+h", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["H", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Pe\u0301\u0627g", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["[4 3gA", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Fb2>k", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["%:", {"strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"strict": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["I", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["TcZs\\\u4e2d", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" .", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00b2", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["]", {"strict": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"strict": false, "strictSeparator": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [".99:3+T4160,574Z", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hAmd@", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\t`th\u200b\ud83d\udc4d\ud83c\udffd", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [",9643022+", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["03T73-:75W9.746W", {"strict": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u200b\u00e9\tf", {"strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["'_", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["40298+:0++", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" ", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"strict": false, "strictSeparator": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0 ZZ6+W 334Z6-", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2,6", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["s\t\u0663\ufb01\u00df:", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["76T966-1.T:", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["S", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["T+1+09-2", {"strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+.6  62W, ", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, false], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["n", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["];_", {"strict": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ZW-:719WZT927", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u03a9/\ufb01\ufb01\u4e2d", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\\\u00a0\u00b2\u0663u}", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["BQr", {"strict": false, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["~%AV&Z", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["y0Yo8", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"strict": false, "strictSeparator": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["7.8 W.29158,-. 1", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["f#3mi", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ygM\u00b2[W", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, true], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\ufb01", {"strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" 4", {"strict": false, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ZJFw\u0663", {"strict": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\r\n", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Cp", {"strict": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["l", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JN_>", {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [":", {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, false], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Bz", {"strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["..4,5,5Z+1Z0.65-", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\r\n*v", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["R.\u0131\r\n\ufb01)", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [":0:", {"strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [null, {"strict": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["j\u200bh\u0130c\ud83d\ude00", false], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2-2W4T149Z8", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["?>", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["--T.+", true], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-8,1T99+", {"strict": true, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"strict": false, "strictSeparator": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9T51:3- 689", {"strict": true, "strictSeparator": false}], "fn": "default"}, "expect": {"ok": false}}

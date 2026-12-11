@@ -1,0 +1,71 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isISO8601.js"
+  ],
+  "target": "dest/lib_isiso8601/lib_isiso8601.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789-:TZ+W., ",
+                "max": 16
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "strict": "bool",
+                "strictSeparator": "bool"
+              }
+            },
+            {
+              "record": {
+                "strict": "bool"
+              }
+            },
+            {
+              "record": {
+                "strictSeparator": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "null",
+            "bool"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
