@@ -1,0 +1,667 @@
+{"fn": "default", "args": ["-$10,123.45"]}
+{"fn": "default", "args": ["$10,123.45"]}
+{"fn": "default", "args": ["$10123.45"]}
+{"fn": "default", "args": ["10,123.45"]}
+{"fn": "default", "args": ["10123.45"]}
+{"fn": "default", "args": ["10,123"]}
+{"fn": "default", "args": ["1,123,456"]}
+{"fn": "default", "args": ["1123456"]}
+{"fn": "default", "args": ["1.39"]}
+{"fn": "default", "args": [".03"]}
+{"fn": "default", "args": ["0.10"]}
+{"fn": "default", "args": ["$0.10"]}
+{"fn": "default", "args": ["-$0.01"]}
+{"fn": "default", "args": ["-$.99"]}
+{"fn": "default", "args": ["$100,234,567.89"]}
+{"fn": "default", "args": ["$10,123"]}
+{"fn": "default", "args": ["-10123"]}
+{"fn": "default", "args": ["1.234"]}
+{"fn": "default", "args": ["$1.1"]}
+{"fn": "default", "args": ["$ 32.50"]}
+{"fn": "default", "args": ["500$"]}
+{"fn": "default", "args": [".0001"]}
+{"fn": "default", "args": ["$.001"]}
+{"fn": "default", "args": ["$0.001"]}
+{"fn": "default", "args": ["12,34.56"]}
+{"fn": "default", "args": ["123456,123,123456"]}
+{"fn": "default", "args": ["123,4"]}
+{"fn": "default", "args": [",123"]}
+{"fn": "default", "args": ["$-,123"]}
+{"fn": "default", "args": ["$"]}
+{"fn": "default", "args": ["."]}
+{"fn": "default", "args": [","]}
+{"fn": "default", "args": ["00"]}
+{"fn": "default", "args": ["$-"]}
+{"fn": "default", "args": ["$-,."]}
+{"fn": "default", "args": ["-"]}
+{"fn": "default", "args": ["-$"]}
+{"fn": "default", "args": [""]}
+{"fn": "default", "args": ["- $"]}
+{"fn": "default", "args": ["-$10,123", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$10,123", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$10123", {"allow_decimal": false}]}
+{"fn": "default", "args": ["10,123", {"allow_decimal": false}]}
+{"fn": "default", "args": ["10123", {"allow_decimal": false}]}
+{"fn": "default", "args": ["1,123,456", {"allow_decimal": false}]}
+{"fn": "default", "args": ["1123456", {"allow_decimal": false}]}
+{"fn": "default", "args": ["1", {"allow_decimal": false}]}
+{"fn": "default", "args": ["0", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$0", {"allow_decimal": false}]}
+{"fn": "default", "args": ["-$0", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$100,234,567", {"allow_decimal": false}]}
+{"fn": "default", "args": ["-10123", {"allow_decimal": false}]}
+{"fn": "default", "args": ["-$10,123.45", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$10,123.45", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$10123.45", {"allow_decimal": false}]}
+{"fn": "default", "args": ["10,123.45", {"allow_decimal": false}]}
+{"fn": "default", "args": ["10123.45", {"allow_decimal": false}]}
+{"fn": "default", "args": ["1.39", {"allow_decimal": false}]}
+{"fn": "default", "args": [".03", {"allow_decimal": false}]}
+{"fn": "default", "args": ["0.10", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$0.10", {"allow_decimal": false}]}
+{"fn": "default", "args": ["-$0.01", {"allow_decimal": false}]}
+{"fn": "default", "args": ["-$.99", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$100,234,567.89", {"allow_decimal": false}]}
+{"fn": "default", "args": ["1.234", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$1.1", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$ 32.50", {"allow_decimal": false}]}
+{"fn": "default", "args": [".0001", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$.001", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$0.001", {"allow_decimal": false}]}
+{"fn": "default", "args": ["12,34.56", {"allow_decimal": false}]}
+{"fn": "default", "args": ["123,4", {"allow_decimal": false}]}
+{"fn": "default", "args": [",123", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$-,123", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$", {"allow_decimal": false}]}
+{"fn": "default", "args": [".", {"allow_decimal": false}]}
+{"fn": "default", "args": [",", {"allow_decimal": false}]}
+{"fn": "default", "args": ["00", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$-", {"allow_decimal": false}]}
+{"fn": "default", "args": ["$-,.", {"allow_decimal": false}]}
+{"fn": "default", "args": ["-", {"allow_decimal": false}]}
+{"fn": "default", "args": ["-$", {"allow_decimal": false}]}
+{"fn": "default", "args": ["", {"allow_decimal": false}]}
+{"fn": "default", "args": ["- $", {"allow_decimal": false}]}
+{"fn": "default", "args": ["-$10,123.45", {"require_decimal": true}]}
+{"fn": "default", "args": ["$10,123.45", {"require_decimal": true}]}
+{"fn": "default", "args": ["$10123.45", {"require_decimal": true}]}
+{"fn": "default", "args": ["10,123.45", {"require_decimal": true}]}
+{"fn": "default", "args": ["10123.45", {"require_decimal": true}]}
+{"fn": "default", "args": ["10,123.00", {"require_decimal": true}]}
+{"fn": "default", "args": ["1.39", {"require_decimal": true}]}
+{"fn": "default", "args": [".03", {"require_decimal": true}]}
+{"fn": "default", "args": ["0.10", {"require_decimal": true}]}
+{"fn": "default", "args": ["$0.10", {"require_decimal": true}]}
+{"fn": "default", "args": ["-$0.01", {"require_decimal": true}]}
+{"fn": "default", "args": ["-$.99", {"require_decimal": true}]}
+{"fn": "default", "args": ["$100,234,567.89", {"require_decimal": true}]}
+{"fn": "default", "args": ["$10,123", {"require_decimal": true}]}
+{"fn": "default", "args": ["10,123", {"require_decimal": true}]}
+{"fn": "default", "args": ["-10123", {"require_decimal": true}]}
+{"fn": "default", "args": ["1,123,456", {"require_decimal": true}]}
+{"fn": "default", "args": ["1123456", {"require_decimal": true}]}
+{"fn": "default", "args": ["1.234", {"require_decimal": true}]}
+{"fn": "default", "args": ["$1.1", {"require_decimal": true}]}
+{"fn": "default", "args": ["$ 32.50", {"require_decimal": true}]}
+{"fn": "default", "args": ["500$", {"require_decimal": true}]}
+{"fn": "default", "args": [".0001", {"require_decimal": true}]}
+{"fn": "default", "args": ["$.001", {"require_decimal": true}]}
+{"fn": "default", "args": ["$0.001", {"require_decimal": true}]}
+{"fn": "default", "args": ["12,34.56", {"require_decimal": true}]}
+{"fn": "default", "args": ["123456,123,123456", {"require_decimal": true}]}
+{"fn": "default", "args": ["123,4", {"require_decimal": true}]}
+{"fn": "default", "args": [",123", {"require_decimal": true}]}
+{"fn": "default", "args": ["$-,123", {"require_decimal": true}]}
+{"fn": "default", "args": ["$", {"require_decimal": true}]}
+{"fn": "default", "args": [".", {"require_decimal": true}]}
+{"fn": "default", "args": [",", {"require_decimal": true}]}
+{"fn": "default", "args": ["00", {"require_decimal": true}]}
+{"fn": "default", "args": ["$-", {"require_decimal": true}]}
+{"fn": "default", "args": ["$-,.", {"require_decimal": true}]}
+{"fn": "default", "args": ["-", {"require_decimal": true}]}
+{"fn": "default", "args": ["-$", {"require_decimal": true}]}
+{"fn": "default", "args": ["", {"require_decimal": true}]}
+{"fn": "default", "args": ["- $", {"require_decimal": true}]}
+{"fn": "default", "args": ["-$10,123.4", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$10,123.454", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$10123.452", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["10,123.453", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["10123.450", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["10,123", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["1,123,456", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["1123456", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["1.3", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": [".030", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["0.100", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$0.1", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["-$0.0", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["-$.9", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$100,234,567.893", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$10,123", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["10,123.123", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["-10123.1", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["1.23", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$1.13322", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$ 32.50", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["500$", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": [".0001", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$.01", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$0.01", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["12,34.56", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["123456,123,123456", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["123,4", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": [",123", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$-,123", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": [".", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": [",", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["00", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$-", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["$-,.", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["-", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["-$", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["- $", {"digits_after_decimal": [1, 3]}]}
+{"fn": "default", "args": ["-$10,123.45", {"require_symbol": true}]}
+{"fn": "default", "args": ["$10,123.45", {"require_symbol": true}]}
+{"fn": "default", "args": ["$10123.45", {"require_symbol": true}]}
+{"fn": "default", "args": ["$10,123", {"require_symbol": true}]}
+{"fn": "default", "args": ["$1,123,456", {"require_symbol": true}]}
+{"fn": "default", "args": ["$1123456", {"require_symbol": true}]}
+{"fn": "default", "args": ["$1.39", {"require_symbol": true}]}
+{"fn": "default", "args": ["$.03", {"require_symbol": true}]}
+{"fn": "default", "args": ["$0.10", {"require_symbol": true}]}
+{"fn": "default", "args": ["-$0.01", {"require_symbol": true}]}
+{"fn": "default", "args": ["-$.99", {"require_symbol": true}]}
+{"fn": "default", "args": ["$100,234,567.89", {"require_symbol": true}]}
+{"fn": "default", "args": ["-$10123", {"require_symbol": true}]}
+{"fn": "default", "args": ["1.234", {"require_symbol": true}]}
+{"fn": "default", "args": ["$1.234", {"require_symbol": true}]}
+{"fn": "default", "args": ["1.1", {"require_symbol": true}]}
+{"fn": "default", "args": ["$1.1", {"require_symbol": true}]}
+{"fn": "default", "args": ["$ 32.50", {"require_symbol": true}]}
+{"fn": "default", "args": [" 32.50", {"require_symbol": true}]}
+{"fn": "default", "args": ["500", {"require_symbol": true}]}
+{"fn": "default", "args": ["10,123,456", {"require_symbol": true}]}
+{"fn": "default", "args": [".0001", {"require_symbol": true}]}
+{"fn": "default", "args": ["$.001", {"require_symbol": true}]}
+{"fn": "default", "args": ["$0.001", {"require_symbol": true}]}
+{"fn": "default", "args": ["1,234.56", {"require_symbol": true}]}
+{"fn": "default", "args": ["123456,123,123456", {"require_symbol": true}]}
+{"fn": "default", "args": ["$123456,123,123456", {"require_symbol": true}]}
+{"fn": "default", "args": ["123.4", {"require_symbol": true}]}
+{"fn": "default", "args": ["$123.4", {"require_symbol": true}]}
+{"fn": "default", "args": [",123", {"require_symbol": true}]}
+{"fn": "default", "args": ["$,123", {"require_symbol": true}]}
+{"fn": "default", "args": ["$-,123", {"require_symbol": true}]}
+{"fn": "default", "args": ["$", {"require_symbol": true}]}
+{"fn": "default", "args": [".", {"require_symbol": true}]}
+{"fn": "default", "args": ["$.", {"require_symbol": true}]}
+{"fn": "default", "args": [",", {"require_symbol": true}]}
+{"fn": "default", "args": ["$,", {"require_symbol": true}]}
+{"fn": "default", "args": ["00", {"require_symbol": true}]}
+{"fn": "default", "args": ["$00", {"require_symbol": true}]}
+{"fn": "default", "args": ["$-", {"require_symbol": true}]}
+{"fn": "default", "args": ["$-,.", {"require_symbol": true}]}
+{"fn": "default", "args": ["-", {"require_symbol": true}]}
+{"fn": "default", "args": ["-$", {"require_symbol": true}]}
+{"fn": "default", "args": ["", {"require_symbol": true}]}
+{"fn": "default", "args": ["$ ", {"require_symbol": true}]}
+{"fn": "default", "args": ["- $", {"require_symbol": true}]}
+{"fn": "default", "args": ["123,456.78", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["-123,456.78", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥6,954,231", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥-6,954,231", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥10.03", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥-10.03", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["10.03", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["1.39", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": [".03", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["0.10", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥-10567.01", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥0.01", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥1,234,567.89", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥10,123", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥-10,123", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥-10,123.45", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["10,123", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["10123", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥-100", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["1.234", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥1.1", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["5,00", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": [".0001", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥.001", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥0.001", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["12,34.56", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["123456,123,123456", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["123 456", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": [",123", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥-,123", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": [" ", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥-", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["¥-,.", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["-", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["- ¥", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["-¥", {"symbol": "¥", "negative_sign_before_digits": true}]}
+{"fn": "default", "args": ["$10,123.45-", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$10,123.45", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$10123.45", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["10,123.45", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["10123.45", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["10,123", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["1,123,456", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["1123456", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["1.39", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": [".03", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["0.10", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$0.10", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$0.01-", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$.99-", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$100,234,567.89", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$10,123", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["10123-", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["-123", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["1.234", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$1.1", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$ 32.50", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["500$", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": [".0001", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$.001", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$0.001", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["12,34.56", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["123456,123,123456", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["123,4", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": [",123", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$-,123", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": [".", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": [",", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["00", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$-", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["$-,.", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["-", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["-$", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["- $", {"negative_sign_after_digits": true}]}
+{"fn": "default", "args": ["123,456.78", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥6,954,231", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥10.03", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["10.03", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["1.39", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": [".03", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["0.10", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥0.01", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥1,234,567.89", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥10,123", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["10,123", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["10123", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥100", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["1.234", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["-123,456.78", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥-6,954,231", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥-10.03", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥-10567.01", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥1.1", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥-10,123", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥-10,123.45", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["5,00", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥-100", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": [".0001", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥.001", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥-.001", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥0.001", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["12,34.56", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["123456,123,123456", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["123 456", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": [",123", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥-,123", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": [" ", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥-", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["¥-,.", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["-", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["- ¥", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["-¥", {"symbol": "¥", "allow_negatives": false}]}
+{"fn": "default", "args": ["123 456,78", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["-10 123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R-10 123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R 6 954 231", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R10,03", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["10,03", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["1,39", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": [",03", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["0,10", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R10567,01", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R0,01", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R1 234 567,89", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R10 123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R 10 123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R 10123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R-10123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["10 123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["10123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["1,234", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R -10123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R- 10123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R,1", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": [",0001", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R,001", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R0,001", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["12 34,56", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["123456 123 123456", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": [" 123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["- 123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["123 ", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": [" ", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R- .1", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R-", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["-", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["-R 10123", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R00", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["R -", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["-R", {"symbol": "R", "negative_sign_before_digits": true, "thousands_separator": " ", "decimal_separator": ",", "allow_negative_sign_placeholder": true}]}
+{"fn": "default", "args": ["123.456,78", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-123.456,78", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€6.954.231", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-€6.954.231", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€ 896.954.231", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-€ 896.954.231", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["16.954.231", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-16.954.231", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€10,03", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-€10,03", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["10,03", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-10,03", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-1,39", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [",03", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["0,10", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-€10567,01", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-€ 10567,01", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€ 0,01", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€1.234.567,89", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€10.123", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["10.123", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-€10.123", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€ 10.123", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€ 10123", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-10123", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["1,234", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€ 1,1", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["50#,50", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["123,@€ ", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€€500", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [",0001", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€ ,001", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€0,001", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["12.34,56", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["123456.123.123456", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€123€", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [" ", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [" €", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€ ", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€€", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [" 123", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["- 123", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [".123", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-€.123", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["123 ", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€-", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["- €", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["€ - ", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["- ", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-€", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["123.456,78", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-123.456,78", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["6.954.231 €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-6.954.231 €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["896.954.231", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-896.954.231", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["16.954.231", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-16.954.231", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["10,03€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-10,03€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["10,03", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-10,03", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["1,39", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": [",03", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-,03", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-,03 €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-,03€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["0,10", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["10567,01€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["0,01 €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["1.234.567,89€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["10.123€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["10.123", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["10.123 €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["10123 €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["10123", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["1,234", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["1,1 €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": [",0001", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": [",001 €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["0,001€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["12.34,56", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["123456.123.123456", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["€123€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": [" ", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": [" €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["€ ", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": [" 123", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["- 123", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": [".123", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-.123€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-.123 €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["123 ", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-€", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["- €", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["-", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["- ", {"symbol": "€", "thousands_separator": ".", "symbol_after_digits": true, "decimal_separator": ",", "allow_space_after_digits": true}]}
+{"fn": "default", "args": ["123.456,78", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-10.123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. -10.123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.-10.123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 6.954.231", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.10,03", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. -10,03", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["10,03", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["1,39", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [",03", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["0,10", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 10567,01", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 0,01", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 1.234.567,89", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. -1.234.567,89", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["10.123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 10.123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.10.123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["10123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.-10123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["1,234", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.  -10123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.,1", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [",0001", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. ,001", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.0,001", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["12.34,56", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["123456.123.123456", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [".123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.-.123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. -.123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["- 123", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["123 ", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [" ", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [" kr.", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. ", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.-", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. -", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. - ", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [" - ", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["- kr.", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-kr.", {"symbol": "kr.", "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["123.456,78", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["10.123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 10.123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.10.123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 6.954.231", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.10,03", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 10,03", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["10,03", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["1,39", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [",03", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["0,10", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 10567,01", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 0,01", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. 1.234.567,89", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.1.234.567,89", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["10123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.10123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["1,234", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-10.123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. -10.123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. -1.234.567,89", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.-10123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.  -10123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.-10.123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. -10,03", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.,1", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [",0001", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. ,001", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.0,001", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["12.34,56", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["123456.123.123456", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [".123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.-.123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. -.123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["- 123", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["123 ", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [" ", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [" kr.", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. ", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr.-", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. -", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["kr. - ", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": [" - ", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["- kr.", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["-kr.", {"symbol": "kr.", "allow_negatives": false, "negative_sign_before_digits": true, "thousands_separator": ".", "decimal_separator": ",", "allow_space_after_symbol": true}]}
+{"fn": "default", "args": ["1,234", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["(1,234)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["($6,954,231)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$10.03", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["(10.03)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["($10.03)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["1.39", {"parens_for_negatives": true}]}
+{"fn": "default", "args": [".03", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["(.03)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["($.03)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["0.10", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$10567.01", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["($0.01)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$1,234,567.89", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$10,123", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["(10,123)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["10123", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["1.234", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["($1.1)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["-$1.10", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$ 32.50", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["500$", {"parens_for_negatives": true}]}
+{"fn": "default", "args": [".0001", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$.001", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["($0.001)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["12,34.56", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["123456,123,123456", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["( 123)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": [",123", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$-,123", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["", {"parens_for_negatives": true}]}
+{"fn": "default", "args": [" ", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["  ", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["   ", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$ ", {"parens_for_negatives": true}]}
+{"fn": "default", "args": [" $", {"parens_for_negatives": true}]}
+{"fn": "default", "args": [" 123", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["(123) ", {"parens_for_negatives": true}]}
+{"fn": "default", "args": [".", {"parens_for_negatives": true}]}
+{"fn": "default", "args": [",", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["00", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$-", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$ - ", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$- ", {"parens_for_negatives": true}]}
+{"fn": "default", "args": [" - ", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["-", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["- $", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["-$", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["()", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["( )", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["(  -)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["(  - )", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["(  -  )", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["(-)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["(-$)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["$10,123.45", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$10123.45", {"allow_negatives": false}]}
+{"fn": "default", "args": ["10,123.45", {"allow_negatives": false}]}
+{"fn": "default", "args": ["10123.45", {"allow_negatives": false}]}
+{"fn": "default", "args": ["10,123", {"allow_negatives": false}]}
+{"fn": "default", "args": ["1,123,456", {"allow_negatives": false}]}
+{"fn": "default", "args": ["1123456", {"allow_negatives": false}]}
+{"fn": "default", "args": ["1.39", {"allow_negatives": false}]}
+{"fn": "default", "args": [".03", {"allow_negatives": false}]}
+{"fn": "default", "args": ["0.10", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$0.10", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$100,234,567.89", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$10,123", {"allow_negatives": false}]}
+{"fn": "default", "args": ["1.234", {"allow_negatives": false}]}
+{"fn": "default", "args": ["-1.234", {"allow_negatives": false}]}
+{"fn": "default", "args": ["-10123", {"allow_negatives": false}]}
+{"fn": "default", "args": ["-$0.01", {"allow_negatives": false}]}
+{"fn": "default", "args": ["-$.99", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$1.1", {"allow_negatives": false}]}
+{"fn": "default", "args": ["-$1.1", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$ 32.50", {"allow_negatives": false}]}
+{"fn": "default", "args": ["500$", {"allow_negatives": false}]}
+{"fn": "default", "args": [".0001", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$.001", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$0.001", {"allow_negatives": false}]}
+{"fn": "default", "args": ["12,34.56", {"allow_negatives": false}]}
+{"fn": "default", "args": ["123456,123,123456", {"allow_negatives": false}]}
+{"fn": "default", "args": ["-123456,123,123456", {"allow_negatives": false}]}
+{"fn": "default", "args": ["123,4", {"allow_negatives": false}]}
+{"fn": "default", "args": [",123", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$-,123", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$", {"allow_negatives": false}]}
+{"fn": "default", "args": [".", {"allow_negatives": false}]}
+{"fn": "default", "args": [",", {"allow_negatives": false}]}
+{"fn": "default", "args": ["00", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$-", {"allow_negatives": false}]}
+{"fn": "default", "args": ["$-,.", {"allow_negatives": false}]}
+{"fn": "default", "args": ["-", {"allow_negatives": false}]}
+{"fn": "default", "args": ["-$", {"allow_negatives": false}]}
+{"fn": "default", "args": ["", {"allow_negatives": false}]}
+{"fn": "default", "args": ["- $", {"allow_negatives": false}]}
+{"fn": "default", "args": ["-$10,123.45", {"allow_negatives": false}]}
+{"fn": "default", "args": ["R$ 1.400,00", {"symbol": "R$", "require_symbol": true, "allow_space_after_symbol": true, "symbol_after_digits": false, "thousands_separator": ".", "decimal_separator": ","}]}
+{"fn": "default", "args": ["R$ 400,00", {"symbol": "R$", "require_symbol": true, "allow_space_after_symbol": true, "symbol_after_digits": false, "thousands_separator": ".", "decimal_separator": ","}]}
+{"fn": "default", "args": ["$ 1.400,00", {"symbol": "R$", "require_symbol": true, "allow_space_after_symbol": true, "symbol_after_digits": false, "thousands_separator": ".", "decimal_separator": ","}]}
+{"fn": "default", "args": ["$R 1.400,00", {"symbol": "R$", "require_symbol": true, "allow_space_after_symbol": true, "symbol_after_digits": false, "thousands_separator": ".", "decimal_separator": ","}]}
+{"fn": "default", "args": ["($10,123.45)", {"parens_for_negatives": true}]}
+{"fn": "default", "args": ["10.123,45 €", {"symbol": "€", "thousands_separator": ".", "decimal_separator": ",", "symbol_after_digits": true, "allow_space_after_digits": true}]}

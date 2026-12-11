@@ -1,0 +1,154 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isCurrency.js"
+  ],
+  "target": "dest/lib_iscurrency/lib_iscurrency.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789$-,.() EUR\u20ac",
+                "max": 12
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "symbol": {
+                  "enum": [
+                    "$",
+                    "EUR",
+                    "\u20ac",
+                    "kr.",
+                    "\u00a3",
+                    "R$",
+                    "\u00a5"
+                  ]
+                },
+                "require_symbol": "bool",
+                "allow_space_after_symbol": "bool",
+                "symbol_after_digits": "bool",
+                "allow_negatives": "bool",
+                "parens_for_negatives": "bool",
+                "negative_sign_before_digits": "bool",
+                "negative_sign_after_digits": "bool",
+                "allow_negative_sign_placeholder": "bool",
+                "thousands_separator": {
+                  "enum": [
+                    ",",
+                    ".",
+                    " ",
+                    "'",
+                    "-"
+                  ]
+                },
+                "decimal_separator": {
+                  "enum": [
+                    ",",
+                    ".",
+                    " ",
+                    "'",
+                    "-"
+                  ]
+                },
+                "allow_decimal": "bool",
+                "require_decimal": "bool",
+                "digits_after_decimal": {
+                  "list": {
+                    "int": [
+                      0,
+                      4
+                    ]
+                  },
+                  "min": 1,
+                  "max": 3
+                },
+                "allow_space_after_digits": "bool"
+              }
+            },
+            {
+              "record": {
+                "symbol": {
+                  "enum": [
+                    "$",
+                    "EUR"
+                  ]
+                },
+                "require_symbol": "bool",
+                "symbol_after_digits": "bool",
+                "allow_negatives": "bool",
+                "parens_for_negatives": "bool"
+              }
+            },
+            {
+              "record": {
+                "thousands_separator": {
+                  "enum": [
+                    ",",
+                    ".",
+                    " ",
+                    "'",
+                    "-"
+                  ]
+                },
+                "decimal_separator": {
+                  "enum": [
+                    ",",
+                    ".",
+                    " ",
+                    "'",
+                    "-"
+                  ]
+                },
+                "digits_after_decimal": {
+                  "list": {
+                    "int": [
+                      0,
+                      3
+                    ]
+                  },
+                  "min": 1,
+                  "max": 2
+                }
+              }
+            },
+            {
+              "record": {}
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
