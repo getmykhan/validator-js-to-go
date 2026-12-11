@@ -1,0 +1,71 @@
+{"fn": "default", "args": ["127.0.0.1/24"]}
+{"fn": "default", "args": ["0.0.0.0/0"]}
+{"fn": "default", "args": ["255.255.255.0/32"]}
+{"fn": "default", "args": ["::/0"]}
+{"fn": "default", "args": ["::/128"]}
+{"fn": "default", "args": ["2001::/128"]}
+{"fn": "default", "args": ["2001:800::/128"]}
+{"fn": "default", "args": ["::ffff:127.0.0.1/128"]}
+{"fn": "default", "args": ["abc"]}
+{"fn": "default", "args": ["127.200.230.1/35"]}
+{"fn": "default", "args": ["127.200.230.1/-1"]}
+{"fn": "default", "args": ["1.1.1.1/011"]}
+{"fn": "default", "args": ["1.1.1/24.1"]}
+{"fn": "default", "args": ["1.1.1.1/01"]}
+{"fn": "default", "args": ["1.1.1.1/1.1"]}
+{"fn": "default", "args": ["1.1.1.1/1."]}
+{"fn": "default", "args": ["1.1.1.1/1/1"]}
+{"fn": "default", "args": ["1.1.1.1"]}
+{"fn": "default", "args": ["::1"]}
+{"fn": "default", "args": ["::1/164"]}
+{"fn": "default", "args": ["2001::/240"]}
+{"fn": "default", "args": ["2001::/-1"]}
+{"fn": "default", "args": ["2001::/001"]}
+{"fn": "default", "args": ["2001::/24.1"]}
+{"fn": "default", "args": ["2001:db8:0000:1:1:1:1:1"]}
+{"fn": "default", "args": ["::ffff:127.0.0.1"]}
+{"fn": "default", "args": ["127.0.0.1/1", 4]}
+{"fn": "default", "args": ["0.0.0.0/1", 4]}
+{"fn": "default", "args": ["255.255.255.255/1", 4]}
+{"fn": "default", "args": ["1.2.3.4/1", 4]}
+{"fn": "default", "args": ["255.0.0.1/1", 4]}
+{"fn": "default", "args": ["0.0.1.1/1", 4]}
+{"fn": "default", "args": ["abc", 4]}
+{"fn": "default", "args": ["::1", 4]}
+{"fn": "default", "args": ["2001:db8:0000:1:1:1:1:1", 4]}
+{"fn": "default", "args": ["::ffff:127.0.0.1", 4]}
+{"fn": "default", "args": ["137.132.10.01", 4]}
+{"fn": "default", "args": ["0.256.0.256", 4]}
+{"fn": "default", "args": ["255.256.255.256", 4]}
+{"fn": "default", "args": ["::1/1", 6]}
+{"fn": "default", "args": ["2001:db8:0000:1:1:1:1:1/1", 6]}
+{"fn": "default", "args": ["::ffff:127.0.0.1/1", 6]}
+{"fn": "default", "args": ["abc", 6]}
+{"fn": "default", "args": ["127.0.0.1", 6]}
+{"fn": "default", "args": ["0.0.0.0", 6]}
+{"fn": "default", "args": ["255.255.255.255", 6]}
+{"fn": "default", "args": ["1.2.3.4", 6]}
+{"fn": "default", "args": ["::ffff:287.0.0.1", 6]}
+{"fn": "default", "args": ["::ffff:287.0.0.1/254", 6]}
+{"fn": "default", "args": ["%", 6]}
+{"fn": "default", "args": ["fe80::1234%", 6]}
+{"fn": "default", "args": ["fe80::1234%1%3%4", 6]}
+{"fn": "default", "args": ["fe80%fe80%", 6]}
+{"fn": "default", "args": ["abc", 10]}
+{"fn": "default", "args": ["127.0.0.1/1", 10]}
+{"fn": "default", "args": ["0.0.0.0/1", 10]}
+{"fn": "default", "args": ["255.255.255.255/1", 10]}
+{"fn": "default", "args": ["1.2.3.4/1", 10]}
+{"fn": "default", "args": ["::1/1", 10]}
+{"fn": "default", "args": ["2001:db8:0000:1:1:1:1:1/1", 10]}
+{"fn": "default", "args": ["127.0.0.1/32"]}
+{"fn": "default", "args": ["127.0.0.1/33"]}
+{"fn": "default", "args": ["::1/128"]}
+{"fn": "default", "args": ["::1/129"]}
+{"fn": "default", "args": ["127.0.0.1/024"]}
+{"fn": "default", "args": ["127.0.0.1/0"]}
+{"fn": "default", "args": ["127.0.0.1/24", 4]}
+{"fn": "default", "args": ["127.0.0.1/24", 6]}
+{"fn": "default", "args": ["::1/64", "6"]}
+{"fn": "default", "args": ["127.0.0.1/24", null]}
+{"fn": "default", "args": ["127.0.0.1/"]}

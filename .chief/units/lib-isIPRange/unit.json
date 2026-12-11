@@ -1,0 +1,62 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isIPRange.js"
+  ],
+  "target": "dest/lib_isiprange/lib_isiprange.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "0123456789abcdef.:/",
+                "max": 20
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "enum": [
+                4,
+                6,
+                "4",
+                "6",
+                0,
+                "x",
+                ""
+              ]
+            },
+            "null"
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}
