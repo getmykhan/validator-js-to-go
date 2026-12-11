@@ -59,7 +59,7 @@ func allDigits(s string) bool {
 }
 
 // IsDate ports isDate(input, options). options is a string (old format API), a map, a []any (treated as
-// an object), or nil for JS null. An omitted options argument is passed as an empty map.
+// an object), or nil for JS null or any other non-object (merge treats it as {}). An omitted options argument is passed as an empty map.
 func IsDate(input any, options any) (bool, error) {
 	var delimiters any = []any{"/", "-"}
 	var strict any = false
@@ -78,10 +78,7 @@ func IsDate(input any, options any) (bool, error) {
 			strict = v
 		}
 	case []any:
-	case nil:
-		return false, typeErr("Cannot read properties of null")
-	default:
-		return false, typeErr("Cannot create property on primitive")
+	default: // null and other primitives: merge replaces them with {}
 	}
 	strictMode := truthy(strict)
 	fs, fmtIsStr := fmtVal.(string)

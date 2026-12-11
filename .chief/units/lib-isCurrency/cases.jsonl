@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 5550426, "source": "src/lib/isCurrency.js", "source_sha256": "8958365dde8193440cfecc937c5fa66e2ff50fd6c1166ec7b72221205bad2f41", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "725d32638397be9df152952d3ca8954ca50d6ac17f4a8a7547b5af34fd633046"}, "version": 1}}
+{"$chief": {"elapsed_ns": 5467089, "source": "src/lib/isCurrency.js", "source_sha256": "8958365dde8193440cfecc937c5fa66e2ff50fd6c1166ec7b72221205bad2f41", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["-$10,123.45"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["$10,123.45"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["$10123.45"], "fn": "default"}, "expect": {"ok": true}}
@@ -671,7 +671,7 @@
 {"call": {"args": [2, null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [1, {"allow_negatives": false, "parens_for_negatives": false, "require_symbol": true, "symbol": "$", "symbol_after_digits": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["hP/", {"decimal_separator": ",", "digits_after_decimal": [0], "thousands_separator": "'"}], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["e\u0301\u0130y", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["e\u0301\u0130y", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null, {"allow_decimal": true, "allow_negative_sign_placeholder": false, "allow_negatives": false, "allow_space_after_digits": true, "allow_space_after_symbol": true, "decimal_separator": "-", "digits_after_decimal": [0], "negative_sign_after_digits": true, "negative_sign_before_digits": false, "parens_for_negatives": false, "require_decimal": true, "require_symbol": false, "symbol": "\u00a3", "symbol_after_digits": false, "thousands_separator": ","}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [1, null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["", {"allow_negatives": false, "parens_for_negatives": true, "require_symbol": true, "symbol": "$", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
@@ -687,7 +687,7 @@
 {"call": {"args": [null, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["ys", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["!I>", {"decimal_separator": "'", "digits_after_decimal": [3, 3], "thousands_separator": " "}], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [0, {"allow_decimal": false, "allow_negative_sign_placeholder": false, "allow_negatives": true, "allow_space_after_digits": true, "allow_space_after_symbol": true, "decimal_separator": "-", "digits_after_decimal": [2, 0, 1], "negative_sign_after_digits": false, "negative_sign_before_digits": false, "parens_for_negatives": true, "require_decimal": false, "require_symbol": true, "symbol": "\u00a3", "symbol_after_digits": true, "thousands_separator": "."}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["< 1", {"allow_decimal": false, "allow_negative_sign_placeholder": false, "allow_negatives": false, "allow_space_after_digits": true, "allow_space_after_symbol": true, "decimal_separator": " ", "digits_after_decimal": [3, 0], "negative_sign_after_digits": false, "negative_sign_before_digits": true, "parens_for_negatives": true, "require_decimal": false, "require_symbol": true, "symbol": "$", "symbol_after_digits": false, "thousands_separator": "-"}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null, {"decimal_separator": "-", "digits_after_decimal": [2, 1], "thousands_separator": ","}], "fn": "default"}, "expect": {"err": "TypeError"}}
@@ -697,7 +697,7 @@
 {"call": {"args": ["-56539 1U", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["U", {"allow_decimal": false, "allow_negative_sign_placeholder": false, "allow_negatives": false, "allow_space_after_digits": false, "allow_space_after_symbol": false, "decimal_separator": ".", "digits_after_decimal": [0], "negative_sign_after_digits": false, "negative_sign_before_digits": false, "parens_for_negatives": true, "require_decimal": false, "require_symbol": false, "symbol": "R$", "symbol_after_digits": false, "thousands_separator": " "}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [1, {"allow_decimal": true, "allow_negative_sign_placeholder": false, "allow_negatives": true, "allow_space_after_digits": false, "allow_space_after_symbol": false, "decimal_separator": "'", "digits_after_decimal": [1, 2, 3], "negative_sign_after_digits": true, "negative_sign_before_digits": true, "parens_for_negatives": false, "require_decimal": false, "require_symbol": false, "symbol": "kr.", "symbol_after_digits": false, "thousands_separator": ","}], "fn": "default"}, "expect": {"err": "TypeError"}}
-{"call": {"args": ["\u20ac9", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u20ac9", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["!r6S\u01313", {"allow_negatives": true, "parens_for_negatives": false, "require_symbol": false, "symbol": "EUR", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null, {"allow_negatives": false, "parens_for_negatives": false, "require_symbol": true, "symbol": "EUR", "symbol_after_digits": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["02U2", {}], "fn": "default"}, "expect": {"ok": false}}
@@ -705,7 +705,7 @@
 {"call": {"args": [null, {"decimal_separator": ",", "digits_after_decimal": [1], "thousands_separator": "'"}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [" 53U,4E8,R,3", {"allow_negatives": true, "parens_for_negatives": false, "require_symbol": true, "symbol": "$", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [2, {"allow_decimal": true, "allow_negative_sign_placeholder": true, "allow_negatives": true, "allow_space_after_digits": true, "allow_space_after_symbol": true, "decimal_separator": ".", "digits_after_decimal": [0, 3, 4], "negative_sign_after_digits": true, "negative_sign_before_digits": false, "parens_for_negatives": false, "require_decimal": false, "require_symbol": true, "symbol": "R$", "symbol_after_digits": true, "thousands_separator": "."}], "fn": "default"}, "expect": {"err": "TypeError"}}
-{"call": {"args": ["7\u20ac ,\u20ac", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["7\u20ac ,\u20ac", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["9m", {"allow_negatives": true, "parens_for_negatives": false, "require_symbol": true, "symbol": "EUR", "symbol_after_digits": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [2, {"allow_negatives": false, "parens_for_negatives": true, "require_symbol": false, "symbol": "EUR", "symbol_after_digits": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["a\u0130", {"decimal_separator": "-", "digits_after_decimal": [1], "thousands_separator": "'"}], "fn": "default"}, "expect": {"ok": false}}
@@ -724,7 +724,7 @@
 {"call": {"args": ["E9E9643022", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["", {"allow_negatives": false, "parens_for_negatives": true, "require_symbol": true, "symbol": "EUR", "symbol_after_digits": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["]O\u0627m\t\\", {"allow_negatives": false, "parens_for_negatives": false, "require_symbol": false, "symbol": "$", "symbol_after_digits": true}], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["@Bm", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["@Bm", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["FP\ufb01Xs.", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null, {"decimal_separator": "'", "digits_after_decimal": [1], "thousands_separator": ","}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [0, {"decimal_separator": "-", "digits_after_decimal": [0], "thousands_separator": ","}], "fn": "default"}, "expect": {"err": "TypeError"}}
@@ -742,7 +742,7 @@
 {"call": {"args": ["E3 .7E(4764R", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["];_", {"allow_negatives": false, "parens_for_negatives": true, "require_symbol": false, "symbol": "$", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null, {"decimal_separator": ".", "digits_after_decimal": [3, 0], "thousands_separator": " "}], "fn": "default"}, "expect": {"err": "TypeError"}}
-{"call": {"args": ["zJ", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["zJ", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["5)U84U,7E))$", {"decimal_separator": " ", "digits_after_decimal": [1, 2], "thousands_separator": ","}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["41.)18.", {"allow_decimal": true, "allow_negative_sign_placeholder": true, "allow_negatives": false, "allow_space_after_digits": false, "allow_space_after_symbol": true, "decimal_separator": ".", "digits_after_decimal": [0, 4, 3], "negative_sign_after_digits": false, "negative_sign_before_digits": false, "parens_for_negatives": true, "require_decimal": false, "require_symbol": true, "symbol": "\u00a5", "symbol_after_digits": true, "thousands_separator": ","}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["58E$R U15,7", {"decimal_separator": ",", "digits_after_decimal": [3, 2], "thousands_separator": "-"}], "fn": "default"}, "expect": {"ok": false}}
@@ -753,16 +753,16 @@
 {"call": {"args": ["$094$", {"allow_negatives": false, "parens_for_negatives": false, "require_symbol": false, "symbol": "$", "symbol_after_digits": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["JN_>", {"allow_decimal": true, "allow_negative_sign_placeholder": true, "allow_negatives": true, "allow_space_after_digits": true, "allow_space_after_symbol": true, "decimal_separator": "-", "digits_after_decimal": [0], "negative_sign_after_digits": false, "negative_sign_before_digits": true, "parens_for_negatives": true, "require_decimal": false, "require_symbol": true, "symbol": "$", "symbol_after_digits": false, "thousands_separator": "'"}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["#\u00c9\u0131\u03a9G\u200b", {"allow_negatives": true, "parens_for_negatives": true, "require_symbol": true, "symbol": "$", "symbol_after_digits": true}], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["G\u03a9", null], "fn": "default"}, "expect": {"err": "TypeError"}}
-{"call": {"args": ["-.2)", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["G\u03a9", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-.2)", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [")ELAy~", {"allow_negatives": false, "parens_for_negatives": false, "require_symbol": false, "symbol": "$", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [0, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["-", {"allow_decimal": false, "allow_negative_sign_placeholder": false, "allow_negatives": true, "allow_space_after_digits": true, "allow_space_after_symbol": false, "decimal_separator": " ", "digits_after_decimal": [4, 0, 2], "negative_sign_after_digits": true, "negative_sign_before_digits": true, "parens_for_negatives": false, "require_decimal": false, "require_symbol": true, "symbol": "\u20ac", "symbol_after_digits": true, "thousands_separator": " "}], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": [",1", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [",1", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["Bz:", {"allow_negatives": true, "parens_for_negatives": true, "require_symbol": false, "symbol": "$", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["?>\u00e9\u0130zl", {"decimal_separator": "'", "digits_after_decimal": [3], "thousands_separator": ","}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [1, {"allow_negatives": true, "parens_for_negatives": true, "require_symbol": false, "symbol": "$", "symbol_after_digits": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
-{"call": {"args": ["99(24682,200", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["99(24682,200", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["Ou", {"allow_decimal": true, "allow_negative_sign_placeholder": false, "allow_negatives": true, "allow_space_after_digits": true, "allow_space_after_symbol": true, "decimal_separator": " ", "digits_after_decimal": [3, 3], "negative_sign_after_digits": true, "negative_sign_before_digits": false, "parens_for_negatives": false, "require_decimal": false, "require_symbol": false, "symbol": "R$", "symbol_after_digits": true, "thousands_separator": " "}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [1, {"allow_decimal": true, "allow_negative_sign_placeholder": false, "allow_negatives": false, "allow_space_after_digits": true, "allow_space_after_symbol": false, "decimal_separator": ",", "digits_after_decimal": [3, 0], "negative_sign_after_digits": false, "negative_sign_before_digits": false, "parens_for_negatives": true, "require_decimal": false, "require_symbol": false, "symbol": "R$", "symbol_after_digits": false, "thousands_separator": "'"}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["(", {"allow_negatives": false, "parens_for_negatives": true, "require_symbol": true, "symbol": "$", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
@@ -773,8 +773,8 @@
 {"call": {"args": ["", {"decimal_separator": ",", "digits_after_decimal": [2, 2], "thousands_separator": "-"}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["g)}%Hq", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["bDj", {"allow_negatives": false, "parens_for_negatives": false, "require_symbol": true, "symbol": "$", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": [">_Ll;", null], "fn": "default"}, "expect": {"err": "TypeError"}}
-{"call": {"args": ["\u0130", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [">_Ll;", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u0130", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["Q<\u00df", {"decimal_separator": ".", "digits_after_decimal": [1], "thousands_separator": "."}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["6", {"allow_negatives": false, "parens_for_negatives": false, "require_symbol": true, "symbol": "EUR", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["R5)51)(7", {"decimal_separator": "-", "digits_after_decimal": [0], "thousands_separator": "."}], "fn": "default"}, "expect": {"ok": false}}
@@ -799,14 +799,14 @@
 {"call": {"args": [null, {"allow_negatives": false, "parens_for_negatives": false, "require_symbol": false, "symbol": "$", "symbol_after_digits": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["", {"decimal_separator": "'", "digits_after_decimal": [1], "thousands_separator": "."}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\ufb01X9&D", {"allow_negatives": true, "parens_for_negatives": false, "require_symbol": true, "symbol": "EUR", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["c[", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["c[", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["", {"allow_decimal": false, "allow_negative_sign_placeholder": false, "allow_negatives": true, "allow_space_after_digits": true, "allow_space_after_symbol": true, "decimal_separator": "-", "digits_after_decimal": [3], "negative_sign_after_digits": true, "negative_sign_before_digits": false, "parens_for_negatives": true, "require_decimal": false, "require_symbol": false, "symbol": "kr.", "symbol_after_digits": false, "thousands_separator": ","}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [3, {"decimal_separator": "-", "digits_after_decimal": [3, 2], "thousands_separator": " "}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [null, {"allow_decimal": true, "allow_negative_sign_placeholder": true, "allow_negatives": true, "allow_space_after_digits": false, "allow_space_after_symbol": true, "decimal_separator": " ", "digits_after_decimal": [4, 3], "negative_sign_after_digits": true, "negative_sign_before_digits": true, "parens_for_negatives": true, "require_decimal": false, "require_symbol": false, "symbol": "\u00a5", "symbol_after_digits": false, "thousands_separator": "-"}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["-3UR27$U", {"allow_negatives": true, "parens_for_negatives": false, "require_symbol": true, "symbol": "EUR", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["*\u00e9\\\ufb01N", {"decimal_separator": ",", "digits_after_decimal": [0, 3], "thousands_separator": ","}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u0627\r\n<", {"allow_decimal": false, "allow_negative_sign_placeholder": false, "allow_negatives": true, "allow_space_after_digits": true, "allow_space_after_symbol": true, "decimal_separator": ",", "digits_after_decimal": [4], "negative_sign_after_digits": true, "negative_sign_before_digits": false, "parens_for_negatives": true, "require_decimal": false, "require_symbol": false, "symbol": "R$", "symbol_after_digits": false, "thousands_separator": ","}], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["#", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["#", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["U", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [3, null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["\u00e9", {"allow_decimal": true, "allow_negative_sign_placeholder": true, "allow_negatives": true, "allow_space_after_digits": false, "allow_space_after_symbol": true, "decimal_separator": "'", "digits_after_decimal": [0, 3], "negative_sign_after_digits": false, "negative_sign_before_digits": true, "parens_for_negatives": true, "require_decimal": true, "require_symbol": true, "symbol": "R$", "symbol_after_digits": true, "thousands_separator": "-"}], "fn": "default"}, "expect": {"ok": false}}
@@ -815,7 +815,7 @@
 {"call": {"args": ["\u0663\ud83d\ude00\u01310", {"decimal_separator": ".", "digits_after_decimal": [1], "thousands_separator": "'"}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["B?#A,s", {"allow_negatives": false, "parens_for_negatives": false, "require_symbol": true, "symbol": "$", "symbol_after_digits": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [3, {"decimal_separator": ",", "digits_after_decimal": [2], "thousands_separator": "-"}], "fn": "default"}, "expect": {"err": "TypeError"}}
-{"call": {"args": ["(E$57", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(E$57", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["", {"decimal_separator": ".", "digits_after_decimal": [0, 2], "thousands_separator": " "}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["!s", {"decimal_separator": "-", "digits_after_decimal": [3], "thousands_separator": "."}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null, {"allow_negatives": false, "parens_for_negatives": true, "require_symbol": false, "symbol": "$", "symbol_after_digits": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
@@ -828,10 +828,10 @@
 {"call": {"args": ["E((8\u20acR)2532,", {"allow_decimal": true, "allow_negative_sign_placeholder": true, "allow_negatives": false, "allow_space_after_digits": false, "allow_space_after_symbol": true, "decimal_separator": "'", "digits_after_decimal": [0, 4], "negative_sign_after_digits": true, "negative_sign_before_digits": false, "parens_for_negatives": true, "require_decimal": true, "require_symbol": false, "symbol": "\u20ac", "symbol_after_digits": false, "thousands_separator": "."}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null, {"allow_decimal": false, "allow_negative_sign_placeholder": true, "allow_negatives": false, "allow_space_after_digits": false, "allow_space_after_symbol": false, "decimal_separator": "'", "digits_after_decimal": [0, 1, 2], "negative_sign_after_digits": false, "negative_sign_before_digits": false, "parens_for_negatives": false, "require_decimal": true, "require_symbol": false, "symbol": "\u20ac", "symbol_after_digits": true, "thousands_separator": ","}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["", {"allow_decimal": true, "allow_negative_sign_placeholder": true, "allow_negatives": false, "allow_space_after_digits": true, "allow_space_after_symbol": false, "decimal_separator": "'", "digits_after_decimal": [1], "negative_sign_after_digits": false, "negative_sign_before_digits": true, "parens_for_negatives": true, "require_decimal": false, "require_symbol": true, "symbol": "EUR", "symbol_after_digits": false, "thousands_separator": "."}], "fn": "default"}, "expect": {"ok": false}}
-{"call": {"args": ["$U 0U 17", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["$U 0U 17", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["7Z*07g", {"decimal_separator": "'", "digits_after_decimal": [1, 2], "thousands_separator": ","}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null, {"allow_negatives": true, "parens_for_negatives": true, "require_symbol": false, "symbol": "$", "symbol_after_digits": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
-{"call": {"args": ["\u00df\u00a0\ud83d\udc4d\ud83c\udffd", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\u00df\u00a0\ud83d\udc4d\ud83c\udffd", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["6)8UR7E65", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["", {"allow_negatives": false, "parens_for_negatives": true, "require_symbol": false, "symbol": "$", "symbol_after_digits": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null, {"allow_decimal": false, "allow_negative_sign_placeholder": false, "allow_negatives": false, "allow_space_after_digits": false, "allow_space_after_symbol": false, "decimal_separator": ".", "digits_after_decimal": [3, 1], "negative_sign_after_digits": false, "negative_sign_before_digits": false, "parens_for_negatives": true, "require_decimal": false, "require_symbol": true, "symbol": "\u00a5", "symbol_after_digits": true, "thousands_separator": " "}], "fn": "default"}, "expect": {"err": "TypeError"}}

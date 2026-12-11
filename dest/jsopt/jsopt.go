@@ -4,7 +4,6 @@
 package jsopt
 
 import (
-	"validator/jserr"
 	"validator/jsval"
 )
 
@@ -16,34 +15,12 @@ func Arg(opts []any, i int) (any, bool) {
 	return nil, false
 }
 
-// Merge is `options = merge(options, defaults)`: undefined gives a copy of defaults, null raises
-// TypeError (null[key]), a map keeps its keys and gains missing defaults; a primitive raises TypeError
-// (assigning to a property of a primitive in strict mode) when a default is missing.
+// Merge is `options = merge(options, defaults)`: undefined gives a copy of defaults, and so do null and
+// primitives (merge replaces any non-object with {}); a map keeps its keys and gains missing defaults.
 func Merge(opts []any, i int, defaults map[string]any) (map[string]any, error) {
-	v, ok := Arg(opts, i)
+	v, _ := Arg(opts, i)
+	m, _ := v.(map[string]any)
 	out := map[string]any{}
-	if !ok {
-		for k, d := range defaults {
-			out[k] = d
-		}
-		return out, nil
-	}
-	if v == nil {
-		if len(defaults) > 0 {
-			return nil, jserr.TypeError{Msg: "Cannot read properties of null"}
-		}
-		return nil, nil
-	}
-	m, isMap := v.(map[string]any)
-	if _, isArr := v.([]any); isArr {
-		m, isMap = map[string]any{}, true
-	}
-	if !isMap {
-		if len(defaults) > 0 {
-			return nil, jserr.TypeError{Msg: "Cannot create property on primitive"}
-		}
-		return map[string]any{}, nil
-	}
 	for k, x := range m {
 		out[k] = x
 	}
