@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 473541, "source": "src/lib/isBase58.js", "source_sha256": "e639f59766b2c3da8f76b88581e5ccd94462cf7daa9dcf4da619e9469f3fe39a", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 511295, "same": "e639f59766b2c3da8f76b88581e5ccd94462cf7daa9dcf4da619e9469f3fe39a", "source": "src/lib/isBase58.js", "source_sha256": "e8748757931e5621f742f01de09160996a7b527d61743f9b7698f1a8f0916e02", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["BukQL"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["3KMUV89zab"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["91GHkLMNtyo98"], "fn": "default"}, "expect": {"ok": true}}

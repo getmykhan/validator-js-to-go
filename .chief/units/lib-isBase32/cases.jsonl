@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 382288, "source": "src/lib/isBase32.js", "source_sha256": "48f2efdc996876eb0c35acd54073a6f36c6d493347fb5387b6b1ac717ab6d981", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 3648627, "same": "48f2efdc996876eb0c35acd54073a6f36c6d493347fb5387b6b1ac717ab6d981", "source": "src/lib/isBase32.js", "source_sha256": "1520553946eb1bbbf7b44685bac7a563b75fe3b994609ad7f382e65997de8897", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["ZG======"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["JBSQ===="], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["JBSWY==="], "fn": "default"}, "expect": {"ok": true}}
