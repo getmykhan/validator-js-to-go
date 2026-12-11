@@ -7,3 +7,12 @@
 {"fn": "default", "args": ["#ff"]}
 {"fn": "default", "args": ["fff0a"]}
 {"fn": "default", "args": ["#ff12FG"]}
+{"fn": "default", "args": ["#ff0000", {"require_hashtag": true}]}
+{"fn": "default", "args": ["ff0000", {"require_hashtag": true}]}
+{"fn": "default", "args": ["ff0000", {"require_hashtag": false}]}
+{"fn": "default", "args": ["fff", {"require_hashtag": true}]}
+{"fn": "default", "args": ["#fff", {"require_hashtag": true}]}
+{"fn": "default", "args": ["#fff", {}]}
+{"fn": "default", "args": ["fff", null]}
+{"fn": "default", "args": ["fff", {"require_hashtag": 1}]}
+{"fn": "default", "args": ["fff", "x"]}

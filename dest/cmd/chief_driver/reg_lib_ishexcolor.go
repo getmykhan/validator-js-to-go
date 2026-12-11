@@ -8,6 +8,6 @@ import (
 
 func init() {
 	fns["lib-isHexColor.default"] = func(a []json.RawMessage) (any, error) {
-		return lib_ishexcolor.IsHexColor(arg(a, 0))
+		return lib_ishexcolor.IsHexColor(first(a), rest(a)...)
 	}
 }

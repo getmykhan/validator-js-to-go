@@ -35,6 +35,21 @@
               ]
             }
           ]
+        },
+        {
+          "optional": {
+            "oneof": [
+              {
+                "record": {
+                  "require_hashtag": "bool"
+                }
+              },
+              "null",
+              {
+                "const": {}
+              }
+            ]
+          }
         }
       ]
     }
