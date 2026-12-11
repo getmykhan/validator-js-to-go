@@ -1,0 +1,25 @@
+{
+  "kind": "command",
+  "sources": [
+    "src/index.js"
+  ],
+  "target": "dest/index/index.go",
+  "run": {
+    "source": "node --no-warnings --import {root}/.chief/tools/resolve.mjs {root}/.chief/tools/dump_index.mjs",
+    "target": "go -C {root}/dest run ./cmd/dump_index",
+    "source_cwd": ".",
+    "target_cwd": ".",
+    "timeout": 120
+  },
+  "outputs": {
+    "stdout": "json"
+  },
+  "api": {
+    "args": [],
+    "count": 1
+  },
+  "world": {},
+  "notes": [
+    "index.js exports one object, not functions, so the unit compares a JSON dump of its shape: each name with 'function' or its constant value"
+  ]
+}
