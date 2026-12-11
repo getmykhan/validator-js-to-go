@@ -5,8 +5,8 @@ import (
 	"strings"
 
 	"validator/jserr"
-	"validator/lib_util_includesArray"
 	"validator/jsval"
+	"validator/lib_util_includesArray"
 )
 
 // Includes is `str.indexOf(val) !== -1`. str must be a string or array; val is stringified for a string str.
