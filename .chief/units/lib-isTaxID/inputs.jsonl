@@ -421,3 +421,24 @@
 {"fn": "default", "args": [5, "en-US"]}
 {"fn": "default", "args": [[], "en-US"]}
 {"fn": "default", "args": []}
+{"fn": "default", "args": ["12ABC34501DE35", "pt-BR"]}
+{"fn": "default", "args": ["12abc34501de35", "pt-BR"]}
+{"fn": "default", "args": ["12ABC34501DE00", "pt-BR"]}
+{"fn": "default", "args": ["12ABC34501DE99", "pt-BR"]}
+{"fn": "default", "args": ["AAAAAAAAAAAAAA", "pt-BR"]}
+{"fn": "default", "args": ["aaaaaaaaaaaaaa", "pt-BR"]}
+{"fn": "default", "args": ["00000000000000", "pt-BR"]}
+{"fn": "default", "args": ["12.ABC.345/01DE-35", "pt-BR"]}
+{"fn": "default", "args": ["12ABC34501DE3", "pt-BR"]}
+{"fn": "default", "args": ["12ABC34501DE355", "pt-BR"]}
+{"fn": "default", "args": ["12Abc34501dE35", "pt-BR"]}
+{"fn": "default", "args": ["12ABC34501DEA5", "pt-BR"]}
+{"fn": "default", "args": ["12ABC34501DE3K", "pt-BR"]}
+{"fn": "default", "args": ["12ABC3450\u212a1DE35", "pt-BR"]}
+{"fn": "default", "args": ["12ABC345\u017f1DE35", "pt-BR"]}
+{"fn": "default", "args": ["ZZZZZZZZZZZZ00", "pt-BR"]}
+{"fn": "default", "args": ["05423994000172", "pt-BR"]}
+{"fn": "default", "args": ["11867044000130", "pt-BR"]}
+{"fn": "default", "args": ["111111111111112", "pt-BR"]}
+{"fn": "default", "args": ["1ABC34501DE35", "pt-BR"]}
+{"fn": "default", "args": ["12ABC34501DE3 ", "pt-BR"]}

@@ -739,49 +739,52 @@ func ptBrCheck(tin string) bool {
 		}
 		return rem == d[10]
 	}
-	if len(tin) == 14 {
-		same := true
-		for i := 1; i < 14; i++ {
-			if tin[i] != tin[0] {
-				same = false
-			}
-		}
-		if same {
-			return false
-		}
-	}
-	length := len(tin) - 2
-	sum := 0
-	pos := length - 7
-	for i := length; i >= 1; i-- {
-		sum += d[length-i] * pos
-		pos--
-		if pos < 2 {
-			pos = 9
-		}
-	}
-	result := 0
-	if sum%11 >= 2 {
-		result = 11 - sum%11
-	}
-	if result != d[length] {
+	return validateCnpj(tin)
+}
+
+// cnpjCharToValue is the ASCII code minus 48: digits map to 0-9, letters A-Z to 17-42.
+func cnpjCharToValue(c byte) int {
+	return int(c) - 48
+}
+
+// validateCnpj checks numeric and alphanumeric CNPJs (module 11, weights 2-9).
+func validateCnpj(cnpj string) bool {
+	up := strings.ToUpper(cnpj)
+	if len(up) != 14 {
 		return false
 	}
-	length++
-	sum = 0
-	pos = length - 7
-	for i := length; i >= 1; i-- {
-		sum += d[length-i] * pos
-		pos--
-		if pos < 2 {
-			pos = 9
+	same := true
+	for i := 1; i < len(up); i++ {
+		if up[i] != up[0] {
+			same = false
 		}
 	}
-	result = 0
-	if sum%11 >= 2 {
-		result = 11 - sum%11
+	if same {
+		return false
 	}
-	return result == d[length]
+	ident := up[:12]
+	dv := func(first int, extra int) int {
+		sum := 0
+		weight := first
+		for i := 0; i < 12; i++ {
+			sum += cnpjCharToValue(ident[i]) * weight
+			if weight == 2 {
+				weight = 9
+			} else {
+				weight--
+			}
+		}
+		sum += extra
+		if r := sum % 11; r >= 2 {
+			return 11 - r
+		}
+		return 0
+	}
+	first := dv(5, 0)
+	if first != int(up[12]-'0') {
+		return false
+	}
+	return dv(6, first*2) == int(up[13]-'0')
 }
 
 func ptPtCheck(tin string) bool {
@@ -991,7 +994,7 @@ var taxIdFormat = map[string]func(string) bool{
 	"mt-MT": mtMtFormat,
 	"nl-NL": re(`^[0-9]{9}$`),
 	"pl-PL": re(`^[0-9]{10,11}$`),
-	"pt-BR": re(`(?:^[0-9]{11}$)|(?:^[0-9]{14}$)`),
+	"pt-BR": re(`(?:^[0-9]{11}$)|(?:^[A-Za-z0-9]{12}[0-9]{2}$)`),
 	"pt-PT": re(`^[0-9]{9}$`),
 	"ro-RO": re(`^[0-9]{13}$`),
 	"sk-SK": re(`^[0-9]{6}/{0,1}[0-9]{3,4}$`),
