@@ -1,0 +1,12 @@
+{
+  "kind": "module",
+  "sources": ["src/lib/util/typeOf.js"],
+  "target": "dest/lib_util_typeOf/lib_util_typeOf.go",
+  "api": {
+    "default": {"args": [
+      {"oneof": ["null", "bool", {"int": [-2, 2]}, {"float": [-5, 5]}, {"str": {"chars": "ascii", "max": 3}}, {"list": {"int": [0, 2]}, "max": 2}, {"record": {"a": {"int": [0, 2]}}}]}
+    ]}
+  },
+  "world": {},
+  "notes": ["from chief plan"]
+}
