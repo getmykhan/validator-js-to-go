@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 2232271, "source": "src/lib/isPostalCode.js", "source_sha256": "c3b9ba821432ce108f7851525d794e41f7c4926ec05542643ac5c358b2936cc8", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 2122262, "source": "src/lib/isPostalCode.js", "source_sha256": "4ef9d03c0817ad616e7828824ac0d22c8eac241a370db0abba9fe09945f3044c", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["4000", "AU"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["2620", "AU"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["3000", "AU"], "fn": "default"}, "expect": {"ok": true}}
@@ -573,6 +573,12 @@
 {"call": {"args": ["98000\n", "MC"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["9800a", "MC"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["98000", "any"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["11110", "JO"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["11937", "JO"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["94", "JO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["111111", "JO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1111a", "JO"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "JO"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u00b2\u01302", "PR"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["", null], "fn": "default"}, "expect": {"err": "Error"}}
 {"call": {"args": ["u2hR[k", "CH"], "fn": "default"}, "expect": {"ok": false}}

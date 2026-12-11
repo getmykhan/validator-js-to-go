@@ -572,3 +572,9 @@
 {"fn": "default", "args": ["98000\n", "MC"]}
 {"fn": "default", "args": ["9800a", "MC"]}
 {"fn": "default", "args": ["98000", "any"]}
+{"fn": "default", "args": ["11110", "JO"]}
+{"fn": "default", "args": ["11937", "JO"]}
+{"fn": "default", "args": ["94", "JO"]}
+{"fn": "default", "args": ["111111", "JO"]}
+{"fn": "default", "args": ["1111a", "JO"]}
+{"fn": "default", "args": ["", "JO"]}
