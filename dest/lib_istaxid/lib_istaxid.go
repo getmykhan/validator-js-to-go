@@ -711,6 +711,8 @@ func plPlCheck(tin string) bool {
 }
 
 func ptBrCheck(tin string) bool {
+	// Strip CPF formatting (XXX.XXX.XXX-XX)
+	tin = strings.NewReplacer(".", "", "-", "", "/", "").Replace(tin)
 	d := digitsOf(tin)
 	if len(tin) == 11 {
 		if tin == "11111111111" || tin == "22222222222" || tin == "33333333333" || tin == "44444444444" ||
@@ -994,7 +996,7 @@ var taxIdFormat = map[string]func(string) bool{
 	"mt-MT": mtMtFormat,
 	"nl-NL": re(`^[0-9]{9}$`),
 	"pl-PL": re(`^[0-9]{10,11}$`),
-	"pt-BR": re(`(?:^[0-9]{11}$)|(?:^[A-Za-z0-9]{12}[0-9]{2}$)`),
+	"pt-BR": re(`(?:^[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}$)|(?:^[0-9]{11}$)|(?:^[A-Za-z0-9]{12}[0-9]{2}$)`),
 	"pt-PT": re(`^[0-9]{9}$`),
 	"ro-RO": re(`^[0-9]{13}$`),
 	"sk-SK": re(`^[0-9]{6}/{0,1}[0-9]{3,4}$`),

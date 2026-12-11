@@ -442,3 +442,16 @@
 {"fn": "default", "args": ["111111111111112", "pt-BR"]}
 {"fn": "default", "args": ["1ABC34501DE35", "pt-BR"]}
 {"fn": "default", "args": ["12ABC34501DE3 ", "pt-BR"]}
+{"fn": "default", "args": ["123.456.789-09", "pt-BR"]}
+{"fn": "default", "args": ["111.444.777-35", "pt-BR"]}
+{"fn": "default", "args": ["529.982.247-25", "pt-BR"]}
+{"fn": "default", "args": ["000.000.000-00", "pt-BR"]}
+{"fn": "default", "args": ["111.111.111-11", "pt-BR"]}
+{"fn": "default", "args": ["123.456.789-00", "pt-BR"]}
+{"fn": "default", "args": ["12345678909", "pt-BR"]}
+{"fn": "default", "args": ["12345678900", "pt-BR"]}
+{"fn": "default", "args": ["123456789012", "pt-BR"]}
+{"fn": "default", "args": ["170.691.440-72", "pt-BR"]}
+{"fn": "default", "args": ["05.423.994/0001-72", "pt-BR"]}
+{"fn": "default", "args": ["123.456.789/09", "pt-BR"]}
+{"fn": "default", "args": ["123-456-789.09", "pt-BR"]}
