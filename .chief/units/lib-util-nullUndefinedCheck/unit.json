@@ -1,0 +1,12 @@
+{
+  "kind": "module",
+  "sources": ["src/lib/util/nullUndefinedCheck.js"],
+  "target": "dest/lib_util_nullUndefinedCheck/lib_util_nullUndefinedCheck.go",
+  "api": {
+    "default": {"args": [
+      {"oneof": ["null", "bool", {"int": [-2, 2]}, {"str": {"chars": "ascii", "max": 3}}, {"list": {"int": [0, 2]}, "max": 2}, {"record": {"a": {"int": [0, 2]}}}]}
+    ]}
+  },
+  "world": {},
+  "notes": ["from chief plan"]
+}
