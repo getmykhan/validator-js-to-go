@@ -1,0 +1,72 @@
+{
+  "kind": "module",
+  "sources": [
+    "src/lib/isRgbColor.js"
+  ],
+  "target": "dest/lib_isrgbcolor/lib_isrgbcolor.go",
+  "api": {
+    "default": {
+      "args": [
+        {
+          "oneof": [
+            {
+              "str": {
+                "chars": "rgba(),0123456789.% ",
+                "max": 20
+              }
+            },
+            {
+              "str": {
+                "chars": "ascii",
+                "max": 6
+              }
+            },
+            {
+              "str": {
+                "chars": "unicode",
+                "max": 6
+              }
+            },
+            "null",
+            {
+              "int": [
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "oneof": [
+            {
+              "record": {
+                "allowSpaces": "bool",
+                "includePercentValues": "bool"
+              }
+            },
+            {
+              "record": {
+                "allowSpaces": "bool"
+              }
+            },
+            {
+              "record": {}
+            },
+            "bool",
+            "null",
+            {
+              "int": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "world": {},
+  "notes": [
+    "from chief plan"
+  ]
+}

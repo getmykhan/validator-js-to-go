@@ -1,0 +1,162 @@
+{"fn": "default", "args": ["rgb(0,0,0)"]}
+{"fn": "default", "args": ["rgb(255,255,255)"]}
+{"fn": "default", "args": ["rgba(0,0,0,0)"]}
+{"fn": "default", "args": ["rgba(255,255,255,1)"]}
+{"fn": "default", "args": ["rgba(255,255,255,.1)"]}
+{"fn": "default", "args": ["rgba(255,255,255,0.1)"]}
+{"fn": "default", "args": ["rgba(255,255,255,.12)"]}
+{"fn": "default", "args": ["rgb(5%,5%,5%)"]}
+{"fn": "default", "args": ["rgba(5%,5%,5%,.3)"]}
+{"fn": "default", "args": ["rgba(5%,5%,5%,.32)"]}
+{"fn": "default", "args": ["rgb(0,0,0,)"]}
+{"fn": "default", "args": ["rgb(0,0,)"]}
+{"fn": "default", "args": ["rgb(0,0,256)"]}
+{"fn": "default", "args": ["rgb()"]}
+{"fn": "default", "args": ["rgba(0,0,0)"]}
+{"fn": "default", "args": ["rgba(255,255,255,2)"]}
+{"fn": "default", "args": ["rgba(255,255,255,.123)"]}
+{"fn": "default", "args": ["rgba(255,255,256,0.1)"]}
+{"fn": "default", "args": ["rgb(4,4,5%)"]}
+{"fn": "default", "args": ["rgba(5%,5%,5%)"]}
+{"fn": "default", "args": ["rgba(3,3,3%,.3)"]}
+{"fn": "default", "args": ["rgba(5%,5%,5%,.321)"]}
+{"fn": "default", "args": ["rgb(101%,101%,101%)"]}
+{"fn": "default", "args": ["rgba(3%,3%,101%,0.3)"]}
+{"fn": "default", "args": ["rgb(101%,101%,101%) additional invalid string part"]}
+{"fn": "default", "args": ["rgba(3%,3%,101%,0.3) additional invalid string part"]}
+{"fn": "default", "args": ["r         g    b(   0,         251,       222     )"]}
+{"fn": "default", "args": ["r         g    ba(   0,         251,       222     )"]}
+{"fn": "default", "args": ["rg ba(0, 251, 22, 0.5)"]}
+{"fn": "default", "args": ["rgb( 255,255 ,255)"]}
+{"fn": "default", "args": ["rgba(255, 255, 255, 0.5)"]}
+{"fn": "default", "args": ["rgb(5%, 5%, 5%)"]}
+{"fn": "default", "args": ["rgb(0,0,0)", {}]}
+{"fn": "default", "args": ["rgb(255,255,255)", {}]}
+{"fn": "default", "args": ["rgba(0,0,0,0)", {}]}
+{"fn": "default", "args": ["rgba(255,255,255,1)", {}]}
+{"fn": "default", "args": ["rgba(255,255,255,.1)", {}]}
+{"fn": "default", "args": ["rgba(255,255,255,.12)", {}]}
+{"fn": "default", "args": ["rgba(255,255,255,0.1)", {}]}
+{"fn": "default", "args": ["rgb(5%,5%,5%)", {}]}
+{"fn": "default", "args": ["rgba(5%,5%,5%,.3)", {}]}
+{"fn": "default", "args": ["rgb(0,0,0,)", {}]}
+{"fn": "default", "args": ["rgb(0,0,)", {}]}
+{"fn": "default", "args": ["rgb(0,0,256)", {}]}
+{"fn": "default", "args": ["rgb()", {}]}
+{"fn": "default", "args": ["rgba(0,0,0)", {}]}
+{"fn": "default", "args": ["rgba(255,255,255,2)", {}]}
+{"fn": "default", "args": ["rgba(255,255,256,0.1)", {}]}
+{"fn": "default", "args": ["rgb(4,4,5%)", {}]}
+{"fn": "default", "args": ["rgba(5%,5%,5%)", {}]}
+{"fn": "default", "args": ["rgba(3,3,3%,.3)", {}]}
+{"fn": "default", "args": ["rgb(101%,101%,101%)", {}]}
+{"fn": "default", "args": ["rgba(3%,3%,101%,0.3)", {}]}
+{"fn": "default", "args": ["r         g    b(   0,         251,       222     )", {}]}
+{"fn": "default", "args": ["r         g    ba(   0,         251,       222     )", {}]}
+{"fn": "default", "args": ["rg ba(0, 251, 22, 0.5)", {}]}
+{"fn": "default", "args": ["rgb( 255,255 ,255)", {}]}
+{"fn": "default", "args": ["rgba(255, 255, 255, 0.5)", {}]}
+{"fn": "default", "args": ["rgb(5%, 5%, 5%)", {}]}
+{"fn": "default", "args": ["rgb(5,5,5)", false]}
+{"fn": "default", "args": ["rgba(5,5,5,.3)", false]}
+{"fn": "default", "args": ["rgb(4,4,5%)", false]}
+{"fn": "default", "args": ["rgba(5%,5%,5%)", false]}
+{"fn": "default", "args": ["r         g    b(   0,         251,       222     )", false]}
+{"fn": "default", "args": ["r         g    ba(   0,         251,       222     )", false]}
+{"fn": "default", "args": ["rgb(5,5,5)", {"includePercentValues": false}]}
+{"fn": "default", "args": ["rgba(5,5,5,.3)", {"includePercentValues": false}]}
+{"fn": "default", "args": ["rgb(4,4,5%)", {"includePercentValues": false}]}
+{"fn": "default", "args": ["rgba(5%,5%,5%)", {"includePercentValues": false}]}
+{"fn": "default", "args": ["r         g    b(   0,         251,       222     )", {"includePercentValues": false}]}
+{"fn": "default", "args": ["rgba(255, 255, 255 ,0.2)", {"includePercentValues": false}]}
+{"fn": "default", "args": ["r         g    ba(   0,         251,       222     )", {"includePercentValues": false}]}
+{"fn": "default", "args": ["rgb(5,5,5)", true]}
+{"fn": "default", "args": ["rgba(5,5,5,.3)", true]}
+{"fn": "default", "args": ["rgb(0,0,0)", true]}
+{"fn": "default", "args": ["rgb(255,255,255)", true]}
+{"fn": "default", "args": ["rgba(0,0,0,0)", true]}
+{"fn": "default", "args": ["rgba(255,255,255,1)", true]}
+{"fn": "default", "args": ["rgba(255,255,255,.1)", true]}
+{"fn": "default", "args": ["rgba(255,255,255,.12)", true]}
+{"fn": "default", "args": ["rgba(255,255,255,0.1)", true]}
+{"fn": "default", "args": ["rgb(5%,5%,5%)", true]}
+{"fn": "default", "args": ["rgba(5%,5%,5%,.3)", true]}
+{"fn": "default", "args": ["rgba(255,255,255,0.5)", true]}
+{"fn": "default", "args": ["rgba(255, 255, 255, 0.5)", true]}
+{"fn": "default", "args": ["rgb(5%, 5%, 5%)", true]}
+{"fn": "default", "args": ["rgb(4,4,5%)", true]}
+{"fn": "default", "args": ["rgba(5%,5%,5%)", true]}
+{"fn": "default", "args": ["r         g    b(   0,         251,       222     )", true]}
+{"fn": "default", "args": ["r         g    ba(   0,         251,       222     )", true]}
+{"fn": "default", "args": ["rgb(0,0,0,)", true]}
+{"fn": "default", "args": ["rgb(0,0,)", true]}
+{"fn": "default", "args": ["rgb(0,0,256)", true]}
+{"fn": "default", "args": ["rgb()", true]}
+{"fn": "default", "args": ["rgba(0,0,0)", true]}
+{"fn": "default", "args": ["rgba(255,255,255,2)", true]}
+{"fn": "default", "args": ["rgba(255,255,256,0.1)", true]}
+{"fn": "default", "args": ["rgba(3,3,3%,.3)", true]}
+{"fn": "default", "args": ["rgb(101%,101%,101%)", true]}
+{"fn": "default", "args": ["rgba(3%,3%,101%,0.3)", true]}
+{"fn": "default", "args": ["rgb(5,5,5)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(5,5,5,.3)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(255,255,255,0.2)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(255, 255, 255 ,0.2)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(4,4,5%)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(5%,5%,5%)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(5% ,5%, 5%)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["r         g    b(   0,         251,       222     )", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["r         g    ba(   0,         251,       222     )", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(0,0,)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb()", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(5%,5%,5%)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(3,3,3%,.3)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(101%, 101%, 101%)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(3%,3%,101%,0.3)", {"includePercentValues": false, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(  5, 5, 5)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(5, 5, 5, .3)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(0, 0, 0)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(255, 255, 255)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(0, 0, 0, 0)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(255, 255, 255, 1)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(255, 255, 255, .1)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(255, 255, 255, 0.1)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(5% ,5% ,5%)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(5%,5%,5%, .3)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["r         g    b(   0,         251,       222     )", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(4,4,5%)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(101%,101%,101%)", {"includePercentValues": true, "allowSpaces": true}]}
+{"fn": "default", "args": ["rgb(5,5,5)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(5,5,5,.3)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb(0,0,0)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb(255,255,255)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(0,0,0,0)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(255,255,255,1)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(255,255,255,.1)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(255,255,255,.12)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(255,255,255,0.1)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb(5%,5%,5%)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(5%,5%,5%,.3)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb( 255,255 ,255)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(255, 255, 255, 0.5)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb(5%, 5%, 5%)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb(4,4,5%)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(5%,5%,5%)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["r         g    b(   0,         251,       222     )", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["r         g    ba(   0,         251,       222     )", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb(0,0,0,)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb(0,0,)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb(0,0,256)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb()", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(0,0,0)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(255,255,255,2)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(255,255,256,0.1)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(3,3,3%,.3)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgb(101%,101%,101%)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(3%,3%,101%,0.3)", {"includePercentValues": true, "allowSpaces": false}]}
+{"fn": "default", "args": ["rgba(255,255,255,0.5)"]}
+{"fn": "default", "args": ["rgb(100%,50%,0%)"]}
+{"fn": "default", "args": ["rgb(100%,50%,0%)", false]}
+{"fn": "default", "args": ["rgb( 0, 0, 0 )", {"allowSpaces": true}]}
+{"fn": "default", "args": ["rgb (0,0,0)", {"allowSpaces": true}]}
+{"fn": "default", "args": ["rgba(0,0,0,1.0)", {"includePercentValues": false}]}
