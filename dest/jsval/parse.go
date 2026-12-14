@@ -106,7 +106,7 @@ var isoDate = regexp.MustCompile(`^([+-][0-9]{6}|[0-9]{4})(?:-([0-9]{2})(?:-([0-
 func ParseDate(s string) (float64, bool) {
 	m := isoDate.FindStringSubmatch(s)
 	if m == nil {
-		return 0, false
+		return parseLegacyDate(s)
 	}
 	num := func(i, def int) int {
 		if m[i] == "" {
@@ -154,4 +154,21 @@ func ParseDate(s string) (float64, bool) {
 
 func daysIn(year, month int) int {
 	return time.Date(year, time.Month(month)+1, 0, 0, 0, 0, 0, time.UTC).Day()
+}
+
+var legacyDate = regexp.MustCompile(`^([0-9]{1,2})/([0-9]{1,2})/([0-9]{4})$`)
+
+// parseLegacyDate handles V8's fallback M/D/YYYY form, read as local midnight.
+func parseLegacyDate(s string) (float64, bool) {
+	m := legacyDate.FindStringSubmatch(s)
+	if m == nil {
+		return 0, false
+	}
+	month, _ := strconv.Atoi(m[1])
+	day, _ := strconv.Atoi(m[2])
+	year, _ := strconv.Atoi(m[3])
+	if month < 1 || month > 12 || day < 1 || day > daysIn(year, month) {
+		return 0, false
+	}
+	return float64(time.Date(year, time.Month(month), day, 0, 0, 0, 0, time.Local).UnixMilli()), true
 }

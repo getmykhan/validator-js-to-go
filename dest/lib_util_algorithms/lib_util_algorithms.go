@@ -1,6 +1,12 @@
 // Package lib_util_algorithms ports src/lib/util/algorithms.js.
 package lib_util_algorithms
 
+import (
+	"unicode/utf16"
+
+	"validator/jserr"
+)
+
 // digit is parseInt(c, 10) for one character; ok is false for NaN.
 func digit(c byte) (int, bool) {
 	if c >= '0' && c <= '9' {
@@ -105,4 +111,24 @@ func VerhoeffCheck(str string) bool {
 		checksum = dTable[checksum][pTable[i%8][d]]
 	}
 	return checksum == 0
+}
+
+// VerhoeffCheckStrict is VerhoeffCheck with the JS failure mode: a non-digit makes the checksum
+// undefined, so the next table lookup throws a TypeError; only a non-digit in the last
+// iteration (the first character) just fails the comparison.
+func VerhoeffCheckStrict(str string) (bool, error) {
+	units := utf16.Encode([]rune(str))
+	checksum := 0
+	n := len(units)
+	for i := 0; i < n; i++ {
+		c := units[n-1-i]
+		if c < '0' || c > '9' {
+			if i < n-1 {
+				return false, jserr.TypeError{Msg: "Cannot read properties of undefined (reading 'undefined')"}
+			}
+			return false, nil
+		}
+		checksum = dTable[checksum][pTable[i%8][int(c-'0')]]
+	}
+	return checksum == 0, nil
 }

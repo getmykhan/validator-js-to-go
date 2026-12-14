@@ -14,7 +14,7 @@ func init() {
 		return lib_util_algorithms.LuhnCheck(argStr(a, 0)), nil
 	}
 	fns["lib-util-algorithms.verhoeffCheck"] = func(a []json.RawMessage) (any, error) {
-		return lib_util_algorithms.VerhoeffCheck(argStr(a, 0)), nil
+		return lib_util_algorithms.VerhoeffCheckStrict(argStr(a, 0))
 	}
 	fns["lib-util-algorithms.reverseMultiplyAndSum"] = func(a []json.RawMessage) (any, error) {
 		var ds []float64
