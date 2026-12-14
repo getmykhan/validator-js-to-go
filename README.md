@@ -7,7 +7,7 @@ An agent ported [validator.js](https://github.com/validatorjs/validator.js) to G
   <img alt="Port in 39 minutes. 34 of 34 upstream commits kept in sync. Median 70 seconds of agent time per commit. 99.9% of validator.js test calls matched." src=".github/readme/stats-light.svg">
 </picture>
 
-The validator.js team writes the JavaScript. The agent keeps the Go port in `dest/` matching it, using [Translator in Chief](https://github.com/getmykhan/translator-in-chief) (chief). The Go has to give the same answer as the JavaScript on 29,030 recorded calls, and `chief gate` blocks any commit where it doesn't.
+The validator.js team writes the JavaScript. The agent keeps the Go port in `dest/` matching it, using [Translator in Chief](https://github.com/getmykhan/translator-in-chief) (chief). The Go has to give the same answer as the JavaScript on 38,196 recorded calls, and `chief gate` blocks any commit where it doesn't.
 
 Add chief to your own repo in Claude Code:
 
@@ -82,25 +82,29 @@ In step 2, chief runs the JavaScript from before and after the commit on every r
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/drift-dark.svg">
-  <img alt="Go answers that differ from the JavaScript on validator.js's 13,902 test calls: 24 after the port, flat until upstream commit 7d42ed2, then 18 through the last commit." src=".github/readme/drift-light.svg">
+  <img alt="Go answers that differ from the JavaScript on validator.js's 13,902 test calls: 24 after the port, flat until upstream commit 7d42ed2, then 18 through the last commit, then 14 after the chief 0.7.0 upgrade." src=".github/readme/drift-light.svg">
 </picture>
 
 chief doesn't run validator.js's mocha tests, so a separate script graded the port with them. It traced every top-level call the tests make at upstream HEAD, 13,902 in all, answered each one with the JavaScript at every commit, and put the same call to the Go.
 
-The count of wrong answers never went up. Upstream removed six in 7d42ed2, when it changed `isByteLength` to treat unpaired UTF-16 surrogates the way the Go already did. The other 18 are `isAfter` and `isBefore` with non-ISO dates like `08/04/2011`. The JavaScript spec lets each engine parse those strings its own way, and no recorded input in this repo uses one, so the gate can't see that gap.
+The count of wrong answers never went up. Upstream removed six in 7d42ed2, when it changed `isByteLength` to treat unpaired UTF-16 surrogates the way the Go already did. That left 18, all `isAfter` and `isBefore` calls with dates that aren't ISO.
+
+chief 0.7.0 reads the test files for values. In the `isBefore` tests it found `08/04/2011`, a date the Go rejected and the JavaScript accepted. It also caught `verhoeffCheck` returning false where the JavaScript throws. The agent fixed both in 5 minutes for $0.28, and four more test calls matched. The last 14 use dates the tests build while they run, such as `new Date(2011, 7, 4).toString()`. No test file spells those out, so chief can't see them.
 
 | After | Go answers that differ |
 |---|---|
 | the port and commits 1 to 25 | 24 of 13,902 |
 | commits 26 (7d42ed2) to 34 | 18 of 13,902 |
+| the chief 0.7.0 upgrade and the agent's fix | 14 of 13,902 |
 
 ## How it ran
 
 1. Start from validator.js 13.15.20 (upstream 4af6124) with the chief plugin installed. Ask the agent to port `src/` to a Go module in `dest/` and stop when `chief gate` passes.
 2. The agent runs `chief plan`, ports one file per unit, records cases from the JavaScript, and checks the Go against them. `build-browser.js` builds the JavaScript browser bundle and has no use in Go, so the agent proposes an exemption and a person approves it with `chief exempt build-browser.js --approve`.
 3. Apply each later upstream commit that touched `src/` as its own commit. Tell the agent: bring the Go up to date if this change needs it, then commit.
+4. Upgrade to chief 0.7.0 and run `chief record` on every unit. The gate fails on two units. Tell the agent to fix the Go until `chief gate` passes.
 
-`git log` shows each step: the upstream commit under its original author, naming the validator.js commit it came from, then the agent's Go commit.
+`git log` shows each step: the upstream commit, named for the validator.js commit it came from, then the agent's Go commit.
 
 ## Layout
 
