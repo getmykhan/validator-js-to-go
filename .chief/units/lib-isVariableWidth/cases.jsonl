@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 252918, "source": "src/lib/isVariableWidth.js", "source_sha256": "2c91775a1ad900c823f8e80cd60d05974062a6d1a56a489b5eb980ee0fde369c", "upstream": {"src/lib/isFullWidth.js": "73bb5386e5dff1ecc262ff2e056e13a15bdf5980391b37310cce25ea8d82f0a4", "src/lib/isHalfWidth.js": "d4225a8982263d1496cc9d040d522b7b8af1781cc354d170f33544c97dbf2425", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 250834, "source": "src/lib/isVariableWidth.js", "source_sha256": "2c91775a1ad900c823f8e80cd60d05974062a6d1a56a489b5eb980ee0fde369c", "upstream": {"src/lib/isFullWidth.js": "73bb5386e5dff1ecc262ff2e056e13a15bdf5980391b37310cce25ea8d82f0a4", "src/lib/isHalfWidth.js": "d4225a8982263d1496cc9d040d522b7b8af1781cc354d170f33544c97dbf2425", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["\u3072\u3089\u304c\u306a\u30ab\u30bf\u30ab\u30ca\u6f22\u5b57ABCDE"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\uff13\u30fc\uff10123"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\uff26\uff76\uff80\uff76\uff85\uff9e\uffac"], "fn": "default"}, "expect": {"ok": true}}
@@ -118,3 +118,5 @@
 {"call": {"args": ["5"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["E!7kc\ud83d\ude00"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\u0130\ud83d\ude001Oe\u0301\u00df"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [123456], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isVariableWidth"], "fn": "default"}, "expect": {"ok": false}}

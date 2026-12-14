@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1056079, "source": "src/lib/isISSN.js", "source_sha256": "b7d1573ca50393735d635199c836116f7614799c5fe48c41a7b4c1940bc95967", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1125755, "source": "src/lib/isISSN.js", "source_sha256": "b7d1573ca50393735d635199c836116f7614799c5fe48c41a7b4c1940bc95967", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["0378-5955"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["0000-0000"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["2434-561X"], "fn": "default"}, "expect": {"ok": true}}
@@ -167,3 +167,32 @@
 {"call": {"args": ["G\u03a9", {"case_sensitive": true, "require_hyphen": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["R.\u0131\r\n\ufb01", {"case_sensitive": true, "require_hyphen": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["4X973", {"case_sensitive": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [37, {"case_sensitive": false, "require_hyphen": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [123, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [378, {"case_sensitive": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1234, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1684, {"case_sensitive": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2434, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5370, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5954, {"case_sensitive": false, "require_hyphen": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5955, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1896016, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3785955, {"case_sensitive": false, "require_hyphen": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [19960791, {"case_sensitive": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20905076, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0000-0000", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0000-0001", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01896016", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["037-1234", {"case_sensitive": false, "require_hyphen": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0378-123", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0378-5954", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0378-5955", {"case_sensitive": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1684-5370", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["19960791", {"case_sensitive": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["20905076", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2434-561c", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2434-561x", {"case_sensitive": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2434561X", {"case_sensitive": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2434561x", {"case_sensitive": false, "require_hyphen": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isISSN", {"case_sensitive": false}], "fn": "default"}, "expect": {"ok": false}}

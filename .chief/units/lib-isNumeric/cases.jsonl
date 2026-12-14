@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 613167, "source": "src/lib/isNumeric.js", "source_sha256": "2ebbf54ea8e1916107b094202d5a18640f19573b2e3617ead59c665668f0560e", "upstream": {"src/lib/alpha.js": "1809a6799b2f401b512bee356574f30f2e1211c6f7ca417bc33744233cc9fac2", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 695036, "source": "src/lib/isNumeric.js", "source_sha256": "2ebbf54ea8e1916107b094202d5a18640f19573b2e3617ead59c665668f0560e", "upstream": {"src/lib/alpha.js": "1809a6799b2f401b512bee356574f30f2e1211c6f7ca417bc33744233cc9fac2", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["123"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["00123"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["-00123"], "fn": "default"}, "expect": {"ok": true}}
@@ -197,3 +197,19 @@
 {"call": {"args": ["U", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["2\u066b5", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["%KmB", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [123, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [" ", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+000000", null], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+123", {"locale": "ar"}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["-0", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["-00123", {"locale": "de-DE"}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [".", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0", {"locale": "ar"}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["00123", {"locale": "xx-XX", "no_symbols": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["123", {"locale": "xx-XX"}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["123,123", {"locale": "ar"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123.123", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["fr-CA", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["fr-FR", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isNumeric", {"locale": "xx-XX", "no_symbols": false}], "fn": "default"}, "expect": {"ok": false}}

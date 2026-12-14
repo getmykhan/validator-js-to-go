@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 334172, "source": "src/lib/isISIN.js", "source_sha256": "bc7582fe755d9e5ae8c11bce475a09797115d45086c353ec451c89edf58eb5af", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 364337, "source": "src/lib/isISIN.js", "source_sha256": "bc7582fe755d9e5ae8c11bce475a09797115d45086c353ec451c89edf58eb5af", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["AU0000XVGZA3"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["DE000BAY0017"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["BE0003796134"], "fn": "default"}, "expect": {"ok": true}}
@@ -125,3 +125,5 @@
 {"call": {"args": ["P"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["];_"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["xp$gW"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [5398228707871528], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isISIN"], "fn": "default"}, "expect": {"ok": false}}

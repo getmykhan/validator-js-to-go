@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 226085, "source": "src/lib/equals.js", "source_sha256": "fa37a5bdd55f8fb3d629a24aca6c1ca8be69b21fe8b9725c990db97af9f56b60", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 221585, "source": "src/lib/equals.js", "source_sha256": "fa37a5bdd55f8fb3d629a24aca6c1ca8be69b21fe8b9725c990db97af9f56b60", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["abc"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["abc", "abc"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": [], "fn": "default"}, "expect": {"err": "TypeError"}}
@@ -183,3 +183,31 @@
 {"call": {"args": ["FY", ""], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["+# ", 1], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [",|kOD", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", 123], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123", 123], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Abc", 123], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", 123], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["equals", 123], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Abc", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["equals", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "123"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123", "123"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Abc", "123"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", "123"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["equals", "123"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "Abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123", "Abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Abc", "Abc"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["abc", "Abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["equals", "Abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123", "abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Abc", "abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["equals", "abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "equals"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["123", "equals"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Abc", "equals"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", "equals"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["equals", "equals"], "fn": "default"}, "expect": {"ok": true}}

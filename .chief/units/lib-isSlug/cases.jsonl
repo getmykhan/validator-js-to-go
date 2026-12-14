@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 441037, "source": "src/lib/isSlug.js", "source_sha256": "0f8fb044377025385c5010f5718a0cf6385c0adc0ced86c7f6a384126143b9e9", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 278464, "source": "src/lib/isSlug.js", "source_sha256": "0f8fb044377025385c5010f5718a0cf6385c0adc0ced86c7f6a384126143b9e9", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["foo"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["foo-bar"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["foo_bar"], "fn": "default"}, "expect": {"ok": true}}
@@ -122,3 +122,6 @@
 {"call": {"args": ["\\js,-3"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [".jG-"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["-1__\\111 a"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [75], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isSlug"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["slug.is.cool"], "fn": "default"}, "expect": {"ok": false}}

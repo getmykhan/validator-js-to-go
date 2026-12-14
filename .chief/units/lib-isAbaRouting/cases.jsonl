@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 297379, "source": "src/lib/isAbaRouting.js", "source_sha256": "54e27b6da22aa65eb015e28b664b06cc4239bafb44ad628c6faed74ee39bed47", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 644420, "source": "src/lib/isAbaRouting.js", "source_sha256": "54e27b6da22aa65eb015e28b664b06cc4239bafb44ad628c6faed74ee39bed47", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["322070381"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["011103093"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["263170175"], "fn": "default"}, "expect": {"ok": true}}
@@ -113,3 +113,13 @@
 {"call": {"args": ["E!7kc\ud83d\ude00"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u0130\ud83d\ude001Oe\u0301\u00df"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["97096637"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [11103093], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [12430306], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [124303065], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [263170175], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [322070381], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [382070381], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [426317017], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [603558459], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [789456124], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isAbaRouting"], "fn": "default"}, "expect": {"ok": false}}

@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 383540, "source": "src/lib/toFloat.js", "source_sha256": "1b568c2e74afe1d645d60b138754a2e122d0f48522824440c38e00b03afdb665", "upstream": {"src/lib/alpha.js": "1809a6799b2f401b512bee356574f30f2e1211c6f7ca417bc33744233cc9fac2", "src/lib/isFloat.js": "3abac7f46fc4306b18c24973be8b44e1fe2b60c6c1eb38992f21dcb9099eed26", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/nullUndefinedCheck.js": "f0fe235126be701e97396fe6767d5aaf2609b2eaa9c306c3cd572e7e5c9c5d86"}, "version": 1}}
+{"$chief": {"elapsed_ns": 448919, "source": "src/lib/toFloat.js", "source_sha256": "1b568c2e74afe1d645d60b138754a2e122d0f48522824440c38e00b03afdb665", "upstream": {"src/lib/alpha.js": "1809a6799b2f401b512bee356574f30f2e1211c6f7ca417bc33744233cc9fac2", "src/lib/isFloat.js": "3abac7f46fc4306b18c24973be8b44e1fe2b60c6c1eb38992f21dcb9099eed26", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/nullUndefinedCheck.js": "f0fe235126be701e97396fe6767d5aaf2609b2eaa9c306c3cd572e7e5c9c5d86"}, "version": 1}}
 {"call": {"args": ["1.5"], "fn": "default"}, "expect": {"ok": 1.5}}
 {"call": {"args": ["-.5e-3"], "fn": "default"}, "expect": {"ok": -0.0005}}
 {"call": {"args": ["abc"], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
@@ -101,3 +101,12 @@
 {"call": {"args": ["\u0130\ud83d\ude001Oe\u0301\u00df"], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
 {"call": {"args": ["+0EE6+-3"], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
 {"call": {"args": ["n;6\u00a0"], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": [31], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2020], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["-2.5"], "fn": "default"}, "expect": {"ok": -2.5}}
+{"call": {"args": [".5"], "fn": "default"}, "expect": {"ok": 0.5}}
+{"call": {"args": ["2."], "fn": "default"}, "expect": {"ok": 2}}
+{"call": {"args": ["2020-01-06T14:31:00.135Z"], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["function"], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["should export sanitizers"], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}
+{"call": {"args": ["toFloat"], "fn": "default"}, "expect": {"ok": {"$float": "nan"}}}

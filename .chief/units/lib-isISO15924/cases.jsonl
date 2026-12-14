@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 208098, "source": "src/lib/isISO15924.js", "source_sha256": "f4b1b7445ce3e63341940a938a3b08a48dca3649e28c4b0bc242b5319443a2dd", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 239760, "source": "src/lib/isISO15924.js", "source_sha256": "f4b1b7445ce3e63341940a938a3b08a48dca3649e28c4b0bc242b5319443a2dd", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["Adlm"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["Armi"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["Batk"], "fn": "default"}, "expect": {"ok": true}}
@@ -155,3 +155,13 @@
 {"call": {"args": ["0#7;Rz"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\t`th\u200b\ud83d\udc4d\ud83c\udffd"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["teD|fF"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Bass"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Copt"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Dsrt"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Egyd"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Lati"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Latn"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Qaby"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["arab"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isISO15924"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["zzzz"], "fn": "default"}, "expect": {"ok": false}}

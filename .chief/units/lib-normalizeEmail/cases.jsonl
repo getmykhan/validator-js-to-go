@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1714165, "source": "src/lib/normalizeEmail.js", "source_sha256": "1c6996bdad4dd1656698efe2cd7d693162a6140c5d41fd03639f127369798727", "upstream": {"src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 2112918, "source": "src/lib/normalizeEmail.js", "source_sha256": "1c6996bdad4dd1656698efe2cd7d693162a6140c5d41fd03639f127369798727", "upstream": {"src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["Foo.Bar+baz@gmail.com"], "fn": "default"}, "expect": {"ok": "foobar@gmail.com"}}
 {"call": {"args": ["Foo.Bar+baz@googlemail.com"], "fn": "default"}, "expect": {"ok": "foobar@gmail.com"}}
 {"call": {"args": ["Foo.Bar+baz@icloud.com"], "fn": "default"}, "expect": {"ok": "foo.bar@icloud.com"}}
@@ -181,3 +181,87 @@
 {"call": {"args": [1, {"all_lowercase": false, "gmail_convert_googlemaildotcom": false, "gmail_lowercase": true, "gmail_remove_dots": true, "gmail_remove_subaddress": true, "icloud_lowercase": false, "icloud_remove_subaddress": false, "outlookdotcom_lowercase": false, "outlookdotcom_remove_subaddress": true, "yahoo_lowercase": false, "yahoo_remove_subaddress": false, "yandex_convert_yandexru": true, "yandex_lowercase": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["a+", null], "fn": "default"}, "expect": {"ok": "@a+"}}
 {"call": {"args": [2, {"all_lowercase": false, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": false, "gmail_remove_dots": true, "gmail_remove_subaddress": false, "icloud_lowercase": true, "icloud_remove_subaddress": false, "outlookdotcom_lowercase": false, "outlookdotcom_remove_subaddress": false, "yahoo_lowercase": false, "yahoo_remove_subaddress": false, "yandex_convert_yandexru": true, "yandex_lowercase": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["\"foo@bar\"@baz.com", null], "fn": "default"}, "expect": {"ok": "\"foo@bar\"@baz.com"}}
+{"call": {"args": ["-", {"yahoo_remove_subaddress": true, "yandex_convert_yandexru": false}], "fn": "default"}, "expect": {"ok": "@-"}}
+{"call": {"args": [": ", null], "fn": "default"}, "expect": {"ok": "@: "}}
+{"call": {"args": ["@gmail.com", {"yahoo_remove_subaddress": true, "yandex_convert_yandexru": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["@icloud.com", {"all_lowercase": true, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["@outlook.com", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["@yahoo.com", {"all_lowercase": false, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JOHN@live.CA", null], "fn": "default"}, "expect": {"ok": "john@live.ca"}}
+{"call": {"args": ["JOHN@live.ca", {"all_lowercase": true, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "john@live.ca"}}
+{"call": {"args": ["ME@gMAil.com", {"all_lowercase": false, "gmail_convert_googlemaildotcom": false, "gmail_lowercase": false, "gmail_remove_dots": false, "gmail_remove_subaddress": false, "icloud_lowercase": false, "icloud_remove_subaddress": true, "outlookdotcom_lowercase": false, "outlookdotcom_remove_subaddress": false, "yahoo_lowercase": true, "yahoo_remove_subaddress": false, "yandex_convert_yandexru": false, "yandex_lowercase": true}], "fn": "default"}, "expect": {"ok": "ME@gmail.com"}}
+{"call": {"args": ["ME@gmail.com", null], "fn": "default"}, "expect": {"ok": "me@gmail.com"}}
+{"call": {"args": ["ME@icloud.COM", {}], "fn": "default"}, "expect": {"ok": "me@icloud.com"}}
+{"call": {"args": ["ME@icloud.com", {}], "fn": "default"}, "expect": {"ok": "me@icloud.com"}}
+{"call": {"args": ["ME@me.COM", {"all_lowercase": true, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": true, "gmail_remove_dots": false, "gmail_remove_subaddress": true, "icloud_lowercase": true, "icloud_remove_subaddress": false, "outlookdotcom_lowercase": true, "outlookdotcom_remove_subaddress": false, "yahoo_lowercase": true, "yahoo_remove_subaddress": true, "yandex_convert_yandexru": false, "yandex_lowercase": true}], "fn": "default"}, "expect": {"ok": "me@me.com"}}
+{"call": {"args": ["ME@me.com", {}], "fn": "default"}, "expect": {"ok": "me@me.com"}}
+{"call": {"args": ["ME@outlook.COM", {"yahoo_remove_subaddress": true, "yandex_convert_yandexru": false}], "fn": "default"}, "expect": {"ok": "me@outlook.com"}}
+{"call": {"args": ["ME@outlook.com", null], "fn": "default"}, "expect": {"ok": "me@outlook.com"}}
+{"call": {"args": ["ME@yandex.RU", {}], "fn": "default"}, "expect": {"ok": "me@yandex.ru"}}
+{"call": {"args": ["ME@yandex.ru", {"all_lowercase": false, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": false, "gmail_remove_dots": true, "gmail_remove_subaddress": true, "icloud_lowercase": true, "icloud_remove_subaddress": false, "outlookdotcom_lowercase": false, "outlookdotcom_remove_subaddress": true, "yahoo_lowercase": false, "yahoo_remove_subaddress": false, "yandex_convert_yandexru": false, "yandex_lowercase": false}], "fn": "default"}, "expect": {"ok": "ME@yandex.ru"}}
+{"call": {"args": ["ME@ymail.COM", {"all_lowercase": false, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": false, "gmail_remove_dots": false, "gmail_remove_subaddress": false, "icloud_lowercase": false, "icloud_remove_subaddress": false, "outlookdotcom_lowercase": true, "outlookdotcom_remove_subaddress": true, "yahoo_lowercase": false, "yahoo_remove_subaddress": true, "yandex_convert_yandexru": false, "yandex_lowercase": false}], "fn": "default"}, "expect": {"ok": "ME@ymail.com"}}
+{"call": {"args": ["ME@ymail.com", null], "fn": "default"}, "expect": {"ok": "me@ymail.com"}}
+{"call": {"args": ["SOME.name+me@GMAIL.com", {"yahoo_remove_subaddress": false, "yandex_convert_yandexru": false}], "fn": "default"}, "expect": {"ok": "somename@gmail.com"}}
+{"call": {"args": ["SOME.name+me@googlEmail.com", {"all_lowercase": true, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "some.name@gmail.com"}}
+{"call": {"args": ["SOME.name+me@googlemail.COM", {"all_lowercase": false, "gmail_convert_googlemaildotcom": false, "gmail_lowercase": false, "gmail_remove_dots": true, "gmail_remove_subaddress": false, "icloud_lowercase": false, "icloud_remove_subaddress": true, "outlookdotcom_lowercase": false, "outlookdotcom_remove_subaddress": false, "yahoo_lowercase": false, "yahoo_remove_subaddress": true, "yandex_convert_yandexru": false, "yandex_lowercase": true}], "fn": "default"}, "expect": {"ok": "SOMEname+me@googlemail.com"}}
+{"call": {"args": ["SOME.name+me@googlemail.com", {"yahoo_remove_subaddress": true, "yandex_convert_yandexru": false}], "fn": "default"}, "expect": {"ok": "somename@gmail.com"}}
+{"call": {"args": ["SOME.name@GMAIL.com", {"yahoo_remove_subaddress": false, "yandex_convert_yandexru": false}], "fn": "default"}, "expect": {"ok": "somename@gmail.com"}}
+{"call": {"args": ["SOME.name@gmail.com", {"all_lowercase": false, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "somename@gmail.com"}}
+{"call": {"args": ["SOME.name@me.com", null], "fn": "default"}, "expect": {"ok": "some.name@me.com"}}
+{"call": {"args": ["SOME.name@outlook.ie", {"all_lowercase": false, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": false, "gmail_remove_dots": true, "gmail_remove_subaddress": false, "icloud_lowercase": false, "icloud_remove_subaddress": false, "outlookdotcom_lowercase": true, "outlookdotcom_remove_subaddress": false, "yahoo_lowercase": true, "yahoo_remove_subaddress": true, "yandex_convert_yandexru": false, "yandex_lowercase": true}], "fn": "default"}, "expect": {"ok": "some.name@outlook.ie"}}
+{"call": {"args": ["SOME.name@yahoo.ca", null], "fn": "default"}, "expect": {"ok": "some.name@yahoo.ca"}}
+{"call": {"args": ["SOME.name@yandex.ru", {}], "fn": "default"}, "expect": {"ok": "some.name@yandex.ru"}}
+{"call": {"args": ["TEST@FOO.COM", {"all_lowercase": false, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "TEST@foo.com"}}
+{"call": {"args": ["TEST@ME.COM", {"yahoo_remove_subaddress": false, "yandex_convert_yandexru": true}], "fn": "default"}, "expect": {"ok": "test@me.com"}}
+{"call": {"args": ["TEST@foo.com", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "test@foo.com"}}
+{"call": {"args": ["TEST@me.com", {"all_lowercase": true, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "test@me.com"}}
+{"call": {"args": ["blAH@x.com", {"all_lowercase": true, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "blah@x.com"}}
+{"call": {"args": ["foo+bar@gmail.com", {"yahoo_remove_subaddress": true, "yandex_convert_yandexru": true}], "fn": "default"}, "expect": {"ok": "foo@gmail.com"}}
+{"call": {"args": ["foo+bar@hotmail.co.uk", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "foo@hotmail.co.uk"}}
+{"call": {"args": ["foo+bar@icloud.com", {}], "fn": "default"}, "expect": {"ok": "foo@icloud.com"}}
+{"call": {"args": ["foo+bar@live.fr", {"all_lowercase": false, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "foo@live.fr"}}
+{"call": {"args": ["foo+bar@me.com", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "foo@me.com"}}
+{"call": {"args": ["foo+bar@unknown.com", {"all_lowercase": false, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "foo+bar@unknown.com"}}
+{"call": {"args": ["foo+bar@yahoo.com", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "foo+bar@yahoo.com"}}
+{"call": {"args": ["foo-bar@yahoo.com", {}], "fn": "default"}, "expect": {"ok": "foo@yahoo.com"}}
+{"call": {"args": ["foo@gmail.com", null], "fn": "default"}, "expect": {"ok": "foo@gmail.com"}}
+{"call": {"args": ["foo@hotmail.co.uk", {"all_lowercase": false, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "foo@hotmail.co.uk"}}
+{"call": {"args": ["foo@icloud.com", {"yahoo_remove_subaddress": true, "yandex_convert_yandexru": false}], "fn": "default"}, "expect": {"ok": "foo@icloud.com"}}
+{"call": {"args": ["foo@live.fr", {}], "fn": "default"}, "expect": {"ok": "foo@live.fr"}}
+{"call": {"args": ["foo@me.com", {}], "fn": "default"}, "expect": {"ok": "foo@me.com"}}
+{"call": {"args": ["foo@yahoo.com", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "foo@yahoo.com"}}
+{"call": {"args": ["hans@m\u7aefller.com", {"all_lowercase": true, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": false, "gmail_remove_dots": true, "gmail_remove_subaddress": false, "icloud_lowercase": true, "icloud_remove_subaddress": true, "outlookdotcom_lowercase": true, "outlookdotcom_remove_subaddress": true, "yahoo_lowercase": false, "yahoo_remove_subaddress": true, "yandex_convert_yandexru": true, "yandex_lowercase": true}], "fn": "default"}, "expect": {"ok": "hans@m\u7aefller.com"}}
+{"call": {"args": ["john@live.ca", null], "fn": "default"}, "expect": {"ok": "john@live.ca"}}
+{"call": {"args": ["matthew..example@gmail.com", {"all_lowercase": true, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "matthew..example@gmail.com"}}
+{"call": {"args": ["me@gmail.com", {"all_lowercase": false, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "me@gmail.com"}}
+{"call": {"args": ["me@icloud.com", {"all_lowercase": true, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": false, "gmail_remove_dots": false, "gmail_remove_subaddress": true, "icloud_lowercase": false, "icloud_remove_subaddress": true, "outlookdotcom_lowercase": true, "outlookdotcom_remove_subaddress": true, "yahoo_lowercase": true, "yahoo_remove_subaddress": true, "yandex_convert_yandexru": false, "yandex_lowercase": false}], "fn": "default"}, "expect": {"ok": "me@icloud.com"}}
+{"call": {"args": ["me@me.com", null], "fn": "default"}, "expect": {"ok": "me@me.com"}}
+{"call": {"args": ["me@outlook.com", {"all_lowercase": false, "gmail_convert_googlemaildotcom": false, "gmail_lowercase": true, "gmail_remove_dots": false, "gmail_remove_subaddress": false, "icloud_lowercase": true, "icloud_remove_subaddress": false, "outlookdotcom_lowercase": false, "outlookdotcom_remove_subaddress": false, "yahoo_lowercase": false, "yahoo_remove_subaddress": true, "yandex_convert_yandexru": false, "yandex_lowercase": true}], "fn": "default"}, "expect": {"ok": "me@outlook.com"}}
+{"call": {"args": ["me@ymail.com", null], "fn": "default"}, "expect": {"ok": "me@ymail.com"}}
+{"call": {"args": ["my.self@foo.com", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "my.self@foo.com"}}
+{"call": {"args": ["normalizeEmail", {"all_lowercase": true, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": false, "gmail_remove_dots": true, "gmail_remove_subaddress": true, "icloud_lowercase": true, "icloud_remove_subaddress": true, "outlookdotcom_lowercase": false, "outlookdotcom_remove_subaddress": true, "yahoo_lowercase": false, "yahoo_remove_subaddress": false, "yandex_convert_yandexru": false, "yandex_lowercase": true}], "fn": "default"}, "expect": {"ok": "@normalizeemail"}}
+{"call": {"args": ["some.Name+extension@GoogleMail.com", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "somename@gmail.com"}}
+{"call": {"args": ["some.name+extension@gmail.com", {"all_lowercase": true, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": false, "gmail_remove_dots": true, "gmail_remove_subaddress": false, "icloud_lowercase": false, "icloud_remove_subaddress": true, "outlookdotcom_lowercase": false, "outlookdotcom_remove_subaddress": false, "yahoo_lowercase": true, "yahoo_remove_subaddress": false, "yandex_convert_yandexru": false, "yandex_lowercase": false}], "fn": "default"}, "expect": {"ok": "somename+extension@gmail.com"}}
+{"call": {"args": ["some.name+extension@unknown.com", {}], "fn": "default"}, "expect": {"ok": "some.name+extension@unknown.com"}}
+{"call": {"args": ["some.name..multiple@gmail.com", {"all_lowercase": true, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": true, "gmail_remove_dots": true, "gmail_remove_subaddress": false, "icloud_lowercase": true, "icloud_remove_subaddress": true, "outlookdotcom_lowercase": false, "outlookdotcom_remove_subaddress": true, "yahoo_lowercase": true, "yahoo_remove_subaddress": false, "yandex_convert_yandexru": false, "yandex_lowercase": false}], "fn": "default"}, "expect": {"ok": "somename..multiple@gmail.com"}}
+{"call": {"args": ["some.name.middleName+extension@gmail.com", null], "fn": "default"}, "expect": {"ok": "somenamemiddlename@gmail.com"}}
+{"call": {"args": ["some.name@gmail.com", {}], "fn": "default"}, "expect": {"ok": "somename@gmail.com"}}
+{"call": {"args": ["some.name@googleMail.com", {"all_lowercase": true, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "some.name@gmail.com"}}
+{"call": {"args": ["some.name@me.com", {}], "fn": "default"}, "expect": {"ok": "some.name@me.com"}}
+{"call": {"args": ["some.name@outlook.ie", null], "fn": "default"}, "expect": {"ok": "some.name@outlook.ie"}}
+{"call": {"args": ["some.name@yahoo.ca", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "some.name@yahoo.ca"}}
+{"call": {"args": ["some.name@yandex.ru", null], "fn": "default"}, "expect": {"ok": "some.name@yandex.ru"}}
+{"call": {"args": ["somename..multiple@gmail.com", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "somename..multiple@gmail.com"}}
+{"call": {"args": ["somename@gmail.com", {}], "fn": "default"}, "expect": {"ok": "somename@gmail.com"}}
+{"call": {"args": ["somename@googlemail.com", {}], "fn": "default"}, "expect": {"ok": "somename@gmail.com"}}
+{"call": {"args": ["somenamemiddlename@gmail.com", {"all_lowercase": false, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "somenamemiddlename@gmail.com"}}
+{"call": {"args": ["test@FOO.COM", null], "fn": "default"}, "expect": {"ok": "test@foo.com"}}
+{"call": {"args": ["test@foo.com", {"yahoo_remove_subaddress": true, "yandex_convert_yandexru": true}], "fn": "default"}, "expect": {"ok": "test@foo.com"}}
+{"call": {"args": ["test@me.com", null], "fn": "default"}, "expect": {"ok": "test@me.com"}}
+{"call": {"args": ["test@ya.ru", {"all_lowercase": true, "gmail_convert_googlemaildotcom": true, "gmail_lowercase": true, "gmail_remove_dots": true, "gmail_remove_subaddress": false, "icloud_lowercase": false, "icloud_remove_subaddress": true, "outlookdotcom_lowercase": false, "outlookdotcom_remove_subaddress": false, "yahoo_lowercase": true, "yahoo_remove_subaddress": true, "yandex_convert_yandexru": true, "yandex_lowercase": true}], "fn": "default"}, "expect": {"ok": "test@yandex.ru"}}
+{"call": {"args": ["test@yandex.by", null], "fn": "default"}, "expect": {"ok": "test@yandex.ru"}}
+{"call": {"args": ["test@yandex.com", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "test@yandex.ru"}}
+{"call": {"args": ["test@yandex.kz", {"all_lowercase": true, "gmail_remove_dots": false}], "fn": "default"}, "expect": {"ok": "test@yandex.ru"}}
+{"call": {"args": ["test@yandex.ru", null], "fn": "default"}, "expect": {"ok": "test@yandex.ru"}}
+{"call": {"args": ["test@yandex.ua", {"all_lowercase": true, "gmail_remove_dots": true}], "fn": "default"}, "expect": {"ok": "test@yandex.ru"}}

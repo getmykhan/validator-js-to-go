@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 332501, "source": "src/lib/isLuhnNumber.js", "source_sha256": "46458d5f19912153b99f9f97342284b69cd8ef3099f0fd15813887588da172ad", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 788460, "source": "src/lib/isLuhnNumber.js", "source_sha256": "46458d5f19912153b99f9f97342284b69cd8ef3099f0fd15813887588da172ad", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["0"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["5421"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["01234567897"], "fn": "default"}, "expect": {"ok": true}}
@@ -113,3 +113,20 @@
 {"call": {"args": ["E"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["8`d"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["@Bm"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2210], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4716], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4929], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5188], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5379], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5421], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5422], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5662], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7141], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7226], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1234567897], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [36050234196908], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [375556917985515], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4716461583322103], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [123456789012345678906], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [123456789012345678901234567891], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isLuhnNumber"], "fn": "default"}, "expect": {"ok": false}}

@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 453959, "source": "src/lib/isLowercase.js", "source_sha256": "5d8a93bb2d4db47cc3a2939634141cfe1bb55d5cd5863d6d1b34b176fdddce8f", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 533087, "source": "src/lib/isLowercase.js", "source_sha256": "5d8a93bb2d4db47cc3a2939634141cfe1bb55d5cd5863d6d1b34b176fdddce8f", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["abc"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["abc123"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["this is lowercase."], "fn": "default"}, "expect": {"ok": true}}
@@ -106,3 +106,4 @@
 {"call": {"args": ["5"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["E!7kc\ud83d\ude00"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u0130\ud83d\ude001Oe\u0301\u00df"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isLowercase"], "fn": "default"}, "expect": {"ok": false}}

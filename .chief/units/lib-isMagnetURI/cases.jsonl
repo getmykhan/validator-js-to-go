@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 615043, "source": "src/lib/isMagnetURI.js", "source_sha256": "70ca434ce917565d80e8fcff3be5c24c457d0b793d495a77d53f2dbe672f59eb", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 693330, "source": "src/lib/isMagnetURI.js", "source_sha256": "70ca434ce917565d80e8fcff3be5c24c457d0b793d495a77d53f2dbe672f59eb", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["magnet:?xt.1=urn:sha1:ABCDEFGHIJKLMNOPQRSTUVWXYZ123456&xt.2=urn:sha1:ABCDEFGHIJKLMNOPQRSTUVWXYZ123456"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["magnet:?xt=urn:btih:ABCDEFGHIJKLMNOPQRSTUVWXYZ12345678901234&dn=helloword2000&tr=udp://helloworld:1337/announce"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["magnet:?xt=urn:btih:ABCDEFGHIJKLMNOPQRSTUVWXYZ12345678901234&dn=foo"], "fn": "default"}, "expect": {"ok": true}}
@@ -127,3 +127,5 @@
 {"call": {"args": ["Iu"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["haaeanm"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["jRU"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1337], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isMagnetURI"], "fn": "default"}, "expect": {"ok": false}}

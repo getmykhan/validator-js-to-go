@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 427376, "source": "src/lib/stripLow.js", "source_sha256": "abcd5f3b25ebb7f78112142719b98a7c7380352d78b3c07934047c2bb921e7c5", "upstream": {"src/lib/blacklist.js": "b9c5fe26baa43e5a9b9ffa38269ea6d71d82c77c54a7ff9c3184d9f9ca5d8386", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 818128, "source": "src/lib/stripLow.js", "source_sha256": "abcd5f3b25ebb7f78112142719b98a7c7380352d78b3c07934047c2bb921e7c5", "upstream": {"src/lib/blacklist.js": "b9c5fe26baa43e5a9b9ffa38269ea6d71d82c77c54a7ff9c3184d9f9ca5d8386", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["a\nb\r\u0000c"], "fn": "default"}, "expect": {"ok": "abc"}}
 {"call": {"args": ["a\nb\r\u0000c", true], "fn": "default"}, "expect": {"ok": "a\nb\rc"}}
 {"call": {"args": ["\u00b2\u01302", false], "fn": "default"}, "expect": {"ok": "\u00b2\u01302"}}
@@ -137,3 +137,11 @@
 {"call": {"args": ["\u00b2W", 1], "fn": "default"}, "expect": {"ok": "\u00b2W"}}
 {"call": {"args": [2, "a"], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["\u001f\u0000\r \u007fa\n", "a"], "fn": "default"}, "expect": {"ok": "\r a\n"}}
+{"call": {"args": [": ", ""], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["stripLow", ""], "fn": "default"}, "expect": {"ok": "stripLow"}}
+{"call": {"args": ["", ": "], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [": ", ": "], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["stripLow", ": "], "fn": "default"}, "expect": {"ok": "stripLow"}}
+{"call": {"args": ["", "stripLow"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [": ", "stripLow"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["stripLow", "stripLow"], "fn": "default"}, "expect": {"ok": "stripLow"}}

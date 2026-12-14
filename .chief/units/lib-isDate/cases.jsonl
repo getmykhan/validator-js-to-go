@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1387171, "source": "src/lib/isDate.js", "source_sha256": "38a7dc18cbca76932c0bd16ddc408275b9a86e5a0da10a90c9ee261da3eac57d", "upstream": {"src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1339299, "source": "src/lib/isDate.js", "source_sha256": "38a7dc18cbca76932c0bd16ddc408275b9a86e5a0da10a90c9ee261da3eac57d", "upstream": {"src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["2020/02/29"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["2021/02/29"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["2020-12-31"], "fn": "default"}, "expect": {"ok": true}}
@@ -308,3 +308,202 @@
 {"call": {"args": [[], {"delimiters": ["/", ".", "-"], "format": "MM-DD-YY", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["<x:En", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["", {"delimiters": ["-", "-", "-"], "format": "YYYY/MM/DD", "strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2014, ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020-02-30", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["03.15.2014", " "], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-01", " "], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [15072002, "-2020-04-19"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" ", "-2020-04-19"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2014/03/15", "-2020-04-19"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024/", "-2020-04-19"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/07-02", "-2023/05/24"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/07/", "-2023/05/24"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5/7-02", "-2023/05/24"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [29, "."], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2020, "."], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2017-08-04", "."], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-2023/05/24", "/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["03.15.2014", "/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2014-03-15", "/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-01-", "/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/", "01.15.2020"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024 05 01 abc", "01.15.2020"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3/4/aa", "01.15.2020"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [24, "02.15.2014"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2024, "02.15.2014"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "02.29.2020"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-01", "02.29.2020"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" ", "02.29.2020.20"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".", "03.15.2014"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["[object Date]", "03.15.2014"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/07/02", "04.05.2024."], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "04.05.2024.abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/07/24/", "15-07-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2014/02/15", "15-07-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MM.DD.YYYY", "15-07-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc-2023/05/24", "15-07-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-2023/05/24", "15-07-2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".", "15-07-2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "15-07/2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["03.15.2014", "15-07/2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-01", "15-07/2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-01-", "15-07/2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [24, "15-7-2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2024, "15-7-2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/03-15", "15-7-2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15-07-2002", "15/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-01", "15/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isDate", "15/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [42, "15/07"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15-7-2002", "15/07"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["[object Date]", "15/07"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "15/07-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/07/2002", "15/07-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [24, "15/07/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024 05 01 abc", "15/07/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-01-abc", "15/07/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/", "15/07/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15-7-02", "15/07/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024", "15/07/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5/7-02", "15/07/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [30, "15/07/2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2016, "15/07/2024/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/", "15/07/2024/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020-02-30", "15/07/2024/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/", "15/07/24/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/7/2002", "15/07/24/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2019-02-29", "15/07/24/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020-02-29", "15/07/24/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/01/15", "15/07/24/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [5, "15/7/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2014/03/15", "15/7/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-", "15/7/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5/7/02", "15/7/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2020, "15/7/2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15-07/2002", "15/7/2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/02/30", "15/7/2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024", "15/7/2002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [4, "15072002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [42, "15072002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020-02-29", "15072002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "2014-02-15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [31, "2014-02-15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["30/04/--", "2014-02-15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2014, "2014-03-15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [" ", "2014/02/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2014-03-15", "2014/02/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2017-08-04", "2014/02/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/02/29", "2014/03/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/04/31", "2014/03/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024/05/01/", "2014/03/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024/05/01/abc", "2014/03/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["29.02.2020", "2014/03/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2014-02-15", "2017-08-04"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [19, "2019/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2002, "2019/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2016, "2019/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/04/31", "2019/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-", "2019/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DD/MM/YYYY", "2020 02 29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01.15.2020", "2020-02-19"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MM.DD.YYYY", "2020-02-19"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [4, "2020-02-30"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/7/2002", "2020-02-30"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024/", "2020-02-30"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DD/MM/YY", "2020-02-30"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2023, "2020-04-31"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2014-03-15", "2020-04-31"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2002, "2020/01/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2023, "2020/01/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2024, "2020/01/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15-7-02", "2020/01/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024/05/", "2020/01/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5/7/02", "2020/01/15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2016, "2020/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["04.05.2024.abc", "2020/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15-07/2002", "2020/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/07/2002", "2020/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2017-08-04", "2020/02/29"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-01-abc", "2020/02/30"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [42, "2020/03-15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/07/2024/", "2020/03-15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15072002", "2020/03-15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05", "2020/03-15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024/", "2020/03-15"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2016, "2020/04/31"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2014/02/15", "2024"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MM.DD.YYYY", "2024"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [5, "2024 05 01 abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2019-02-29", "2024 05 01 abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5/07/02", "2024 05 01 abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2014/02/15", "2024-"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020-02-19", "2024-"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5/07/02", "2024-"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "2024-05"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15-07-2002", "2024-05"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/03-15", "2024-05"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "2024-05-"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [31, "2024-05-"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/03-15", "2024-05-"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["04.05.2024.abc", "2024-05-01"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024 05 01 abc", "2024-05-01"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-2023/05/24", "2024-05-01-abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-", "2024-05-01-abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".", "2024/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/7/02", "2024/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [15072002, "2024/05"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MM.DD.YYYY", "2024/05"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/07/02", "2024/05/01/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020 02 29", "2024/05/01/"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "2024/05/01/abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2014, "2024/05/01/abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020-02-19", "2024/05/01/abc"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-", "29.02.2020"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-01", "29.02.2020"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [4, "3/4/aa"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [7, "3/4/aa"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024 05 01 abc", "3/4/aa"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5/7/02", "3/4/aa"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01.15.2020", "30/04/--"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020-02-29", "30/04/--"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [24, "5-7-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["-2023/05/24", "5-7-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15-07/2002", "5-7-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15-7-2002", "5-7-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["29.02.2020", "5/07/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-01-abc", "5/7-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2023, "5/7/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15-07/2002", "5/7/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/7/02", "5/7/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-", "5/7/02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "D/M/YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [42, "D/M/YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2017, "D/M/YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [7, "DD/MM/YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024/", "DD/MM/YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024/05/", "DD/MM/YY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2002, "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2020, "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["02.29.2020.20", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["D/M/YY", "DD/MM/YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "MM.DD.YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["04.05.2024.", "MM.DD.YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024/05/01/", "MM.DD.YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["30/04/--", "MM.DD.YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["5/7/02", "MM.DD.YYYY"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2014, "[object Date]"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15/07-02", "[object Date]"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15072002", "[object Date]"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2017-08-04", "[object Date]"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/01/15", "[object Date]"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2024-05-", "[object Date]"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["MM.DD.YYYY", "[object Date]"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2014, "abc-2023/05/24"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/02/30", "abc-2023/05/24"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/04/31", "abc-2023/05/24"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "abc.04.05.2024"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["15072002", "abc.04.05.2024"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [29, "isDate"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["02.29.2020", "isDate"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2020/01/15", "isDate"], "fn": "default"}, "expect": {"ok": false}}

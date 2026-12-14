@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 234130, "source": "src/lib/isOctal.js", "source_sha256": "2ae75d239f317993273ce146d5e7dfce630452bf5948ce3b9b5ce446a3bdeeec", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 276288, "source": "src/lib/isOctal.js", "source_sha256": "2ae75d239f317993273ce146d5e7dfce630452bf5948ce3b9b5ce446a3bdeeec", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["076543210"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["0o01234567"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["abcdefg"], "fn": "default"}, "expect": {"ok": false}}
@@ -108,3 +108,6 @@
 {"call": {"args": ["8o8o00Ooo7O"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["H"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["0OO0O"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [12345678], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [76543210], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isOctal"], "fn": "default"}, "expect": {"ok": false}}

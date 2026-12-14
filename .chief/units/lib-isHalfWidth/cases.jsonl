@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 205169, "source": "src/lib/isHalfWidth.js", "source_sha256": "490e0f61699e375a2bc3312b2d7d770fa6e0167b510e53af5144935607d7e209", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 546958, "source": "src/lib/isHalfWidth.js", "source_sha256": "490e0f61699e375a2bc3312b2d7d770fa6e0167b510e53af5144935607d7e209", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["!\"#$%&()<>/+=-_? ~^|.,@`{}[]"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["l-btn_02--active"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["abc123\u3044"], "fn": "default"}, "expect": {"ok": true}}
@@ -108,3 +108,5 @@
 {"call": {"args": ["\uff61b\uff61baa bb\uff21 "], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["H"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["a  a "], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [11], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isHalfWidth"], "fn": "default"}, "expect": {"ok": true}}

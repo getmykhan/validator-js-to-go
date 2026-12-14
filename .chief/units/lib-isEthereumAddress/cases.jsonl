@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 222076, "source": "src/lib/isEthereumAddress.js", "source_sha256": "1c311342d6091132ac4a54d384acc1227b88f23f7456c6689c7b79be5fddffde", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 981700, "source": "src/lib/isEthereumAddress.js", "source_sha256": "1c311342d6091132ac4a54d384acc1227b88f23f7456c6689c7b79be5fddffde", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["0x0000000000000000000000000000000000000001"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["0x683E07492fBDfDA84457C16546ac3f433BFaa128"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["0x88dA6B6a8D3590e88E0FcadD5CEC56A7C9478319"], "fn": "default"}, "expect": {"ok": true}}
@@ -112,3 +112,4 @@
 {"call": {"args": ["FxFx001xxa1"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["H"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["01101"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isEthereumAddress"], "fn": "default"}, "expect": {"ok": false}}

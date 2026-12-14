@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 3648627, "same": "48f2efdc996876eb0c35acd54073a6f36c6d493347fb5387b6b1ac717ab6d981", "source": "src/lib/isBase32.js", "source_sha256": "1520553946eb1bbbf7b44685bac7a563b75fe3b994609ad7f382e65997de8897", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 499876, "same": "48f2efdc996876eb0c35acd54073a6f36c6d493347fb5387b6b1ac717ab6d981", "source": "src/lib/isBase32.js", "source_sha256": "1520553946eb1bbbf7b44685bac7a563b75fe3b994609ad7f382e65997de8897", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["ZG======"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["JBSQ===="], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["JBSWY==="], "fn": "default"}, "expect": {"ok": true}}
@@ -156,3 +156,87 @@
 {"call": {"args": ["ZAZ", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["j\u200bh\u0130c\ud83d\ude00", {"crockford": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["nC", {"crockford": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [60, 60], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [64, 60], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [12345, 60], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12345", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["60", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["60I", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["64", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["91JPRV3F41BPYWKCCGGG", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["91JPRV3F41BUPYWKCCGGG", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["=m9vYg==", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["B5QQA833C5Q20S3F41MQ8", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["B5QQA833C5Q20S3F41MQ8L", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["B5QQA833OULIC5Q20S3F41MQ8", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JBSQ====", 60], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3A=", 60], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3DP", 60], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3DPEA======", 60], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3DPtesting123", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JBSWY===", 60], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["K5SWYY3PNVSSA5DPEBXG6===", 60], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["K5SWYY3PNVSSA5DPEBXG6ZA=", 60], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Z======", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ZG=====", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ZG======", 60], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Zm9vYm/y====", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Zm=8JBSWY3DP", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isBase32", 60], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [60, 64], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [64, 64], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [12345, 64], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12345", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["60", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["60I", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["64", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["91JPRV3F41BPYWKCCGGG", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["91JPRV3F41BUPYWKCCGGG", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["=m9vYg==", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["B5QQA833C5Q20S3F41MQ8", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["B5QQA833C5Q20S3F41MQ8L", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["B5QQA833OULIC5Q20S3F41MQ8", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JBSQ====", 64], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3A=", 64], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3DP", 64], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3DPEA======", 64], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3DPtesting123", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JBSWY===", 64], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["K5SWYY3PNVSSA5DPEBXG6===", 64], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["K5SWYY3PNVSSA5DPEBXG6ZA=", 64], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Z======", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ZG=====", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ZG======", 64], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Zm9vYm/y====", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Zm=8JBSWY3DP", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isBase32", 64], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [60, 12345], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [64, 12345], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [12345, 12345], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12345", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["60", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["60I", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["64", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["91JPRV3F41BPYWKCCGGG", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["91JPRV3F41BUPYWKCCGGG", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["=m9vYg==", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["B5QQA833C5Q20S3F41MQ8", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["B5QQA833C5Q20S3F41MQ8L", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["B5QQA833OULIC5Q20S3F41MQ8", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JBSQ====", 12345], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3A=", 12345], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3DP", 12345], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3DPEA======", 12345], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["JBSWY3DPtesting123", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["JBSWY===", 12345], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["K5SWYY3PNVSSA5DPEBXG6===", 12345], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["K5SWYY3PNVSSA5DPEBXG6ZA=", 12345], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Z======", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ZG=====", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ZG======", 12345], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Zm9vYm/y====", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Zm=8JBSWY3DP", 12345], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isBase32", 12345], "fn": "default"}, "expect": {"ok": false}}

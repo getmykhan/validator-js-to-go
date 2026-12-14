@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 301251, "source": "src/lib/isULID.js", "source_sha256": "82dba90e7664b343aadfa6a90e0e5a7243a7ee89ce940ceba443fdedfb4096de", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 383792, "source": "src/lib/isULID.js", "source_sha256": "82dba90e7664b343aadfa6a90e0e5a7243a7ee89ce940ceba443fdedfb4096de", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["01HBGW8CWQ5Q6DTT7XP89VV4KT"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["01HBGW8CWR8MZQMBG6FA2QHMDD"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["01HBGW8CWS3MEEK12Y9G7SVW4V"], "fn": "default"}, "expect": {"ok": true}}
@@ -109,3 +109,5 @@
 {"call": {"args": ["\\js,-3"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [".jG-"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["1IAALIIIB0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [934859], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isULID"], "fn": "default"}, "expect": {"ok": false}}

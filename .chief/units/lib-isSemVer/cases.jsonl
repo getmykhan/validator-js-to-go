@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 715754, "source": "src/lib/isSemVer.js", "source_sha256": "5b504bb95ef600f920e454bc0265c73c4bd0c76ebb7926cdcbb187a661c1c756", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/multilineRegex.js": "b14543ef60dc57a5795c4160b68896704683a18b3fd9021dca25edb03e069652"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1113292, "source": "src/lib/isSemVer.js", "source_sha256": "5b504bb95ef600f920e454bc0265c73c4bd0c76ebb7926cdcbb187a661c1c756", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/multilineRegex.js": "b14543ef60dc57a5795c4160b68896704683a18b3fd9021dca25edb03e069652"}, "version": 1}}
 {"call": {"args": ["0.0.4"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["1.2.3"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["10.20.30"], "fn": "default"}, "expect": {"ok": true}}
@@ -167,3 +167,6 @@
 {"call": {"args": ["\u0131.\u0131\u4e2d\u0663"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["27b65b13-3Ba7b"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["n"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [123], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [788], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isSemVer"], "fn": "default"}, "expect": {"ok": false}}

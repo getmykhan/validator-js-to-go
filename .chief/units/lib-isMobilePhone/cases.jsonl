@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 17643013, "source": "src/lib/isMobilePhone.js", "source_sha256": "5bb86cf0c74d39f779756cc4fb5f1f44633cafdc148d32dcb20d4478a71517d2", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 19644831, "source": "src/lib/isMobilePhone.js", "source_sha256": "5bb86cf0c74d39f779756cc4fb5f1f44633cafdc148d32dcb20d4478a71517d2", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["+37433123456", "am-AM"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["+37441123456", "am-AM"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["+37444123456", "am-AM"], "fn": "default"}, "expect": {"ok": true}}
@@ -3237,6 +3237,206 @@
 {"call": {"args": ["p&", ["ar-LY", "ar-OM", "ar-LY"], {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [2, ["ar-AE", "ar-JO", "ar-BH"], {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["+\u00e9yW\u0131{", null, {"strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [728530234, 1, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [411122112211, 1, {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+254728530234", 1, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+94766660206", 1, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["1", 1, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [12345, 12, {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 12, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+254728530234", 12, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["ASDFGJKLmZXJtZtesting123", 12, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [94766660206, 34, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [254728530234, 34, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["../src/lib/isMobilePhone", 34, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", 34, {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41791112233", 56, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [12345, 299, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41791112233, 299, {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 299, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["0728530234", 299, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["766667206", 299, {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["Vml2YW11cyBmZXJtZtesting123", 299, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41751112233", 12345, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41791112233", 12345, {"strictMode": true}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["ASDFGJKLmZXJtZtesting123", 12345, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [299, 123456789, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [123456789, 123456789, {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [766670206, 123456789, {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41791112233", 123456789, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [299, 728530234, {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41041112233, 728530234, {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+299 12 34 56", 728530234, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41041112233", 728530234, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41781112233", 728530234, {"strictMode": true}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [56, 766667206, {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+254728530234", 766667206, {"strictMode": true}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41771112233", 766667206, {"strictMode": true}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [41751112233, 766670206, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0728530234", 766670206, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [34, 41041112233, {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [766667206, 41041112233, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["254728530234", 41041112233, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["766667206", 41041112233, {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["+299 12 34 56", 41751112233, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41041112233", 41751112233, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41751112233", 41751112233, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41771112233", 41751112233, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["../src/lib/isMobilePhone", 41751112233, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["ASDFGJKLmZXJtZtesting123", 41751112233, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [299, 41761112233, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [123456789, 41761112233, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41791112233", 41761112233, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["any", 41761112233, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [1, 41771112233, {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["any", 41771112233, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [41041112233, 41781112233, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41771112233, 41781112233, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41781112233", 41781112233, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["../src/lib/isMobilePhone", 41781112233, {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["012345", 41781112233, {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["s supported locales", 41781112233, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [34, 41791112233, {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [411122112211, 41791112233, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41751112233", 41791112233, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [56, 94766660206, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [766667206, 94766660206, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41781112233", 94766660206, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41791112233", 94766660206, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+728530234", 94766660206, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+94766660206", 94766660206, {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [41751112233, 254728530234, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [12, 411122112211, {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [728530234, 411122112211, {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+728530234", 411122112211, null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [12, "", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41761112233, "", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [254728530234, "", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41751112233", "", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+41771112233", "", null], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["012345", "", null], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0728530234", "", {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1", "", {"strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [12, "+123456789", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [766667206, "+123456789", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41791112233, "+123456789", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+254728530234", "+123456789", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+728530234", "+123456789", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [34, "+254728530234", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [56, "+254728530234", {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [299, "+254728530234", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+123456789", "+254728530234", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41751112233", "+254728530234", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41771112233", "+254728530234", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["../src/lib/isMobilePhone", "+254728530234", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [41751112233, "+299 12 34 56", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41781112233, "+299 12 34 56", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [94766660206, "+299 12 34 56", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [411122112211, "+299 12 34 56", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+94766660206", "+299 12 34 56", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["any", "+299 12 34 56", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", "+299 12 34 56", {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isMobilePhone", "+299 12 34 56", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [41791112233, "+41041112233", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41041112233", "+41041112233", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41781112233", "+41041112233", {"strictMode": true}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+94766660206", "+41041112233", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["ASDFGJKLmZXJtZtesting123", "+41041112233", {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["asdf", "+41041112233", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", "+41041112233", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [123456789, "+411122112211", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41771112233, "+411122112211", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [254728530234, "+411122112211", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+299 12 34 56", "+41751112233", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41781112233", "+41751112233", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["s supported locales", "+41751112233", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [41761112233, "+41761112233", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [411122112211, "+41761112233", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["254728530234", "+41761112233", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["any", "+41761112233", {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["s supported locales", "+41761112233", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [12, "+41771112233", {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [34, "+41771112233", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+254728530234", "+41771112233", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41791112233", "+41771112233", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [1, "+41781112233", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [766667206, "+41781112233", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [254728530234, "+41781112233", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+94766660206", "+41781112233", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["Vml2YW11cyBmZXJtZtesting123", "+41781112233", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [766667206, "+41791112233", {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41041112233, "+41791112233", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41751112233", "+41791112233", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41791112233", "+41791112233", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+728530234", "+41791112233", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [766667206, "+728530234", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+299 12 34 56", "+728530234", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41771112233", "+728530234", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["../src/lib/isMobilePhone", "+728530234", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+299 12 34 56", "+94766660206", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["1", "+94766660206", {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [94766660206, "../src/lib/isMobilePhone", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+728530234", "../src/lib/isMobilePhone", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["254728530234", "../src/lib/isMobilePhone", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", "../src/lib/isMobilePhone", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["isMobilePhone", "../src/lib/isMobilePhone", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [41761112233, "012345", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41771112233, "012345", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41791112233, "012345", {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41781112233", "012345", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+123456789", "0728530234", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+299 12 34 56", "0728530234", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41781112233", "0728530234", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41791112233", "0728530234", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [12345, "0766670206", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [94766660206, "0766670206", {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["any", "1", {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["asdf", "1", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["s supported locales", "1", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [34, "254728530234", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [56, "254728530234", {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41791112233", "254728530234", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+94766660206", "254728530234", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["1", "254728530234", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["Vml2YW11cyBmZXJtZtesting123", "254728530234", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["", "766667206", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+123456789", "766667206", {"strictMode": true}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41041112233", "766667206", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["Vml2YW11cyBmZXJtZtesting123", "766667206", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", "766667206", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [56, "ASDFGJKLmZXJtZtesting123", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41781112233, "ASDFGJKLmZXJtZtesting123", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41791112233, "ASDFGJKLmZXJtZtesting123", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "ASDFGJKLmZXJtZtesting123", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+299 12 34 56", "ASDFGJKLmZXJtZtesting123", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["Vml2YW11cyBmZXJtZtesting123", "ASDFGJKLmZXJtZtesting123", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [1, "Vml2YW11cyBmZXJtZtesting123", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+41761112233", "Vml2YW11cyBmZXJtZtesting123", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [728530234, "any", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+254728530234", "any", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+728530234", "any", {"strictMode": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1", "any", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isMobilePhone", "any", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["s supported locales", "any", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [299, "asdf", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [411122112211, "asdf", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0728530234", "asdf", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [41751112233, "is-NOT", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [41771112233, "is-NOT", {"strictMode": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [254728530234, "is-NOT", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+123456789", "is-NOT", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+254728530234", "is-NOT", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+728530234", "is-NOT", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["0766670206", "is-NOT", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": [299, "isMobilePhone", {"strictMode": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [766667206, "isMobilePhone", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["+254728530234", "isMobilePhone", {}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+41761112233", "isMobilePhone", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["+728530234", "isMobilePhone", {"strictMode": false}], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["../src/lib/isMobilePhone", "isMobilePhone", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["1", "isMobilePhone", null], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["any", "isMobilePhone", {"strictMode": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [766667206, "s supported locales", {}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["9123456789", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["+995798526662", "en-CM"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["+23274560591", "en-CM"], "fn": "default"}, "expect": {"ok": false}}

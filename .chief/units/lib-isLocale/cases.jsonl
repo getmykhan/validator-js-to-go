@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 647210, "source": "src/lib/isLocale.js", "source_sha256": "6cab308e1922f5008733f6217fa1f20ea6444b8774b7379a55a1213127474d0e", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 778997, "source": "src/lib/isLocale.js", "source_sha256": "6cab308e1922f5008733f6217fa1f20ea6444b8774b7379a55a1213127474d0e", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["uz_Latn_UZ"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["en"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["gsw"], "fn": "default"}, "expect": {"ok": true}}
@@ -156,3 +156,9 @@
 {"call": {"args": ["5"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["E!7kc\ud83d\ude00"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u0130\ud83d\ude001Oe\u0301\u00df"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [12], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [419], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1901], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1994], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isLocale"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["should validate isLocale codes"], "fn": "default"}, "expect": {"ok": false}}

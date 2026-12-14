@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 232416, "source": "src/lib/unescape.js", "source_sha256": "f3bdb47a5f549f772075a405fd6e749f2e27b6364c9d0e4399bd09e0e4642bcd", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 544918, "source": "src/lib/unescape.js", "source_sha256": "f3bdb47a5f549f772075a405fd6e749f2e27b6364c9d0e4399bd09e0e4642bcd", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["&amp;lt;"], "fn": "default"}, "expect": {"ok": "&lt;"}}
 {"call": {"args": ["&lt;a&gt;&quot;&#x27;&#x2F;&#x5C;&#96;&amp;"], "fn": "default"}, "expect": {"ok": "<a>\"'/\\`&"}}
 {"call": {"args": [null], "fn": "default"}, "expect": {"err": "TypeError"}}
@@ -87,3 +87,12 @@
 {"call": {"args": ["3{. O"], "fn": "default"}, "expect": {"ok": "3{. O"}}
 {"call": {"args": ["9{"], "fn": "default"}, "expect": {"ok": "9{"}}
 {"call": {"args": ["%b"], "fn": "default"}, "expect": {"ok": "%b"}}
+{"call": {"args": [96], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["<script> alert(\"xss&fun\"); </script>"], "fn": "default"}, "expect": {"ok": "<script> alert(\"xss&fun\"); </script>"}}
+{"call": {"args": ["<script> alert('xss&fun'); </script>"], "fn": "default"}, "expect": {"ok": "<script> alert('xss&fun'); </script>"}}
+{"call": {"args": ["Backtick: &#96;"], "fn": "default"}, "expect": {"ok": "Backtick: `"}}
+{"call": {"args": ["Backtick: `"], "fn": "default"}, "expect": {"ok": "Backtick: `"}}
+{"call": {"args": ["Escaped string: &amp;lt;"], "fn": "default"}, "expect": {"ok": "Escaped string: &lt;"}}
+{"call": {"args": ["Escaped string: &lt;"], "fn": "default"}, "expect": {"ok": "Escaped string: <"}}
+{"call": {"args": ["should unescape HTML"], "fn": "default"}, "expect": {"ok": "should unescape HTML"}}
+{"call": {"args": ["unescape"], "fn": "default"}, "expect": {"ok": "unescape"}}

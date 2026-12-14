@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1372287, "source": "src/lib/isFQDN.js", "source_sha256": "68d1fa904bbff92e1e3875eb39da6fdc935bd53744c32d270938b0b3a1770d21", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1858048, "source": "src/lib/isFQDN.js", "source_sha256": "68d1fa904bbff92e1e3875eb39da6fdc935bd53744c32d270938b0b3a1770d21", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["domain.com"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["dom.plato"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["a.domain.co"], "fn": "default"}, "expect": {"ok": true}}
@@ -216,3 +216,31 @@
 {"call": {"args": ["`", {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": true, "allow_wildcard": 1, "ignore_max_length": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["j\u0131S\tzM", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["hEXgq", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["*.example.com", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["*.shop.example.com", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["*.some.com", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["/more.com", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1337.com", {"require_tld": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["192.168.0", {"allow_trailing_dot": true, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["192.168.0.9999", {"allow_numeric_tld": true, "allow_trailing_dot": false, "allow_underscores": false, "allow_wildcard": false, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["256.0.0.0", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["_.com", {"require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a.domain.co", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["abc", {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc.efg.g1h.", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["as1s.sad3s.ssa2d.", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["dom.plato", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["domain.com", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["domain.com/", {"allow_numeric_tld": true, "allow_trailing_dot": false, "allow_underscores": true, "allow_wildcard": false, "ignore_max_length": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.com\u00a9", {"allow_trailing_dot": true, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["domain.com\ufffd", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["example.0", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["example.com.", {"allow_numeric_tld": true, "allow_trailing_dot": true, "allow_underscores": false, "allow_wildcard": 1, "ignore_max_length": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foo--bar.com", {"allow_trailing_dot": true, "allow_wildcard": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["google.com", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["google.l33t", {"require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isFQDN", {"require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["rebecca.blackfriday", {"allow_trailing_dot": false, "allow_wildcard": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["s!ome.com", {"allow_numeric_tld": false, "allow_trailing_dot": false, "allow_underscores": false, "allow_wildcard": true, "ignore_max_length": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should validate domain names.", {"allow_numeric_tld": true, "allow_trailing_dot": false, "allow_underscores": false, "allow_wildcard": 1, "ignore_max_length": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["xn--froschgrn-x9a.com", {"require_tld": true}], "fn": "default"}, "expect": {"ok": true}}

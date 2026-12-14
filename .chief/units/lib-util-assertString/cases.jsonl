@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 197038, "source": "src/lib/util/assertString.js", "source_sha256": "ea80ba8b0b8ac68d7e5130f405a3900b63d2cbc242c7404a6a4040af9acc04e8", "version": 1}}
+{"$chief": {"elapsed_ns": 213202, "source": "src/lib/util/assertString.js", "source_sha256": "ea80ba8b0b8ac68d7e5130f405a3900b63d2cbc242c7404a6a4040af9acc04e8", "version": 1}}
 {"call": {"args": [true], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [2], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [[]], "fn": "default"}, "expect": {"err": "TypeError"}}
@@ -53,3 +53,7 @@
 {"call": {"args": ["t"], "fn": "default"}, "expect": {"ok": null}}
 {"call": {"args": ["J"], "fn": "default"}, "expect": {"ok": null}}
 {"call": {"args": ["9FJn3"], "fn": "default"}, "expect": {"ok": null}}
+{"call": {"args": [2024], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["../src/lib/util/assertString"], "fn": "default"}, "expect": {"ok": null}}
+{"call": {"args": ["antidisestablishmentarianism"], "fn": "default"}, "expect": {"ok": null}}
+{"call": {"args": ["assertString"], "fn": "default"}, "expect": {"ok": null}}

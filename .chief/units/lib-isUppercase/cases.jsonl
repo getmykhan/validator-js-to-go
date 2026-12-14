@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 209626, "source": "src/lib/isUppercase.js", "source_sha256": "c606e0f60c012677214f9425421c9c1a9ca5521a283e8b9a18dfafcb44086201", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 252498, "source": "src/lib/isUppercase.js", "source_sha256": "c606e0f60c012677214f9425421c9c1a9ca5521a283e8b9a18dfafcb44086201", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["ABC"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["ABC123"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["ALL CAPS IS FUN."], "fn": "default"}, "expect": {"ok": true}}
@@ -106,3 +106,4 @@
 {"call": {"args": ["5"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["E!7kc\ud83d\ude00"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u0130\ud83d\ude001Oe\u0301\u00df"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isUppercase"], "fn": "default"}, "expect": {"ok": false}}

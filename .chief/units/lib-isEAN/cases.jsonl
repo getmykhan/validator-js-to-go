@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 303249, "source": "src/lib/isEAN.js", "source_sha256": "4bdba5463fbc56d2301747a607eca48a511687a88cf79c96ae416c7459a920c9", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1189792, "source": "src/lib/isEAN.js", "source_sha256": "4bdba5463fbc56d2301747a607eca48a511687a88cf79c96ae416c7459a920c9", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["9421023610112"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["1234567890128"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["4012345678901"], "fn": "default"}, "expect": {"ok": true}}
@@ -118,3 +118,16 @@
 {"call": {"args": ["pM3P>\u200b"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u0131.\u0131\u4e2d\u0663"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["981373270158186"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [73513537], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [12345600012], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [79777681629], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [705632085948], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1234567890128], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4012345678901], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5901234123451], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9421023610112], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9771234567003], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9783161484100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10012345678902], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20012345678909], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isEAN"], "fn": "default"}, "expect": {"ok": false}}

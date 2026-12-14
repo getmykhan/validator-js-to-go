@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 231878, "source": "src/lib/isISRC.js", "source_sha256": "2dadb7e78ff24785dbf1550cc905c6551e0dd0b3e08ea8716a52d75fd752cdf3", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 246422, "source": "src/lib/isISRC.js", "source_sha256": "2dadb7e78ff24785dbf1550cc905c6551e0dd0b3e08ea8716a52d75fd752cdf3", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["USAT29900609"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["GBAYE6800011"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["USRC15705223"], "fn": "default"}, "expect": {"ok": true}}
@@ -115,3 +115,4 @@
 {"call": {"args": ["\u00c9n2"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["zJ"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["1AA10B10B1B1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isISRC"], "fn": "default"}, "expect": {"ok": false}}

@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1654356, "source": "src/lib/isCreditCard.js", "source_sha256": "2c0b709ea1792644597a96047a681e893ae2da0402f4833a88c38bf1d7ad68cd", "upstream": {"src/lib/isLuhnNumber.js": "9965da890ecfb824d853b9d3de3cbd1ce954f2a7c5f0a697673e033ffeeeb1bb", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 2124953, "source": "src/lib/isCreditCard.js", "source_sha256": "2c0b709ea1792644597a96047a681e893ae2da0402f4833a88c38bf1d7ad68cd", "upstream": {"src/lib/isLuhnNumber.js": "9965da890ecfb824d853b9d3de3cbd1ce954f2a7c5f0a697673e033ffeeeb1bb", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["375556917985515"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["36050234196908"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["4716461583322103"], "fn": "default"}, "expect": {"ok": true}}
@@ -350,3 +350,85 @@
 {"call": {"args": ["U", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["3254842680594561", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["4  443084-9", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2210, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4716, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4929, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5188, {"provider": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5379, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5662, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7141, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7226, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [36050234196908, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [375556917985515, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2220175103860763, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2222155765072228, {"provider": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2225855203075256, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2718760626256570, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2718760626256571, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2720428011723762, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2721465526338453, {"provider": "unionpay"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3530111333300000, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3566002020360505, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4716461583322103, {"provider": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5398228707871527, {"provider": 0}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [5398228707871528, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6011000990139424, {"provider": null}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6011111111111117, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6226050967750613, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6234698580215388, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6234917882863855, {"provider": "VISA"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6246281879460688, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6263892624162870, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6283875070985593, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6765780016990268, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8171999927660000, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4716989580001715211, {"provider": "unionpay"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4716989580001715213, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8171999900000000021, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [375556917985515999999993, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [899999996234917882863855, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", {"provider": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2220175103860763", {"provider": 2}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2222155765072228", {"provider": 0}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2225855203075256", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2718760626256570", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2718760626256571", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2720428011723762", {"provider": null}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2721465526338453", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3530111333300000", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3566002020360505", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["36050234196908", {"provider": 1}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["375556917985515", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["375556917985515999999993", {"provider": "jcb"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4716-2210-5188-5662", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4716461583322103", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["4716989580001715211", {"provider": "discover"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["4716989580001715213", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["4929 7226 5379 7141", {"provider": null}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["5398228707871527", {"provider": null}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["5398228707871528", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6011000990139424", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6011111111111117", {"provider": ""}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["6226050967750613", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["6234698580215388", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6234917882863855", {"provider": "mastercard"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["6234917882863855suffix", {"provider": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["623491788middle2863855", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6246281879460688", {"provider": null}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["6263892624162870", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6283875070985593", {"provider": 2}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["6765780016990268", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["8171999900000000021", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["8171999927660000", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["899999996234917882863855", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["AmEx", {"provider": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["DinersClub", {"provider": "Amex"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Discover", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["JCB", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Mastercard", {"provider": "discover"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Plorf", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["UnionPay", {"provider": "Amex"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Visa", {"provider": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isCreditCard", {"provider": "VISA"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["prefix6234917882863855", null], "fn": "default"}, "expect": {"err": "TypeError"}}

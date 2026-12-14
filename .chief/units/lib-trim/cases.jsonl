@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1386956, "source": "src/lib/trim.js", "source_sha256": "5b06144137e7c5f0d6068f1476b857dee18774696f867ab1edaee2168647200d", "upstream": {"src/lib/ltrim.js": "c6081903102f72e93e69f00d181caaba5e778bdcaec85fde3f4738c686eb6add", "src/lib/rtrim.js": "da880292f08b0c775a18e8aed13ba3b7e1017a43f41a7c96895f5b344385f968", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 2705661, "source": "src/lib/trim.js", "source_sha256": "5b06144137e7c5f0d6068f1476b857dee18774696f867ab1edaee2168647200d", "upstream": {"src/lib/ltrim.js": "c6081903102f72e93e69f00d181caaba5e778bdcaec85fde3f4738c686eb6add", "src/lib/rtrim.js": "da880292f08b0c775a18e8aed13ba3b7e1017a43f41a7c96895f5b344385f968", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": [" \t abc \n "], "fn": "default"}, "expect": {"ok": "abc"}}
 {"call": {"args": ["xxabcxx", "x"], "fn": "default"}, "expect": {"ok": "abc"}}
 {"call": {"args": ["-.-a.-", ".-"], "fn": "default"}, "expect": {"ok": "a"}}
@@ -174,3 +174,200 @@
 {"call": {"args": ["Rd", []], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [0, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["", "90"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [2, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["010100201000", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [": ", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["foobar", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ltrim", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["rtrim", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["should trim custom characters", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["  foobar ", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["201000", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [": ", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["foobar", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ltrim", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["should trim whitespace", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["trim", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [101002, 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["  foobar ", 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0101002", 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [": ", 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["foobar", 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["rtrim", 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["trim", 101002], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [101002, 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["  foobar ", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0101002", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["foobar", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [101002, 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["201000", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [": ", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ltrim", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["rtrim", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["  foobar ", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["010100201000", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["201000", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [": ", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ltrim", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["rtrim", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["should trim custom characters", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["  foobar ", ""], "fn": "default"}, "expect": {"ok": "foobar"}}
+{"call": {"args": ["2", ""], "fn": "default"}, "expect": {"ok": "2"}}
+{"call": {"args": ["201000", ""], "fn": "default"}, "expect": {"ok": "201000"}}
+{"call": {"args": [": ", ""], "fn": "default"}, "expect": {"ok": ":"}}
+{"call": {"args": ["ltrim", ""], "fn": "default"}, "expect": {"ok": "ltrim"}}
+{"call": {"args": ["should trim custom characters", ""], "fn": "default"}, "expect": {"ok": "should trim custom characters"}}
+{"call": {"args": ["should trim whitespace", ""], "fn": "default"}, "expect": {"ok": "should trim whitespace"}}
+{"call": {"args": [1, "  foobar "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "  foobar "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [101002, "  foobar "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, "  foobar "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "  foobar "], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["  foobar ", "  foobar "], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["0101002", "  foobar "], "fn": "default"}, "expect": {"ok": "0101002"}}
+{"call": {"args": ["010100201000", "  foobar "], "fn": "default"}, "expect": {"ok": "010100201000"}}
+{"call": {"args": ["foobar", "  foobar "], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["ltrim", "  foobar "], "fn": "default"}, "expect": {"ok": "ltrim"}}
+{"call": {"args": ["should trim custom characters", "  foobar "], "fn": "default"}, "expect": {"ok": "should trim custom characters"}}
+{"call": {"args": ["trim", "  foobar "], "fn": "default"}, "expect": {"ok": "trim"}}
+{"call": {"args": [2, "01"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [101002, "01"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, "01"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, "01"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "01"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["  foobar ", "01"], "fn": "default"}, "expect": {"ok": "  foobar "}}
+{"call": {"args": ["01", "01"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["0101002", "01"], "fn": "default"}, "expect": {"ok": "2"}}
+{"call": {"args": ["010100201000", "01"], "fn": "default"}, "expect": {"ok": "2"}}
+{"call": {"args": [": ", "01"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["ltrim", "01"], "fn": "default"}, "expect": {"ok": "ltrim"}}
+{"call": {"args": ["rtrim", "01"], "fn": "default"}, "expect": {"ok": "rtrim"}}
+{"call": {"args": [2, "0101002"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [101002, "0101002"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["  foobar ", "0101002"], "fn": "default"}, "expect": {"ok": "  foobar "}}
+{"call": {"args": ["0101002", "0101002"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["2", "0101002"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["should trim whitespace", "0101002"], "fn": "default"}, "expect": {"ok": "should trim whitespace"}}
+{"call": {"args": ["trim", "0101002"], "fn": "default"}, "expect": {"ok": "trim"}}
+{"call": {"args": [2, "010100201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, "010100201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "010100201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["01", "010100201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["0101002", "010100201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["201000", "010100201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [": ", "010100201000"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["rtrim", "010100201000"], "fn": "default"}, "expect": {"ok": "rtrim"}}
+{"call": {"args": ["should trim whitespace", "010100201000"], "fn": "default"}, "expect": {"ok": "should trim whitespace"}}
+{"call": {"args": [101002, "2"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, "2"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, "2"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, "2"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "2"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["010100201000", "2"], "fn": "default"}, "expect": {"ok": "010100201000"}}
+{"call": {"args": [": ", "2"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["ltrim", "2"], "fn": "default"}, "expect": {"ok": "ltrim"}}
+{"call": {"args": ["rtrim", "2"], "fn": "default"}, "expect": {"ok": "rtrim"}}
+{"call": {"args": ["should trim custom characters", "2"], "fn": "default"}, "expect": {"ok": "should trim custom characters"}}
+{"call": {"args": ["trim", "2"], "fn": "default"}, "expect": {"ok": "trim"}}
+{"call": {"args": [2, "201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [101002, "201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, "201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, "201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0101002", "201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["2", "201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [": ", "201000"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["foobar", "201000"], "fn": "default"}, "expect": {"ok": "foobar"}}
+{"call": {"args": ["ltrim", "201000"], "fn": "default"}, "expect": {"ok": "ltrim"}}
+{"call": {"args": ["rtrim", "201000"], "fn": "default"}, "expect": {"ok": "rtrim"}}
+{"call": {"args": ["should trim custom characters", "201000"], "fn": "default"}, "expect": {"ok": "should trim custom characters"}}
+{"call": {"args": ["should trim whitespace", "201000"], "fn": "default"}, "expect": {"ok": "should trim whitespace"}}
+{"call": {"args": [2, ": "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [101002, ": "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, ": "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, ": "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", ": "], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["  foobar ", ": "], "fn": "default"}, "expect": {"ok": "foobar"}}
+{"call": {"args": ["0101002", ": "], "fn": "default"}, "expect": {"ok": "0101002"}}
+{"call": {"args": ["2", ": "], "fn": "default"}, "expect": {"ok": "2"}}
+{"call": {"args": ["201000", ": "], "fn": "default"}, "expect": {"ok": "201000"}}
+{"call": {"args": [": ", ": "], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["foobar", ": "], "fn": "default"}, "expect": {"ok": "foobar"}}
+{"call": {"args": ["rtrim", ": "], "fn": "default"}, "expect": {"ok": "rtrim"}}
+{"call": {"args": ["should trim whitespace", ": "], "fn": "default"}, "expect": {"ok": "should trim whitespace"}}
+{"call": {"args": [101002, "foobar"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, "foobar"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", "foobar"], "fn": "default"}, "expect": {"ok": "01"}}
+{"call": {"args": ["010100201000", "foobar"], "fn": "default"}, "expect": {"ok": "010100201000"}}
+{"call": {"args": ["2", "foobar"], "fn": "default"}, "expect": {"ok": "2"}}
+{"call": {"args": ["201000", "foobar"], "fn": "default"}, "expect": {"ok": "201000"}}
+{"call": {"args": [": ", "foobar"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["foobar", "foobar"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["rtrim", "foobar"], "fn": "default"}, "expect": {"ok": "trim"}}
+{"call": {"args": [201000, "ltrim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["  foobar ", "ltrim"], "fn": "default"}, "expect": {"ok": "  foobar "}}
+{"call": {"args": ["2", "ltrim"], "fn": "default"}, "expect": {"ok": "2"}}
+{"call": {"args": [": ", "ltrim"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["foobar", "ltrim"], "fn": "default"}, "expect": {"ok": "fooba"}}
+{"call": {"args": ["trim", "ltrim"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1, "rtrim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "rtrim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, "rtrim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, "rtrim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["201000", "rtrim"], "fn": "default"}, "expect": {"ok": "201000"}}
+{"call": {"args": ["ltrim", "rtrim"], "fn": "default"}, "expect": {"ok": "l"}}
+{"call": {"args": ["should trim custom characters", "rtrim"], "fn": "default"}, "expect": {"ok": "should trim custom characters"}}
+{"call": {"args": [101002, "should trim custom characters"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, "should trim custom characters"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, "should trim custom characters"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "should trim custom characters"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["  foobar ", "should trim custom characters"], "fn": "default"}, "expect": {"ok": "foob"}}
+{"call": {"args": ["01", "should trim custom characters"], "fn": "default"}, "expect": {"ok": "01"}}
+{"call": {"args": ["010100201000", "should trim custom characters"], "fn": "default"}, "expect": {"ok": "010100201000"}}
+{"call": {"args": ["201000", "should trim custom characters"], "fn": "default"}, "expect": {"ok": "201000"}}
+{"call": {"args": ["rtrim", "should trim custom characters"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["should trim custom characters", "should trim custom characters"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["should trim whitespace", "should trim custom characters"], "fn": "default"}, "expect": {"ok": "whitesp"}}
+{"call": {"args": ["trim", "should trim custom characters"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1, "should trim whitespace"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [101002, "should trim whitespace"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, "should trim whitespace"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", "should trim whitespace"], "fn": "default"}, "expect": {"ok": "01"}}
+{"call": {"args": ["0101002", "should trim whitespace"], "fn": "default"}, "expect": {"ok": "0101002"}}
+{"call": {"args": ["foobar", "should trim whitespace"], "fn": "default"}, "expect": {"ok": "foob"}}
+{"call": {"args": ["rtrim", "should trim whitespace"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1, "trim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, "trim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [101002, "trim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, "trim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, "trim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", "trim"], "fn": "default"}, "expect": {"ok": "01"}}
+{"call": {"args": ["010100201000", "trim"], "fn": "default"}, "expect": {"ok": "010100201000"}}
+{"call": {"args": [": ", "trim"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["rtrim", "trim"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["should trim custom characters", "trim"], "fn": "default"}, "expect": {"ok": "should trim custom characters"}}
+{"call": {"args": ["trim", "trim"], "fn": "default"}, "expect": {"ok": ""}}

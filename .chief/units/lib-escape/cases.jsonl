@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 528667, "source": "src/lib/escape.js", "source_sha256": "6464040305d6c5f8d52dd9b558fb1c9574746703017633a1f0608a33cbe55481", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 327621, "source": "src/lib/escape.js", "source_sha256": "6464040305d6c5f8d52dd9b558fb1c9574746703017633a1f0608a33cbe55481", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["<a href=\"x\">&amp;</a>"], "fn": "default"}, "expect": {"ok": "&lt;a href=&quot;x&quot;&gt;&amp;amp;&lt;&#x2F;a&gt;"}}
 {"call": {"args": ["\u00b2\u01302"], "fn": "default"}, "expect": {"ok": "\u00b2\u01302"}}
 {"call": {"args": ["##\"/a>"], "fn": "default"}, "expect": {"ok": "##&quot;&#x2F;a&gt;"}}
@@ -100,3 +100,15 @@
 {"call": {"args": ["rF}"], "fn": "default"}, "expect": {"ok": "rF}"}}
 {"call": {"args": ["8`d"], "fn": "default"}, "expect": {"ok": "8&#96;d"}}
 {"call": {"args": ["@Bm"], "fn": "default"}, "expect": {"ok": "@Bm"}}
+{"call": {"args": [96], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["<script> alert(\"xss&fun\"); </script>"], "fn": "default"}, "expect": {"ok": "&lt;script&gt; alert(&quot;xss&amp;fun&quot;); &lt;&#x2F;script&gt;"}}
+{"call": {"args": ["<script> alert('xss&fun'); </script>"], "fn": "default"}, "expect": {"ok": "&lt;script&gt; alert(&#x27;xss&amp;fun&#x27;); &lt;&#x2F;script&gt;"}}
+{"call": {"args": ["Backslash: &#x5C;"], "fn": "default"}, "expect": {"ok": "Backslash: &amp;#x5C;"}}
+{"call": {"args": ["Backtick: &#96;"], "fn": "default"}, "expect": {"ok": "Backtick: &amp;#96;"}}
+{"call": {"args": ["Backtick: `"], "fn": "default"}, "expect": {"ok": "Backtick: &#96;"}}
+{"call": {"args": ["Escaped string: &amp;lt;"], "fn": "default"}, "expect": {"ok": "Escaped string: &amp;amp;lt;"}}
+{"call": {"args": ["Escaped string: &lt;"], "fn": "default"}, "expect": {"ok": "Escaped string: &amp;lt;"}}
+{"call": {"args": ["escape"], "fn": "default"}, "expect": {"ok": "escape"}}
+{"call": {"args": ["should escape HTML"], "fn": "default"}, "expect": {"ok": "should escape HTML"}}
+{"call": {"args": ["should unescape HTML"], "fn": "default"}, "expect": {"ok": "should unescape HTML"}}
+{"call": {"args": ["unescape"], "fn": "default"}, "expect": {"ok": "unescape"}}

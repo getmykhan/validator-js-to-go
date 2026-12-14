@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 644958, "source": "src/lib/isAfter.js", "source_sha256": "94627cce46f211fa8ceb729f9a37415453b77644386306d5c2e11d5e2682cea4", "upstream": {"src/lib/toDate.js": "442d3cee56a2d479909ae50fa28d624c5314d149832cfb07942ed9d6c732a3ff", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1761306, "source": "src/lib/isAfter.js", "source_sha256": "94627cce46f211fa8ceb729f9a37415453b77644386306d5c2e11d5e2682cea4", "upstream": {"src/lib/toDate.js": "442d3cee56a2d479909ae50fa28d624c5314d149832cfb07942ed9d6c732a3ff", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["2100-12-31"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["1990-01-01"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["2011-08-05", "2011-08-04"], "fn": "default"}, "expect": {"ok": true}}
@@ -113,3 +113,202 @@
 {"call": {"args": ["2011-08-04T12:30:00Z", null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [0, {"comparisonDate": "xx"}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [2, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2011, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2010-07-02", 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2100-08-04", 0], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isAfter", 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2010, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2010-07-02", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2015-09-17", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["invalid date", 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2010-07-02", 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2011, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2100, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2010-07-02", 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isAfter", 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [17, 7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2011, 7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [86400000, 7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(legacy syntax)", 7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2010-07-02", 7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-03", 7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["foo", 7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["invalid date", 7], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2011, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(legacy syntax)", 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2010-07-02", 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-03", 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2015-09-17", 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 9], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2011, 9], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, 9], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [86400000, 9], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-03", 9], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", 9], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2015-09-17", 9], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2100-08-04", 9], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isAfter", 9], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2010-07-02", 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["foo", 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isAfter", 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 17], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9, 17], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 17], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2010, 17], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, 17], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["invalid date", 17], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 2010], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 2010], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2010-07-02", 2010], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 2011], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 2011], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [17, 2011], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2010, 2011], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, 2011], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [86400000, 2011], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(legacy syntax)", 2011], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-03", 2011], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", 2011], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2015-09-17", 2011], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9, 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2010, 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [86400000, 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2010-07-02", 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2100-08-04", 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["foo", 2015], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9, 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2010, 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2011, 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [86400000, 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(legacy syntax)", 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["invalid date", 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isAfter", 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 86400000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 86400000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2011, 86400000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, 86400000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 86400000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-03", 86400000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-04", 86400000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2100-08-04", 86400000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["invalid date", 86400000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [86400000, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(legacy syntax)", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-03", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2015-09-17", ""], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2100-08-04", ""], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [2, "(legacy syntax)"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, "(legacy syntax)"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, "(legacy syntax)"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7, "(legacy syntax)"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, "(legacy syntax)"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, "(legacy syntax)"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(legacy syntax)", "(legacy syntax)"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-07-02", "(legacy syntax)"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-03", "(legacy syntax)"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2015-09-17", "(legacy syntax)"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["invalid date", "(legacy syntax)"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [4, "2010-07-02"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2100, "2010-07-02"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "2010-07-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo", "2010-07-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["invalid date", "2010-07-02"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [4, "2011-08-03"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7, "2011-08-03"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "2011-08-03"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["(legacy syntax)", "2011-08-03"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2010-07-02", "2011-08-03"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-03", "2011-08-03"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-04", "2011-08-03"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2015-09-17", "2011-08-03"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["2100-08-04", "2011-08-03"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [0, "2011-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, "2011-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, "2011-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [17, "2011-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2100, "2011-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(legacy syntax)", "2011-08-04"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2100-08-04", "2011-08-04"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foo", "2011-08-04"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["invalid date", "2011-08-04"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, "2015-09-17"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7, "2015-09-17"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9, "2015-09-17"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [17, "2015-09-17"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2100, "2015-09-17"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [86400000, "2015-09-17"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-03", "2015-09-17"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-04", "2015-09-17"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2100-08-04", "2015-09-17"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isAfter", "2015-09-17"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "2100-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7, "2100-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, "2100-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, "2100-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [17, "2100-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2100, "2100-08-04"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2010-07-02", "2100-08-04"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2015-09-17", "2100-08-04"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["invalid date", "2100-08-04"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2010, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2011, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2100, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [86400000, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["2011-08-03", "foo"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, "invalid date"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2015, "invalid date"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [86400000, "invalid date"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "invalid date"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-03", "invalid date"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2011-08-04", "invalid date"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2100-08-04", "invalid date"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [4, "isAfter"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, "isAfter"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9, "isAfter"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [17, "isAfter"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2100, "isAfter"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [86400000, "isAfter"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "isAfter"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo", "isAfter"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["invalid date", "isAfter"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isAfter", "isAfter"], "fn": "default"}, "expect": {"ok": false}}

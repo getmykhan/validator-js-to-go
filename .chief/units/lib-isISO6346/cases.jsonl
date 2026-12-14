@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 485160, "source": "src/lib/isISO6346.js", "source_sha256": "3e75cf56f720fdac0c76e61f6c719d166532e2d2042d2438926e3cb6806afb0d", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1030579, "source": "src/lib/isISO6346.js", "source_sha256": "3e75cf56f720fdac0c76e61f6c719d166532e2d2042d2438926e3cb6806afb0d", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["HLXU2008419"], "fn": "isISO6346"}, "expect": {"ok": true}}
 {"call": {"args": ["TGHU7599330"], "fn": "isISO6346"}, "expect": {"ok": true}}
 {"call": {"args": ["ECMU4657496"], "fn": "isISO6346"}, "expect": {"ok": true}}
@@ -165,6 +165,8 @@
 {"call": {"args": ["6\ud83d\ude00 \u0627"], "fn": "isISO6346"}, "expect": {"ok": false}}
 {"call": {"args": [";97V"], "fn": "isISO6346"}, "expect": {"ok": false}}
 {"call": {"args": ["Kqp3@G"], "fn": "isISO6346"}, "expect": {"ok": false}}
+{"call": {"args": ["isFreightContainerID"], "fn": "isISO6346"}, "expect": {"ok": false}}
+{"call": {"args": ["isISO6346"], "fn": "isISO6346"}, "expect": {"ok": false}}
 {"call": {"args": [null], "fn": "isFreightContainerID"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [3], "fn": "isFreightContainerID"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [1], "fn": "isFreightContainerID"}, "expect": {"err": "TypeError"}}
@@ -256,3 +258,36 @@
 {"call": {"args": ["^"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
 {"call": {"args": ["U2U204C2\u00e928"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
 {"call": {"args": ["k,Jop"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["AFFU5962593"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["APZU3789870"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["APZU3789871"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["CMAU2184010"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["CMAU2221480"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["CMAU2221481"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["DFSU1704420"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["DFSU1704421"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["ECMJ4657496"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["ECMU4657496"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["EMCU3811879"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["FCIU8939320"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["FCUI985619"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["HJCU1922413"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["HJCU1922713"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["HLXU2008419"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["MEDU3871410"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["MEDU6246078"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["MRKU0046221"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["OOLU1922713"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["OOLU8643084"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["QJRZ123456"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["SEGU5060260"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["SEGU5060261"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["TBJA7176445"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["TCLU2265970"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["TEMU1002030"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["TEMU1002031"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["TGHU7599330"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["TRHU3495670"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["YMLU2809976"], "fn": "isFreightContainerID"}, "expect": {"ok": true}}
+{"call": {"args": ["isFreightContainerID"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}
+{"call": {"args": ["isISO6346"], "fn": "isFreightContainerID"}, "expect": {"ok": false}}

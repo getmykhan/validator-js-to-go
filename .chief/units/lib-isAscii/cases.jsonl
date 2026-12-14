@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 280418, "source": "src/lib/isAscii.js", "source_sha256": "1c4b3fc075cee24b1aef4d21744b42acb94946fda0a60e4fa11a6e0792e5f347", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 337050, "source": "src/lib/isAscii.js", "source_sha256": "1c4b3fc075cee24b1aef4d21744b42acb94946fda0a60e4fa11a6e0792e5f347", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["foobar"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["0987654321"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["test@example.com"], "fn": "default"}, "expect": {"ok": true}}
@@ -115,3 +115,6 @@
 {"call": {"args": ["\u00c9n2"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["zJ"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\u0080aa\u0080\u007fb\u0080\u007fb\u0080b\u0080"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [123456], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [987654321], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isAscii"], "fn": "default"}, "expect": {"ok": true}}

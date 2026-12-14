@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 7188163, "source": "src/lib/isEmail.js", "source_sha256": "05856460903fbc9cb2eb0a731178eba395b51005aa652f312333adbd847fdfa8", "upstream": {"src/lib/isByteLength.js": "bc7448d236dfcc9fd4b3e81186e1a42a711a51363b9a1a0492043b7139e267ce", "src/lib/isFQDN.js": "a1483091e2c24b1b4d5ba20d94b9b4da0cabcd534aed0ca21c8add35a332cc11", "src/lib/isIP.js": "e444313f16c4b4882ca047747666aa7eff26736b04ed8b38b7bf2744c2aa5a3f", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/checkHost.js": "8ddb0af3390a2f4cfbfe9c4cb6b6c35dd8022d5198b0660092377acf3d597f5a", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 5437444, "source": "src/lib/isEmail.js", "source_sha256": "05856460903fbc9cb2eb0a731178eba395b51005aa652f312333adbd847fdfa8", "upstream": {"src/lib/isByteLength.js": "bc7448d236dfcc9fd4b3e81186e1a42a711a51363b9a1a0492043b7139e267ce", "src/lib/isFQDN.js": "a1483091e2c24b1b4d5ba20d94b9b4da0cabcd534aed0ca21c8add35a332cc11", "src/lib/isIP.js": "e444313f16c4b4882ca047747666aa7eff26736b04ed8b38b7bf2744c2aa5a3f", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/checkHost.js": "8ddb0af3390a2f4cfbfe9c4cb6b6c35dd8022d5198b0660092377acf3d597f5a", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["foo@bar.com"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["x@x.au"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["foo@bar.com.au"], "fn": "default"}, "expect": {"ok": true}}
@@ -388,3 +388,131 @@
 {"call": {"args": ["3{+{", {"allow_display_name": true, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["U}", {"allow_display_name": false, "allow_ip_domain": true, "allow_underscores": true, "allow_utf8_local_part": false, "blacklisted_chars": "", "domain_specific_validation": true, "host_blacklist": ["oil", ".mi", "yxgyx"], "host_whitelist": ["ala.maax"], "ignore_max_length": false, "require_display_name": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u00c9\u0663%", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [30, {"host_blacklist": []}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [31, {"allow_ip_domain": true, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [58, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [63, {"host_whitelist": []}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [64, {"allow_ip_domain": true, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [65, {"allow_display_name": true, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [123, {"host_whitelist": ["icgoixac", "gm.l"]}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [250, {"allow_ip_domain": false, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [251, {"host_blacklist": ["o.iomy", "", "my.lmocy"]}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [19430, {"host_blacklist": ["i.", ""]}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["    <jh@gmail.com>", {"allow_display_name": false, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"    \"<jh@gmail.com>", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"  foo  bar  \"@example.com", {"host_whitelist": ["aglioglym"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"  foo  m\u7aefller \"@example.com", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\" foo m\u7aefller \"@example.com", {"allow_ip_domain": false, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\"\"quotes\"\"<jh@gmail.com>", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"<displayNameInBrackets>\"<jh@gmail.com>", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"foo\"bar@gmail.com", {"allow_display_name": true, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"foobar\"@example.com", {"allow_display_name": false, "allow_ip_domain": false, "allow_underscores": false, "allow_utf8_local_part": true, "blacklisted_chars": "", "domain_specific_validation": false, "host_blacklist": ["b."], "host_whitelist": [], "ignore_max_length": false, "require_display_name": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\"foobar@gmail.com", {"allow_ip_domain": false, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"foobr\"@example.com", null], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\"name;\" <jh@gmail.com>", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"name;\"<jh@gmail.com>", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"wrong()[]\",:;<>@@gmail.com", {"allow_display_name": false, "allow_ip_domain": true, "allow_underscores": false, "allow_utf8_local_part": false, "blacklisted_chars": "", "domain_specific_validation": true, "host_blacklist": [], "host_whitelist": [], "ignore_max_length": true, "require_display_name": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [", ", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [".foobar@gmail.com", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["<displayNameInBrackets><jh@gmail.com>", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["<foo@bar.com>", {"allow_display_name": false, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["@invalid.com", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Name foo@bar.co.uk", {"allow_ip_domain": true, "domain_specific_validation": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Name\ud83c\udf53With\ud83c\udf51Emoji\ud83d\udeb4\u200d\u2640\ufe0f\ud83c\udfc6<test@aftership.com>", {"host_whitelist": ["lmxi"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name < foo@bar.co.uk >", {"allow_display_name": false, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <@invalid.com>", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <foo+bar@bar.com>", {"host_blacklist": ["", "y."]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <foo@bar.co.uk.", {"allow_display_name": true, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <foo@bar.co.uk.>", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <foo@bar.com.>", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <foo@bar.com.au>", {"allow_display_name": false, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <foo@bar.com>", {"allow_ip_domain": true, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <foo@gmail.com>", {"host_blacklist": ["xaxxlml.c", "ocaoloi.y", "x."]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <hans.m\u7aefller@test.com>", {"allow_display_name": false, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <hans@m\u7aefller.com>", {"allow_display_name": true, "allow_ip_domain": true, "allow_underscores": true, "allow_utf8_local_part": false, "blacklisted_chars": "", "domain_specific_validation": true, "host_blacklist": [], "host_whitelist": ["", "xxyla", "xmllax"], "ignore_max_length": true, "require_display_name": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <invalid.com>", {"allow_display_name": true, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <invalidemail@>", {"allow_display_name": true, "allow_ip_domain": true, "allow_underscores": false, "allow_utf8_local_part": true, "blacklisted_chars": "-", "domain_specific_validation": false, "host_blacklist": [], "host_whitelist": [], "ignore_max_length": true, "require_display_name": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <some..name@gmail.com>", {"host_blacklist": ["i", "glcc..xl"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <test123+ext@gmail.com>", {"allow_display_name": false, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <test|123@m\u7aefller.com>", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name <x@x.au>", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["Some Name foo@bar.co.uk.>", {"host_blacklist": ["aloco"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc\"", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["bar.com", {"allow_ip_domain": true, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["email@0.0.0.256", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["email@255.255.255.255", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["email@26.0.0.256", {"allow_display_name": true, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["email@[123.123.123.123]", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["email@[266.266.266.266]", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["email@a.b.c.foo.com", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["email@bar.com", {"host_whitelist": ["oilycay", "g"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["email@foo.bar.com", {"host_blacklist": ["a", "iogoml"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["email@foo.com", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["email@foo.gmail.com", null], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["email@foobar.com", {"allow_display_name": true, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["email@gmail.com", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["email@qux.com", {"allow_display_name": true, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["emil@gmail.com", null], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ends.with.dot.@gmail.com", {"allow_display_name": true, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo\"bar\"@gmail.com", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo+bar@bar.com", {"allow_display_name": true, "allow_ip_domain": false, "allow_underscores": false, "allow_utf8_local_part": true, "blacklisted_chars": "-a", "domain_specific_validation": true, "host_blacklist": [], "host_whitelist": ["y"], "ignore_max_length": false, "require_display_name": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo+bar@gmail.com", {"allow_ip_domain": false, "domain_specific_validation": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo+bar@test.com", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foo.bar.com", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo.bar@gmail.com", {"allow_display_name": true, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foo.bar@googlemail.com", {"allow_display_name": false, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foo.com", {"allow_display_name": false, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo@_bar.com", {"host_blacklist": [".cx"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo@bar.co.uk.", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo@bar.com", {"allow_display_name": false, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foo@bar.com.", {"allow_display_name": false, "allow_ip_domain": false, "allow_underscores": true, "allow_utf8_local_part": false, "blacklisted_chars": "a", "domain_specific_validation": false, "host_blacklist": ["b."], "host_whitelist": [], "ignore_max_length": true, "require_display_name": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo@bar.com.au", null], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foobar@gmail.com", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["foobar@my_sarisari_store.typepad.com", {"allow_ip_domain": true, "domain_specific_validation": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["function", {"host_blacklist": ["b"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["gmail...ignores...dots...@gmail.com", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["gmail.com", {"allow_ip_domain": false, "domain_specific_validation": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hans.m\u7aefller@test.com", {"allow_ip_domain": true, "domain_specific_validation": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["hans@m\u7aefller.com", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["invalid.com", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["invalidemail@", {"allow_display_name": true, "allow_ip_domain": false, "allow_underscores": false, "allow_utf8_local_part": true, "blacklisted_chars": "+-", "domain_specific_validation": false, "host_blacklist": [], "host_whitelist": [""], "ignore_max_length": true, "require_display_name": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isEmail", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["multiple..dots@gmail.com", {"allow_ip_domain": false, "domain_specific_validation": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["multiple..dots@stillinvalid.com", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["name;<jh@gmail.com>", {"allow_display_name": true, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["nbsp_test@test.co\u00a0m", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["nbsp_test@te\u00a0st.com", {"allow_ip_domain": false, "domain_specific_validation": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["nbsp\u00a0test@test.com", {"allow_ip_domain": false, "domain_specific_validation": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should export validators", {"allow_display_name": true, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should validate strings", {"allow_ip_domain": false, "domain_specific_validation": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["somename@\uff47\uff4d\uff41\uff49\uff4c.com", {"host_whitelist": ["cg", "cyxal", "c"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test.1@gmail.com", null], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["test10@invalid.co\u202fm", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test11@invalid.co\u205fm", {"host_blacklist": [".ogao..om", "glyog", "ymlmiaaam"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test123+ext@gmail.com", {"allow_ip_domain": true, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["test123+invalid! sub_address@gmail.com", {"allow_ip_domain": true, "domain_specific_validation": true, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test12@invalid.co\u3000m", {"allow_display_name": true, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test13@invalid.co\u3000m", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test1@invalid.co\u2006m", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test2@invalid.co\u2002m", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test3@invalid.co\u2004m", {"allow_display_name": true, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test4@invalid.co\u2005m", {"allow_display_name": false, "allow_ip_domain": true, "allow_underscores": false, "allow_utf8_local_part": true, "blacklisted_chars": "._+", "domain_specific_validation": true, "host_blacklist": [], "host_whitelist": ["c", "x", "ixm"], "ignore_max_length": false, "require_display_name": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test5@invalid.co\u2006m", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test6@invalid.co\u2007m", {"allow_display_name": true, "allow_ip_domain": true, "allow_underscores": true, "allow_utf8_local_part": false, "blacklisted_chars": "_.+", "domain_specific_validation": true, "host_blacklist": [], "host_whitelist": [], "ignore_max_length": false, "require_display_name": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["test7@invalid.co\u2008m", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test8@invalid.co\u2009m", {"allow_display_name": false, "allow_ip_domain": false, "allow_underscores": true, "allow_utf8_local_part": false, "blacklisted_chars": "a", "domain_specific_validation": true, "host_blacklist": [], "host_whitelist": [], "ignore_max_length": true, "require_display_name": false, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test9@invalid.co\u200am", {"allow_ip_domain": false, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["test@1337.com", {"allow_display_name": false, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["test@foo.bar.com", {"allow_display_name": false, "allow_ip_domain": true, "allow_underscores": false, "allow_utf8_local_part": false, "blacklisted_chars": "a", "domain_specific_validation": true, "host_blacklist": [], "host_whitelist": ["glax", "imgm"], "ignore_max_length": true, "require_display_name": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["test@gmail.com", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["test|123@m\u7aefller.com", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["t\u00fcst@invalid.com", {"host_blacklist": ["a"]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["username@domain.com\u00a9", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["username@domain.com\ufffd", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["wrong()[]\",:;<>@@gmail.com", {"allow_ip_domain": false, "domain_specific_validation": true, "require_tld": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["x@x.au", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["z@co.c", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c\uff47\uff4d\uff41\uff49\uff4c\uff47\uff4d\uff41\uff49\uff4c\uff47\uff4d\uff41\uff49\uff4c\uff47\uff4d\uff41\uff49\uff4c@gmail.com", {"host_blacklist": [""]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83c\udf47\ud83c\udf57\ud83c\udf51<only_emoji@aftership.com>", {"host_blacklist": []}], "fn": "default"}, "expect": {"ok": false}}

@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1077626, "source": "src/lib/whitelist.js", "source_sha256": "1ae7b9b77c40394dcb9160fefae0bcb39ed2d34b03fac652e4c4f0b463ff1064", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 2214781, "source": "src/lib/whitelist.js", "source_sha256": "1ae7b9b77c40394dcb9160fefae0bcb39ed2d34b03fac652e4c4f0b463ff1064", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["abc", "a"], "fn": "default"}, "expect": {"ok": "a"}}
 {"call": {"args": ["abc"], "fn": "default"}, "expect": {"ok": ""}}
 {"call": {"args": ["a1b2", "0-9"], "fn": "default"}, "expect": {"ok": "12"}}
@@ -163,3 +163,203 @@
 {"call": {"args": [2, "s0"], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["01", ["a"]], "fn": "default"}, "expect": {"ok": ""}}
 {"call": {"args": ["k]U%", "-asx"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1010, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["http://bar.com/", 0], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["FR763000600001123456!!\ud83e\udd287890189@", 1], "fn": "default"}, "expect": {"ok": "111"}}
+{"call": {"args": ["isIBAN", 1], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["ES79 2100 0813 6101 2345 6789", 3], "fn": "default"}, "expect": {"ok": "33"}}
+{"call": {"args": ["FR76 3000 6000 0112 3456 7890 189", 3], "fn": "default"}, "expect": {"ok": "33"}}
+{"call": {"args": ["gmail.com", 3], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [12, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["FR7630006000011234567890189@", 12], "fn": "default"}, "expect": {"ok": "1121"}}
+{"call": {"args": ["aaaaaaaaaabbbbbbbbbb", 12], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["whitelist", 12], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["foo bar", 89], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["http://bar.com/", 89], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [12, 112], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6769, 112], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["http://foo.com/", 112], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [9965, 123], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["FR7630006000011234567890189@", 123], "fn": "default"}, "expect": {"ok": "311231"}}
+{"call": {"args": ["foo", 123], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["foo bar", 189], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["XX", 505], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [123, 810], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2004, 813], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["GB", 890], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["example.com", 1000], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["foo.com", 1000], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [2345, 1010], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["XX", 1010], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["XX22YYY1234567890123", 1010], "fn": "default"}, "expect": {"ok": "101"}}
+{"call": {"args": ["bar.com", 1234], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["fo.bar", 1234], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1234, 2000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2000, 2000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["email@a.b.c.foo.com", 2004], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [6101, 2100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 2345], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["FR76 3000 6000 0112 3456 7890 189", 2345], "fn": "default"}, "expect": {"ok": "32345"}}
+{"call": {"args": ["email@qux.com", 2345], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["http://foo.com/", 2345], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1000, 3000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["foo+bar@test.com", 3000], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["http://a.b.c.foo.com/", 3000], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [7890, 3456], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["whitelist", 3456], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["email@foobar.com", 4567], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["foo bar", 4567], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [6769, 6000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["DK5000400440116243", 6000], "fn": "default"}, "expect": {"ok": "0000006"}}
+{"call": {"args": ["should validate whitelisted characters", 6000], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [2000, 6101], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7890189, 6769], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["FR7630006000011234567890189@", 6769], "fn": "default"}, "expect": {"ok": "7666799"}}
+{"call": {"args": ["http://foo.com/", 6769], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["isURL", 6789], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["test@foo.bar.com", 6789], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["BE71 0961 2345 6769", 7890], "fn": "default"}, "expect": {"ok": "70979"}}
+{"call": {"args": ["should validate whitelisted characters", 7890], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [890, 9965], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9965, 9965], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["email@bar.com", 9965], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["http://foo.com/", 9965], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1010, 7890189], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2004, 7890189], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["XX", 7890189], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["email@foo.com", 7890189], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [2004, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["foo bar", ""], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["XX", "   "], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["http://foobar.com", "   "], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [89, "BE71 0961 2345 6769"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["BE71 0961 2345 6769", "BE71 0961 2345 6769"], "fn": "default"}, "expect": {"ok": "BE71 0961 2345 6769"}}
+{"call": {"args": ["DK5000400440116243", "BE71 0961 2345 6769"], "fn": "default"}, "expect": {"ok": "5000400440116243"}}
+{"call": {"args": ["bar.com", "DE91 1000 0000 0123 4567 89"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["email@bar.com", "DE91 1000 0000 0123 4567 89"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["foo.com", "DE91 1000 0000 0123 4567 89"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["foobar", "DE91 1000 0000 0123 4567 89"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["gmail.com", "DE91 1000 0000 0123 4567 89"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["XX", "DK"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [3000, "ES79 2100 0813 6101 2345 6789"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6789, "ES79 2100 0813 6101 2345 6789"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9965, "ES79 2100 0813 6101 2345 6789"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isEmail", "ES79 2100 0813 6101 2345 6789"], "fn": "default"}, "expect": {"ok": "E"}}
+{"call": {"args": [4567, "FR76 3000 6000 0112 3456 7890 189"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["email@foo.bar.com", "FR76 3000 6000 0112 3456 7890 189"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["   ", "FR763000600001123456!!\ud83e\udd287890189@"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["SA44 2000 0001 2345 6789 1234", "FR7630006000011234567890189@"], "fn": "default"}, "expect": {"ok": "4420000001234567891234"}}
+{"call": {"args": [112, "FR7630006000011234567890189\ud83d\ude05"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["AA", "FR7630006000011234567890189\ud83d\ude05"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["GR96 0810 0010 0000 0123 4567 890", "FR7630006000011234567890189\ud83d\ude05"], "fn": "default"}, "expect": {"ok": "R9608100010000001234567890"}}
+{"call": {"args": ["http://bar.com/", "FR7630006000011234567890189\ud83d\ude05"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["http://foo.bar.com/", "GB"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["isEmail", "GB"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["isIBAN", "GB"], "fn": "default"}, "expect": {"ok": "B"}}
+{"call": {"args": [813, "GB29NWBK60161331926819"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["email@foobar.com", "GB29NWBK60161331926819"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["should validate whitelisted characters", "GB29NWBK60161331926819"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1010, "GR96 0810 0010 0000 0123 4567 890"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2004, "GR96 0810 0010 0000 0123 4567 890"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6769, "GR96 0810 0010 0000 0123 4567 890"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["DK", "GR96 0810 0010 0000 0123 4567 890"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["fo.bar", "RO09 BCYP 0000 0012 3456 7890"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [505, "SA44 2000 0001 2345 6789 1234"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["FR7630006000011234567890189\ud83d\ude05", "SA44 2000 0001 2345 6789 1234"], "fn": "default"}, "expect": {"ok": "7630006000011234567890189"}}
+{"call": {"args": ["foo.bar.com", "SA44 2000 0001 2345 6789 1234"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["http://bar.com/", "SA44 2000 0001 2345 6789 1234"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [2345, "XX"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["foo bar", "XX22YYY1234567890123"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1010, "aaaaaaaaaabbbbbbbbbb"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["http://foobar.com", "aaaaaaaaaabbbbbbbbbb"], "fn": "default"}, "expect": {"ok": "ba"}}
+{"call": {"args": [2000, "abc"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isIBAN", "abc"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["whitelist", "abc"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [6101, "abcdefghijklmnopqrstuvwxyz-"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["GR96 0810 0010 0000 0123 4567 890", "bar.com"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["email@a.b.c.foo.com", "bar.com"], "fn": "default"}, "expect": {"ok": "maa.b.c.oo.com"}}
+{"call": {"args": [3456, "baz-foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["t\u00fcrk\u00e7e", "baz-foo"], "fn": "default"}, "expect": {"err": "SyntaxError"}}
+{"call": {"args": ["AA", "email@a.b.c.foo.com"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["XX22YYY1234567890123", "email@foo.bar.com"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1000, "email@foo.com"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["DK", "email@foo.com"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["t\u00fcrk\u00e7e", "email@foobar.com"], "fn": "default"}, "expect": {"ok": "re"}}
+{"call": {"args": ["email@a.b.c.foo.com", "email@qux.com"], "fn": "default"}, "expect": {"ok": "email@a..c.oo.com"}}
+{"call": {"args": ["foobar", "email@qux.com"], "fn": "default"}, "expect": {"ok": "ooa"}}
+{"call": {"args": ["BE71 0961 2345 6769", "example.com"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [505, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [890, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ES79 2100 0813 6101 2345 6789", "foo"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["FR76 3000 6000 0112 3456 7890 189", "foo"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1234, "foo bar"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["BE71 0961 2345 6769", "foo bar"], "fn": "default"}, "expect": {"ok": "   "}}
+{"call": {"args": [1010, "foo+bar@test.com"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["email@foobar.com", "foo+bar@test.com"], "fn": "default"}, "expect": {"ok": "ema@foobar.com"}}
+{"call": {"args": ["http://foobar.com", "foo+bar@test.com"], "fn": "default"}, "expect": {"ok": "ttfoobar.com"}}
+{"call": {"args": [0, "foo.bar.com"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, "foo.bar.com"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["abc", "foo.com"], "fn": "default"}, "expect": {"ok": "c"}}
+{"call": {"args": ["bar.com", "foobar"], "fn": "default"}, "expect": {"ok": "baro"}}
+{"call": {"args": [112, "gmail.com"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6000, "gmail.com"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["DE91 1000 0000 0123 4567 89", "gmail.com"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["email@bar.com", "gmail.com"], "fn": "default"}, "expect": {"ok": "maila.com"}}
+{"call": {"args": ["should validate whitelisted characters", "gmail.com"], "fn": "default"}, "expect": {"ok": "olaliailicaac"}}
+{"call": {"args": [123, "http://a.b.c.foo.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [813, "http://a.b.c.foo.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [123, "http://bar.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["http://qux.com", "http://bar.com/"], "fn": "default"}, "expect": {"ok": "http://.com"}}
+{"call": {"args": [813, "http://cdn.foo.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6000, "http://cdn.foo.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9965, "http://cdn.foo.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["FR7630006000011234567890189@", "http://cdn.foo.com/"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [810, "http://foo.bar.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2004, "http://foo.bar.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["abc", "http://foo.bar.com/"], "fn": "default"}, "expect": {"ok": "abc"}}
+{"call": {"args": [505, "http://foo.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2000, "http://foo.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["FR763000600001123456!!\ud83e\udd287890189@", "http://foo.com/"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["foo.com", "http://foo.com/"], "fn": "default"}, "expect": {"ok": "foo.com"}}
+{"call": {"args": ["http://foobar.com", "http://foo.com/"], "fn": "default"}, "expect": {"ok": "http://foo.com"}}
+{"call": {"args": ["isIBAN", "http://foo.com/"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [1, "http://foobar.com"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [810, "http://foobar.com"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9965, "http://foobar.com"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["XX", "http://foobar.com"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [813, "http://images.foo.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [961, "http://images.foo.com/"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["FR7630006000011234567890189@", "http://images.foo.com/"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [12, "http://qux.com"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["email@foobar.com", "http://qux.com"], "fn": "default"}, "expect": {"ok": "moo.com"}}
+{"call": {"args": ["isEmail", "http://qux.com"], "fn": "default"}, "expect": {"ok": "m"}}
+{"call": {"args": ["gmail.com", "https"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [0, "isEmail"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, "isEmail"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [12, "isEmail"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "isEmail"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["RO09 BCYP 0000 0012 3456 7890", "isEmail"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["email@foobar.com", "isEmail"], "fn": "default"}, "expect": {"ok": "mailam"}}
+{"call": {"args": ["foo", "isEmail"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [813, "isIBAN"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010, "isIBAN"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["SA44 2000 0001 2345 6789 1234", "isIBAN"], "fn": "default"}, "expect": {"ok": "A"}}
+{"call": {"args": ["abc", "isIBAN"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [112, "isURL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1234, "isURL"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["fo.bar", "isURL"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["isWhitelisted", "isURL"], "fn": "default"}, "expect": {"ok": "isiis"}}
+{"call": {"args": ["AA", "isWhitelisted"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["aaaaaaaaaabbbbbbbbbb", "isWhitelisted"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [189, "should validate whitelisted characters"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6101, "should validate whitelisted characters"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7890189, "should validate whitelisted characters"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isWhitelisted", "should validate whitelisted characters"], "fn": "default"}, "expect": {"ok": "ishitelisted"}}
+{"call": {"args": ["email@gmail.com", "test@foo.bar.com"], "fn": "default"}, "expect": {"ok": "ema@ma.com"}}
+{"call": {"args": [810, "t\u00fcrk\u00e7e"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2100, "t\u00fcrk\u00e7e"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["GR96 0810 0010 0000 0123 4567 890", "t\u00fcrk\u00e7e"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["http://a.b.c.foo.com/", "t\u00fcrk\u00e7e"], "fn": "default"}, "expect": {"ok": "tt"}}
+{"call": {"args": ["http://images.foo.com/", "t\u00fcrk\u00e7e"], "fn": "default"}, "expect": {"ok": "tte"}}
+{"call": {"args": ["isWhitelisted", "t\u00fcrk\u00e7e"], "fn": "default"}, "expect": {"ok": "tete"}}
+{"call": {"args": ["email@gmail.com", "whitelist"], "fn": "default"}, "expect": {"ok": "eilil"}}

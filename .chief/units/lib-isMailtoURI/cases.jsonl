@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 2060962, "source": "src/lib/isMailtoURI.js", "source_sha256": "044b577e302506572fe44518ae48e7f01c68da7dfe6ba48f9d14295eece8cb3e", "upstream": {"src/lib/isByteLength.js": "bc7448d236dfcc9fd4b3e81186e1a42a711a51363b9a1a0492043b7139e267ce", "src/lib/isEmail.js": "aade5f72da29093fc17a4412f222cac31ae2d9d87529e7cdc9386a97f3b74d20", "src/lib/isFQDN.js": "a1483091e2c24b1b4d5ba20d94b9b4da0cabcd534aed0ca21c8add35a332cc11", "src/lib/isIP.js": "e444313f16c4b4882ca047747666aa7eff26736b04ed8b38b7bf2744c2aa5a3f", "src/lib/ltrim.js": "c6081903102f72e93e69f00d181caaba5e778bdcaec85fde3f4738c686eb6add", "src/lib/rtrim.js": "da880292f08b0c775a18e8aed13ba3b7e1017a43f41a7c96895f5b344385f968", "src/lib/trim.js": "e457201912847cf1619670a417cc71ecbe20e2d06c4f566afb2e86f1f530dc66", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/checkHost.js": "8ddb0af3390a2f4cfbfe9c4cb6b6c35dd8022d5198b0660092377acf3d597f5a", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 2650331, "source": "src/lib/isMailtoURI.js", "source_sha256": "044b577e302506572fe44518ae48e7f01c68da7dfe6ba48f9d14295eece8cb3e", "upstream": {"src/lib/isByteLength.js": "bc7448d236dfcc9fd4b3e81186e1a42a711a51363b9a1a0492043b7139e267ce", "src/lib/isEmail.js": "aade5f72da29093fc17a4412f222cac31ae2d9d87529e7cdc9386a97f3b74d20", "src/lib/isFQDN.js": "a1483091e2c24b1b4d5ba20d94b9b4da0cabcd534aed0ca21c8add35a332cc11", "src/lib/isIP.js": "e444313f16c4b4882ca047747666aa7eff26736b04ed8b38b7bf2744c2aa5a3f", "src/lib/ltrim.js": "c6081903102f72e93e69f00d181caaba5e778bdcaec85fde3f4738c686eb6add", "src/lib/rtrim.js": "da880292f08b0c775a18e8aed13ba3b7e1017a43f41a7c96895f5b344385f968", "src/lib/trim.js": "e457201912847cf1619670a417cc71ecbe20e2d06c4f566afb2e86f1f530dc66", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/checkHost.js": "8ddb0af3390a2f4cfbfe9c4cb6b6c35dd8022d5198b0660092377acf3d597f5a", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["mailto:?subject=something&cc=valid@mail.com"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["mailto:?subject=something&cc=valid@mail.com,another@mail.com,"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["mailto:?subject=something&bcc=valid@mail.com"], "fn": "default"}, "expect": {"ok": true}}
@@ -227,3 +227,21 @@
 {"call": {"args": ["bly u", {"allow_display_name": true, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["je", {"allow_display_name": true, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["boj =,at,yc@:ddco", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [444, {"host_blacklist": []}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [888, {"allow_ip_domain": true, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isMailtoURI", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mailto:", {"allow_ip_domain": true, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["mailto:?bcc=valid@mail.com", {"allow_display_name": true, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["mailto:?cc=valid@mail.com", {"host_whitelist": ["icgoixac", "gm.l"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mailto:?subject=okay&subject=444", {"allow_ip_domain": false, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mailto:?subject=something&wrong=888", {"host_blacklist": ["o.iomy", "", "my.lmocy"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mailto:hello@mail.com", {"host_blacklist": ["i.", ""]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["mailto:hello@world.com?cc=somename", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mailto:hey@mail.com?subject=something", {"allow_display_name": false, "allow_utf8_local_part": true}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["mailto:info@mail.com?", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["mailto:info@mail.com?bcc=valid@mail.com&", {"host_whitelist": ["aglioglym"]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mailto:info@mail.com?cc=valid@mail.com", {"host_whitelist": []}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["mailto:somename", {"allow_ip_domain": false, "domain_specific_validation": false, "require_tld": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mailto:somename@\uff47\uff4d\uff41\uff49\uff4c.com", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["something", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["valid@gmail.com", {"allow_display_name": true, "allow_utf8_local_part": false}], "fn": "default"}, "expect": {"ok": false}}

@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1816334, "source": "src/lib/isStrongPassword.js", "source_sha256": "71ce1413b167b8cf8c52d4df6b028365d70543e3efe463131a49c070ef84fcf7", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 2657323, "source": "src/lib/isStrongPassword.js", "source_sha256": "71ce1413b167b8cf8c52d4df6b028365d70543e3efe463131a49c070ef84fcf7", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["%2%k{7BsL\"M%Kd6e", {"minLength": 8, "minLowercase": 1, "minNumbers": 1, "minSymbols": 1, "minUppercase": 1}], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["EXAMPLE of very long_password123!", {"minLength": 8, "minLowercase": 1, "minNumbers": 1, "minSymbols": 1, "minUppercase": 1}], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["mxH_+2vs&54_+H3P", {"minLength": 8, "minLowercase": 1, "minNumbers": 1, "minSymbols": 1, "minUppercase": 1}], "fn": "default"}, "expect": {"ok": true}}
@@ -188,3 +188,200 @@
 {"call": {"args": ["c\u00df! ", {"returnScore": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["DbwhR", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["a1", {"minLength": 3, "minLowercase": 0, "minNumbers": 0, "minSymbols": 0, "minUppercase": 1, "pointsForContainingLower": 12, "pointsForContainingNumber": 20, "pointsForContainingSymbol": 0, "pointsForContainingUpper": 17, "pointsPerRepeat": 0.0, "pointsPerUnique": 1, "returnScore": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [8, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [23, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [47, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["!@#$%^&*()", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%2%k{7BsL\"M%Kd6e", 1], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+&DxJ=X7-4L8jRCD", 1], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Abc123!", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EXAMPLE of very long_password123!", 1], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["PASSWORD!", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc123!@f#rA", 1], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["etV*p%Nr6w&H%FeF", 1], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["hello world", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hunter2", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isStrongPassword", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mxH_+2vs&54_+H3P", 1], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["passw0rd", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password!", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00a33.ndSau_7", 1], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [1, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [23, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [47, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["!@#$%^&*()", 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%2%k{7BsL\"M%Kd6e", 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+&DxJ=X7-4L8jRCD", 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Abc123!", 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EXAMPLE of very long_password123!", 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["PASSWORD!", 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc123!@f#rA", 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["etV*p%Nr6w&H%FeF", 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["hello world", 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hunter2", 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isStrongPassword", 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mxH_+2vs&54_+H3P", 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["passw0rd", 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password", 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password!", 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00a33.ndSau_7", 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [1, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [23, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [47, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 8], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["!@#$%^&*()", 8], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%2%k{7BsL\"M%Kd6e", 8], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+&DxJ=X7-4L8jRCD", 8], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Abc123!", 8], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EXAMPLE of very long_password123!", 8], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["PASSWORD!", 8], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc123!@f#rA", 8], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["etV*p%Nr6w&H%FeF", 8], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["hello world", 8], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hunter2", 8], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isStrongPassword", 8], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mxH_+2vs&54_+H3P", 8], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["passw0rd", 8], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password", 8], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password!", 8], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00a33.ndSau_7", 8], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [1, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [23, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [47, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["!@#$%^&*()", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%2%k{7BsL\"M%Kd6e", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+&DxJ=X7-4L8jRCD", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Abc123!", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EXAMPLE of very long_password123!", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["PASSWORD!", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc123!@f#rA", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["etV*p%Nr6w&H%FeF", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["hello world", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hunter2", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isStrongPassword", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mxH_+2vs&54_+H3P", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["passw0rd", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password!", 10], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00a33.ndSau_7", 10], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [1, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [23, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [47, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["!@#$%^&*()", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%2%k{7BsL\"M%Kd6e", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+&DxJ=X7-4L8jRCD", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Abc123!", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EXAMPLE of very long_password123!", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["PASSWORD!", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc123!@f#rA", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["etV*p%Nr6w&H%FeF", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["hello world", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hunter2", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isStrongPassword", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mxH_+2vs&54_+H3P", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["passw0rd", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password!", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00a33.ndSau_7", 13], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [1, 20], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 20], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 20], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 20], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 20], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20, 20], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [23, 20], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [47, 20], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 20], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["!@#$%^&*()", 20], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%2%k{7BsL\"M%Kd6e", 20], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+&DxJ=X7-4L8jRCD", 20], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Abc123!", 20], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EXAMPLE of very long_password123!", 20], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["PASSWORD!", 20], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc123!@f#rA", 20], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["etV*p%Nr6w&H%FeF", 20], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["hello world", 20], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hunter2", 20], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isStrongPassword", 20], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mxH_+2vs&54_+H3P", 20], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["passw0rd", 20], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password", 20], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password!", 20], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00a33.ndSau_7", 20], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [1, 23], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 23], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 23], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 23], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 23], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20, 23], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [23, 23], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [47, 23], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 23], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["!@#$%^&*()", 23], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%2%k{7BsL\"M%Kd6e", 23], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+&DxJ=X7-4L8jRCD", 23], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Abc123!", 23], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EXAMPLE of very long_password123!", 23], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["PASSWORD!", 23], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc123!@f#rA", 23], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["etV*p%Nr6w&H%FeF", 23], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["hello world", 23], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hunter2", 23], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isStrongPassword", 23], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mxH_+2vs&54_+H3P", 23], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["passw0rd", 23], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password", 23], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password!", 23], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00a33.ndSau_7", 23], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [1, 47], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 47], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 47], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 47], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 47], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20, 47], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [23, 47], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [47, 47], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 47], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["!@#$%^&*()", 47], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["%2%k{7BsL\"M%Kd6e", 47], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["+&DxJ=X7-4L8jRCD", 47], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["Abc123!", 47], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["EXAMPLE of very long_password123!", 47], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["PASSWORD!", 47], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc123!@f#rA", 47], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["etV*p%Nr6w&H%FeF", 47], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["hello world", 47], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hunter2", 47], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isStrongPassword", 47], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["mxH_+2vs&54_+H3P", 47], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["passw0rd", 47], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password", 47], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["password!", 47], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\u00a33.ndSau_7", 47], "fn": "default"}, "expect": {"ok": true}}

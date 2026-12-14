@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 452090, "source": "src/lib/isBIC.js", "source_sha256": "07d1a488024f68e8660e6c1c2d1f4fae1e8828b565a263732425c37dc67146ee", "upstream": {"src/lib/isISO31661Alpha2.js": "72dd17a3fa35ea9995735a98822de963d1d13cf0043fc7741de08f33833adb4b", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 276540, "source": "src/lib/isBIC.js", "source_sha256": "07d1a488024f68e8660e6c1c2d1f4fae1e8828b565a263732425c37dc67146ee", "upstream": {"src/lib/isISO31661Alpha2.js": "72dd17a3fa35ea9995735a98822de963d1d13cf0043fc7741de08f33833adb4b", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["SBICKEN1345"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["SBICKEN1"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["SBICKENY"], "fn": "default"}, "expect": {"ok": true}}
@@ -111,3 +111,4 @@
 {"call": {"args": ["rF}"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["8`d"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["@Bm"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isBIC"], "fn": "default"}, "expect": {"ok": false}}

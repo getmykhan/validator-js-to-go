@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 225588, "source": "src/lib/isHexadecimal.js", "source_sha256": "e32fa3792446d25c4347a1d3211c00bfe2b42c4a47ee2090c34c3a0b05aeaba4", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 710709, "source": "src/lib/isHexadecimal.js", "source_sha256": "e32fa3792446d25c4347a1d3211c00bfe2b42c4a47ee2090c34c3a0b05aeaba4", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["deadBEEF"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["ff0044"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["0xff0044"], "fn": "default"}, "expect": {"ok": true}}
@@ -115,3 +115,4 @@
 {"call": {"args": ["\\js,-3"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [".jG-"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["xFhhgFFFa0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isHexadecimal"], "fn": "default"}, "expect": {"ok": false}}

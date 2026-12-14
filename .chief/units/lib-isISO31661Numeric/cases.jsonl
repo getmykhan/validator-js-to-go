@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 201671, "source": "src/lib/isISO31661Numeric.js", "source_sha256": "b94487baf9033d6cde66f34b11584a7c3cbd2dd353f7c668ce4346434fc0e885", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1255040, "source": "src/lib/isISO31661Numeric.js", "source_sha256": "b94487baf9033d6cde66f34b11584a7c3cbd2dd353f7c668ce4346434fc0e885", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["004"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["024"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["044"], "fn": "default"}, "expect": {"ok": true}}
@@ -137,3 +137,33 @@
 {"call": {"args": ["0#7;Rz"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\t`th\u200b\ud83d\udc4d\ud83c\udffd"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["teD|fF"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [76], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [197], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [208], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [249], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [276], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [348], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [380], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [410], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [440], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [528], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [554], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [569], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [810], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [826], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [900], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [999], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["002"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["197"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["208"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["249"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["348"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["410"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["554"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["569"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["810"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["900"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["999"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["NL"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["NLD"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isISO31661Numeric"], "fn": "default"}, "expect": {"ok": false}}

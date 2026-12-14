@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 746675, "source": "src/lib/isPort.js", "source_sha256": "7019e0c36773c98285e682c95a4c787bbb9d166bc7b97b9cf62f9878bac5c738", "upstream": {"src/lib/isInt.js": "497676fcfebadc5e5513981ef21bdd11cbc62d6d621e3b41ef2168d3c3d0a9b2", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/nullUndefinedCheck.js": "f0fe235126be701e97396fe6767d5aaf2609b2eaa9c306c3cd572e7e5c9c5d86"}, "version": 1}}
+{"$chief": {"elapsed_ns": 882251, "source": "src/lib/isPort.js", "source_sha256": "7019e0c36773c98285e682c95a4c787bbb9d166bc7b97b9cf62f9878bac5c738", "upstream": {"src/lib/isInt.js": "497676fcfebadc5e5513981ef21bdd11cbc62d6d621e3b41ef2168d3c3d0a9b2", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/nullUndefinedCheck.js": "f0fe235126be701e97396fe6767d5aaf2609b2eaa9c306c3cd572e7e5c9c5d86"}, "version": 1}}
 {"call": {"args": ["0"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["22"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["80"], "fn": "default"}, "expect": {"ok": true}}
@@ -128,3 +128,11 @@
 {"call": {"args": ["\u200b\u00e9\tf"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["1425"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": [21895], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [22], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [80], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [443], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8080], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [65535], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [65536], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isPort"], "fn": "default"}, "expect": {"ok": false}}

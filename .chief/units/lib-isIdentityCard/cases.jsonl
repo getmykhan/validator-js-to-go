@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 2543669, "same": "b6e0c2e2ba6bd2c158a647caf05deaa697f7779d8bcda607ffb58f569fe5cbd7", "source": "src/lib/isIdentityCard.js", "source_sha256": "242146c367b08a63d4b5ea884972923d5447f445e01f39890bdd7b284bc4584b", "upstream": {"src/lib/isInt.js": "497676fcfebadc5e5513981ef21bdd11cbc62d6d621e3b41ef2168d3c3d0a9b2", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/includesArray.js": "0511359ff41312fdccfeafbe3cac1541a9e52b72d8baa3b7d0a02823c3587059", "src/lib/util/nullUndefinedCheck.js": "f0fe235126be701e97396fe6767d5aaf2609b2eaa9c306c3cd572e7e5c9c5d86"}, "version": 1}}
+{"$chief": {"elapsed_ns": 3666122, "same": "b6e0c2e2ba6bd2c158a647caf05deaa697f7779d8bcda607ffb58f569fe5cbd7", "source": "src/lib/isIdentityCard.js", "source_sha256": "242146c367b08a63d4b5ea884972923d5447f445e01f39890bdd7b284bc4584b", "upstream": {"src/lib/isInt.js": "497676fcfebadc5e5513981ef21bdd11cbc62d6d621e3b41ef2168d3c3d0a9b2", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/includesArray.js": "0511359ff41312fdccfeafbe3cac1541a9e52b72d8baa3b7d0a02823c3587059", "src/lib/util/nullUndefinedCheck.js": "f0fe235126be701e97396fe6767d5aaf2609b2eaa9c306c3cd572e7e5c9c5d86"}, "version": 1}}
 {"call": {"args": ["45504-4185771-3", "PK"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["39915-6182971-9", "PK"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["21143-6182971-2", "PK"], "fn": "default"}, "expect": {"ok": true}}
@@ -562,3 +562,47 @@
 {"call": {"args": ["\u00e9\u03a9-T\ufb01H", null], "fn": "default"}, "expect": {"err": "Error"}}
 {"call": {"args": ["Pz,6a", null], "fn": "default"}, "expect": {"err": "Error"}}
 {"call": {"args": ["( sY", "XX"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["", ""], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["12345678Z", ""], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["99999999R", ""], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["any", ""], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["foo", ""], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", ""], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["isIdentityCard", ""], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["", "12345678Z"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["12345678Z", "12345678Z"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["99999999R", "12345678Z"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["any", "12345678Z"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["foo", "12345678Z"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", "12345678Z"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["isIdentityCard", "12345678Z"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["", "99999999R"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["12345678Z", "99999999R"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["99999999R", "99999999R"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["any", "99999999R"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["foo", "99999999R"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", "99999999R"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["isIdentityCard", "99999999R"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["", "any"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["any", "any"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["is-NOT", "any"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isIdentityCard", "any"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", "foo"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["12345678Z", "foo"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["99999999R", "foo"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["any", "foo"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["foo", "foo"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", "foo"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["isIdentityCard", "foo"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["any", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["foo", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["isIdentityCard", "is-NOT"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["", "isIdentityCard"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["12345678Z", "isIdentityCard"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["99999999R", "isIdentityCard"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["any", "isIdentityCard"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["foo", "isIdentityCard"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["is-NOT", "isIdentityCard"], "fn": "default"}, "expect": {"err": "Error"}}
+{"call": {"args": ["isIdentityCard", "isIdentityCard"], "fn": "default"}, "expect": {"err": "Error"}}

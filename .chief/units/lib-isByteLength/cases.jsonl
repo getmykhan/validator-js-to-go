@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 809873, "source": "src/lib/isByteLength.js", "source_sha256": "7da7d8f7fd782ee24ee0edbb665401ac0316c6afeeaf512cec7103474846d4da", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1472456, "source": "src/lib/isByteLength.js", "source_sha256": "7da7d8f7fd782ee24ee0edbb665401ac0316c6afeeaf512cec7103474846d4da", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["abc", 2], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["de", 2], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["abcd", 2], "fn": "default"}, "expect": {"ok": true}}
@@ -239,3 +239,194 @@
 {"call": {"args": ["<t.h7", [1], 0], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["b\ud83d\ude00\ud83d\ude00\u00e9", {"discreteLengths": [], "min": 2}, 1], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["", 6, null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 0, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 0, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [", ", 0, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", 0, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abcd", 0, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 0, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isByteLength", 0, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d", 0, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 0, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 0, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 2, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 2, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 2, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 2, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 2, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [", ", 2, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", 2, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", 2, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abcd", 2, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 2, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 2, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d", 2, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 2, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 2, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 3, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 3, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 3, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 3, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 3, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [", ", 3, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", 3, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", 3, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abcd", 3, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 3, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isByteLength", 3, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 3, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d", 3, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 3, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, 4, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 4, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 4, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 4, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [", ", 4, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", 4, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abcd", 4, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 4, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isByteLength", 4, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 4, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d", 4, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 4, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 4, 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 0, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 0, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 0, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 0, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 0, 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [", ", 0, 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["a", 0, 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["abc", 0, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 0, 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isByteLength", 0, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 0, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d", 0, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 0, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 0, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 2, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 2, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 2, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 2, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [", ", 2, 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["a", 2, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", 2, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abcd", 2, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 2, 2], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isByteLength", 2, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 2, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d", 2, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 2, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 2, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, 3, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 3, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 3, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [", ", 3, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", 3, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abcd", 3, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 3, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 3, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d", 3, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 4, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 4, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 4, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 4, 2], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [", ", 4, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", 4, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abcd", 4, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 4, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isByteLength", 4, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d", 4, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 4, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 4, 2], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 0, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 0, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 0, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 0, 3], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [", ", 0, 3], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["a", 0, 3], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["abc", 0, 3], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["abcd", 0, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 0, 3], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isByteLength", 0, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 0, 3], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\uff47\uff4d", 0, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 0, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 2, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 2, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 2, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isByteLength", 2, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 2, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 2, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 3, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 3, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 3, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 3, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 3, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [", ", 3, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", 3, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", 3, 3], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["abcd", 3, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 3, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isByteLength", 3, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 3, 3], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\uff47\uff4d", 3, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 3, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 3, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 4, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 4, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 4, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 4, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [", ", 4, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", 4, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", 4, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abcd", 4, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 4, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isByteLength", 4, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 4, 3], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, 0, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 0, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 0, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [", ", 0, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["a", 0, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["abc", 0, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["de", 0, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isByteLength", 0, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d", 0, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 0, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, 2, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 2, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 2, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 2, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [", ", 2, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["a", 2, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["de", 2, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isByteLength", 2, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 2, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\uff47\uff4d", 2, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d\uff41\uff49\uff4c", 2, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 2, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [0, 3, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 3, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3, 3, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 3, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 3, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [", ", 3, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", 3, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abc", 3, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["abcd", 3, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["de", 3, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 3, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["\uff47\uff4d", 3, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 3, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [0, 4, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2, 4, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [4, 4, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 4, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["a", 4, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["abcd", 4, 4], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["de", 4, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isByteLength", 4, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47", 4, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\uff47\uff4d", 4, 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\ud83d\ude00", 4, 4], "fn": "default"}, "expect": {"ok": true}}

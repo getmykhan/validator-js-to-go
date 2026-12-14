@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 369796, "source": "src/lib/isRFC3339.js", "source_sha256": "546e1154b69e83f0a0ea021d4fd0e91fb8a87aacc4839764f3f470f37dc551e7", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 803461, "source": "src/lib/isRFC3339.js", "source_sha256": "546e1154b69e83f0a0ea021d4fd0e91fb8a87aacc4839764f3f470f37dc551e7", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["2009-05-19 14:39:22-06:00"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["2009-05-19 14:39:22+06:00"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["2009-05-19 14:39:22Z"], "fn": "default"}, "expect": {"ok": true}}
@@ -132,3 +132,23 @@
 {"call": {"args": ["P"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["];_"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["xp$gW"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [5], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [12], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [14], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [19], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [22], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [23], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [24], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [31], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [33], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [39], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [53], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [60], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [600], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1439], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2009], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2010], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2021], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isRFC3339"], "fn": "default"}, "expect": {"ok": false}}

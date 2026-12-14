@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1552092, "source": "src/lib/isISO31661Alpha2.js", "source_sha256": "fda74c15cc890b6fb48fafe06d40a8b241502e48a49c433bbe922588e39e4c36", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1433943, "source": "src/lib/isISO31661Alpha2.js", "source_sha256": "fda74c15cc890b6fb48fafe06d40a8b241502e48a49c433bbe922588e39e4c36", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["AD"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["AM"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["AU"], "fn": "default"}, "expect": {"ok": true}}
@@ -201,6 +201,36 @@
 {"call": {"args": ["\u0131NJ,", null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [")\ud83d\ude00nm", {"userAssignedCodes": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["CX", {"userAssignedCodes": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3166, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [", ", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["AA", {"userAssignedCodes": null}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["BE", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["CM", {"userAssignedCodes": [""]}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["FR", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["FRA", {"userAssignedCodes": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["GB", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["GG", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["JP", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["MM", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["PI", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["PM", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["PT", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["RP", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["UK", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["US", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["WL", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["WV", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["X", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["XA", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["XB", {"userAssignedCodes": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["XL", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["XXX", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["ZW", {"userAssignedCodes": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["ZZ", {"userAssignedCodes": ["", "Xx", ""]}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["cc", {"userAssignedCodes": true}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["fR", {"userAssignedCodes": null}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isISO31661Alpha2", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["xl", null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["\u00b2\u01302"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["ZZB"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [null], "fn": "default"}, "expect": {"err": "TypeError"}}

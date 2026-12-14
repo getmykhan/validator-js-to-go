@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 507831, "source": "src/lib/isMongoId.js", "source_sha256": "6ba6d8394f01eecfcc9febe9e95897c9da914f4794dfd5f3e3f9141665f0fbe8", "upstream": {"src/lib/isHexadecimal.js": "d878f298bdb28cb4456e04a5236e6bf7c35b234bdae8e7559da2a5786f5e6ba8", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 384206, "source": "src/lib/isMongoId.js", "source_sha256": "6ba6d8394f01eecfcc9febe9e95897c9da914f4794dfd5f3e3f9141665f0fbe8", "upstream": {"src/lib/isHexadecimal.js": "d878f298bdb28cb4456e04a5236e6bf7c35b234bdae8e7559da2a5786f5e6ba8", "src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["507f1f77bcf86cd799439011"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["507f1f77bcf86cd7994390"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["507f1f77bcf86cd79943901z"], "fn": "default"}, "expect": {"ok": false}}
@@ -108,3 +108,4 @@
 {"call": {"args": ["41df18d1ee6fEg"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["8UW%"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["%ex'SM"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isMongoId"], "fn": "default"}, "expect": {"ok": false}}

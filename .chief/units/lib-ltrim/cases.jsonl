@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1081205, "source": "src/lib/ltrim.js", "source_sha256": "6805a7c361bd6108a983e20bd46fcfcdb522638e3800ea7b9a5439c2b30b4341", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1244176, "source": "src/lib/ltrim.js", "source_sha256": "6805a7c361bd6108a983e20bd46fcfcdb522638e3800ea7b9a5439c2b30b4341", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": [" \t abc \n "], "fn": "default"}, "expect": {"ok": "abc \n "}}
 {"call": {"args": ["xxabcxx", "x"], "fn": "default"}, "expect": {"ok": "abcxx"}}
 {"call": {"args": ["-.-a.-", ".-"], "fn": "default"}, "expect": {"ok": "a.-"}}
@@ -174,3 +174,99 @@
 {"call": {"args": ["Rd", []], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": [0, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["", "90"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [201000, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["010100201000", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["201000", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [": ", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ltrim", 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["010100201000", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["201000", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [": ", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ltrim", 201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["010100201000", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["201000", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [": ", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ltrim", 10100201000], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["010100201000", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["201000", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [": ", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["ltrim", 1010020100001], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01", ""], "fn": "default"}, "expect": {"ok": "01"}}
+{"call": {"args": ["010100201000", ""], "fn": "default"}, "expect": {"ok": "010100201000"}}
+{"call": {"args": ["201000", ""], "fn": "default"}, "expect": {"ok": "201000"}}
+{"call": {"args": [": ", ""], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["ltrim", ""], "fn": "default"}, "expect": {"ok": "ltrim"}}
+{"call": {"args": [1, "01"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, "01"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, "01"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, "01"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "01"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["01", "01"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["010100201000", "01"], "fn": "default"}, "expect": {"ok": "201000"}}
+{"call": {"args": ["201000", "01"], "fn": "default"}, "expect": {"ok": "201000"}}
+{"call": {"args": [": ", "01"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["ltrim", "01"], "fn": "default"}, "expect": {"ok": "ltrim"}}
+{"call": {"args": [1, "010100201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, "010100201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, "010100201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, "010100201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "010100201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["01", "010100201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["010100201000", "010100201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["201000", "010100201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [": ", "010100201000"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["ltrim", "010100201000"], "fn": "default"}, "expect": {"ok": "ltrim"}}
+{"call": {"args": [1, "201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, "201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, "201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, "201000"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["01", "201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["010100201000", "201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["201000", "201000"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": [": ", "201000"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["ltrim", "201000"], "fn": "default"}, "expect": {"ok": "ltrim"}}
+{"call": {"args": [1, ": "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, ": "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, ": "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, ": "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", ": "], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["01", ": "], "fn": "default"}, "expect": {"ok": "01"}}
+{"call": {"args": ["010100201000", ": "], "fn": "default"}, "expect": {"ok": "010100201000"}}
+{"call": {"args": ["201000", ": "], "fn": "default"}, "expect": {"ok": "201000"}}
+{"call": {"args": [": ", ": "], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["ltrim", ": "], "fn": "default"}, "expect": {"ok": "ltrim"}}
+{"call": {"args": [1, "ltrim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [201000, "ltrim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10100201000, "ltrim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1010020100001, "ltrim"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "ltrim"], "fn": "default"}, "expect": {"ok": ""}}
+{"call": {"args": ["01", "ltrim"], "fn": "default"}, "expect": {"ok": "01"}}
+{"call": {"args": ["010100201000", "ltrim"], "fn": "default"}, "expect": {"ok": "010100201000"}}
+{"call": {"args": ["201000", "ltrim"], "fn": "default"}, "expect": {"ok": "201000"}}
+{"call": {"args": [": ", "ltrim"], "fn": "default"}, "expect": {"ok": ": "}}
+{"call": {"args": ["ltrim", "ltrim"], "fn": "default"}, "expect": {"ok": ""}}

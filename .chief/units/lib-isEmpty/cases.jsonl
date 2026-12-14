@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 368628, "source": "src/lib/isEmpty.js", "source_sha256": "f59373dbf16d50837bb0963c0262f830e674fec92cbc5a9ad6718e6b8dd29a76", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 401878, "source": "src/lib/isEmpty.js", "source_sha256": "f59373dbf16d50837bb0963c0262f830e674fec92cbc5a9ad6718e6b8dd29a76", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": [""], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": [" "], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["foo"], "fn": "default"}, "expect": {"ok": false}}
@@ -145,3 +145,6 @@
 {"call": {"args": ["\u00a0\t", {"ignore_whitespace": false}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u0663Z\ud83d\udc4d\ud83c\udffdR\tb", {"ignore_whitespace": true}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["j\u200bh\u0130c\ud83d\ude00", {"ignore_whitespace": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, [0]], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3", [0]], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isEmpty", {}], "fn": "default"}, "expect": {"ok": false}}

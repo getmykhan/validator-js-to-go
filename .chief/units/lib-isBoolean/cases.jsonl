@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 536915, "source": "src/lib/isBoolean.js", "source_sha256": "dad7afcc76d2632b2226e182c6d0b63025b45b13bb2d867892f451d28d192bd9", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/includesArray.js": "0511359ff41312fdccfeafbe3cac1541a9e52b72d8baa3b7d0a02823c3587059"}, "version": 1}}
+{"$chief": {"elapsed_ns": 712209, "source": "src/lib/isBoolean.js", "source_sha256": "dad7afcc76d2632b2226e182c6d0b63025b45b13bb2d867892f451d28d192bd9", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/includesArray.js": "0511359ff41312fdccfeafbe3cac1541a9e52b72d8baa3b7d0a02823c3587059"}, "version": 1}}
 {"call": {"args": ["true"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["false"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["0"], "fn": "default"}, "expect": {"ok": true}}
@@ -153,3 +153,21 @@
 {"call": {"args": ["y", null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["%KmB", null], "fn": "default"}, "expect": {"err": "TypeError"}}
 {"call": {"args": ["1l", {"loose": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, {"loose": 1}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [" false", {"loose": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0", {"loose": 1}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["0.0", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1.0", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["FALSE", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["False", {"loose": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["NO", {"loose": 0}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["No", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["TRUE", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["True", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["YES", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["Yes", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["false", {"loose": false}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isBoolean", {"loose": 1}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["no", {"loose": 1}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["true ", null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["yes", {"loose": 0}], "fn": "default"}, "expect": {"ok": false}}

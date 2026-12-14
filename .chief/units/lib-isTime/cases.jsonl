@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 903668, "source": "src/lib/isTime.js", "source_sha256": "491596348d8b7e2504bf199289acd9ea66c674eb4eb0c1dff0d673e2697a1b37", "upstream": {"src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 809546, "source": "src/lib/isTime.js", "source_sha256": "491596348d8b7e2504bf199289acd9ea66c674eb4eb0c1dff0d673e2697a1b37", "upstream": {"src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["00:00"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["23:59"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["9:00"], "fn": "default"}, "expect": {"ok": true}}
@@ -211,3 +211,61 @@
 {"call": {"args": ["9M81A37A32", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["8A:18", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["xp$gW", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2, {"hourFormat": "hour12"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [7, {"hourFormat": "hour24"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [9, {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [12, null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [13, null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [23, {"mode": "withOptionalSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [24, {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [26, {"hourFormat": "hour12"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [34, {"hourFormat": "hour12", "mode": "withSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [45, {"hourFormat": "hour12"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [50, {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [59, {"mode": "withSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [60, {"hourFormat": "hour24"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [99, {"hourFormat": "hour24"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["", {"hourFormat": "hour24", "mode": "y"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0 :09", {"hourFormat": "hour24"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["001:01", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["009:50:01", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00:", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00:00", null], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["00:00:00", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00:59:60", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00:60", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["00;01", {"mode": "withOptionalSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01:0 ", {"hourFormat": "x", "mode": "withOptionalSeconds"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01:00 AM", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01:00 PM", {"hourFormat": "x", "mode": "y"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01:00: 1 PM", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01:00:01 PM", {"hourFormat": "x", "mode": "y"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["07:00 PM", {"hourFormat": "hour12"}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["12:59 A M", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12:59 AM", {"hourFormat": "hour24"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12:59 MA", {"hourFormat": "x", "mode": "withOptionalSeconds"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["12:59 MM", {"hourFormat": "hour24", "mode": "withSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12:59 PA", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12:59 PM", {"mode": "withSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12:59:00 ", {"mode": "withSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12:59:00 PM", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["12:59:59 PM", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["13:00 PM", {"hourFormat": "hour24", "mode": "withOptionalSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["13:00:", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["13:00:00 PM", {"mode": "withSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["23:59", {}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["23:59:59", {"hourFormat": "hour12", "mode": "default"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["24:00:00", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["26", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["2:34:45 AM", {"hourFormat": "hour24"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["59:59:59", {"hourFormat": "hour12"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["7:00:00 AM", {"hourFormat": "x", "mode": "y"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["99:99:99", {"mode": "withSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9:00", {"mode": "withSeconds"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9:50:01", {"mode": "withSeconds"}], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["hour12", {"hourFormat": "hour24"}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["hour24", {"hourFormat": "hour24", "mode": "y"}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isTime", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["withOptionalSeconds", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["withSeconds", {}], "fn": "default"}, "expect": {"ok": false}}

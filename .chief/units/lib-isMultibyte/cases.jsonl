@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 444421, "source": "src/lib/isMultibyte.js", "source_sha256": "bbc36495ad0111ddc440724a2a80be24032c63abbdd9282d2e3a4eddbf3b8fb9", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 257168, "source": "src/lib/isMultibyte.js", "source_sha256": "bbc36495ad0111ddc440724a2a80be24032c63abbdd9282d2e3a4eddbf3b8fb9", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["\u3072\u3089\u304c\u306a\u30fb\u30ab\u30bf\u30ab\u30ca\u3001\uff0e\u6f22\u5b57"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\u3042\u3044\u3046\u3048\u304a foobar"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["test\uff20example.com"], "fn": "default"}, "expect": {"ok": true}}
@@ -111,3 +111,4 @@
 {"call": {"args": ["\u4e2db\u4e2dbaa\u007fbb\u0080\u007f"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["H"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["a\u007f\u007fa\u007f"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isMultibyte"], "fn": "default"}, "expect": {"ok": false}}

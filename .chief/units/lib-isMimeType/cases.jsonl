@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 663619, "source": "src/lib/isMimeType.js", "source_sha256": "8e378cf26ad568f70db5b573519cd20c9ae0cd9de9b41d2d0c53ad9e79a49b6b", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 719753, "source": "src/lib/isMimeType.js", "source_sha256": "8e378cf26ad568f70db5b573519cd20c9ae0cd9de9b41d2d0c53ad9e79a49b6b", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["application/json"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["application/xhtml+xml"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["audio/mp4"], "fn": "default"}, "expect": {"ok": true}}
@@ -134,3 +134,7 @@
 {"call": {"args": ["@Bm"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["5"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["E!7kc\ud83d\ude00"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["isMimeType"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["something"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["utf-8"], "fn": "default"}, "expect": {"ok": false}}

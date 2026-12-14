@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 511497, "source": "src/lib/isFullWidth.js", "source_sha256": "54894fee468cab02ba212fc56356969d4e3bc3e17f84374e7a6854e65ffa2f9f", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 278419, "source": "src/lib/isFullWidth.js", "source_sha256": "54894fee468cab02ba212fc56356969d4e3bc3e17f84374e7a6854e65ffa2f9f", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["\u3072\u3089\u304c\u306a\u30fb\u30ab\u30bf\u30ab\u30ca\u3001\uff0e\u6f22\u5b57"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\uff13\u30fc\uff10\u3000\uff41\uff20\uff43\uff4f\uff4d"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\uff26\uff76\uff80\uff76\uff85\uff9e\uffac"], "fn": "default"}, "expect": {"ok": true}}
@@ -109,3 +109,4 @@
 {"call": {"args": ["\uff61b\uff61baa bb\uff21 "], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["H"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["a  a "], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isFullWidth"], "fn": "default"}, "expect": {"ok": false}}

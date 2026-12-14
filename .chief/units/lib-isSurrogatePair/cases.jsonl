@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 201873, "source": "src/lib/isSurrogatePair.js", "source_sha256": "994402dfa78e429f085c54b0d9a3ac324fe4d85cb63c947dbcd26b94809348e3", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 271091, "source": "src/lib/isSurrogatePair.js", "source_sha256": "994402dfa78e429f085c54b0d9a3ac324fe4d85cb63c947dbcd26b94809348e3", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["\ud842\udfb7\u91ce\ud842\udfb7"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\ud867\ude3d"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["ABC\u5343\ud856\uddc41-2-3"], "fn": "default"}, "expect": {"ok": true}}
@@ -104,3 +104,4 @@
 {"call": {"args": ["\\js,-3"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [".jG-"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["a\ud83d\ude00bb\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00ba"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["isSurrogatePair"], "fn": "default"}, "expect": {"ok": false}}

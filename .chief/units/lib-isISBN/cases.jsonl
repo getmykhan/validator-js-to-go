@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 785786, "source": "src/lib/isISBN.js", "source_sha256": "41080939f326a141520b91e57fa3f05a7d6958a3259524665c3afe2a8edba6ff", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1704527, "source": "src/lib/isISBN.js", "source_sha256": "41080939f326a141520b91e57fa3f05a7d6958a3259524665c3afe2a8edba6ff", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["3836221195", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["3-8362-2119-5", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["3 8362 2119 5", {"version": 10}], "fn": "default"}, "expect": {"ok": true}}
@@ -239,3 +239,201 @@
 {"call": {"args": ["345 08 -065", true], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["f#3mi", null], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [2, {}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [2119, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["01234567890ab", 0], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3 401 01319 X", 0], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["978-4-87311-368-5", 0], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [4, 1], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["978-3401013190", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [9784873113685, 3], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 4], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1-61729-085-8", 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3836221191", 4], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978 3 8362 2119 0", 5], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978 3 8362 2119 1", 5], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [9783401013190, 6], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3-423-21412-1", 6], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978 4 87311 368 5", 6], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3423214120, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9783401013190, 8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7269706, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9783401013190, 10], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [368, 13], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["340101319X", 13], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1617290858, 85], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0-00-726970-6", 85], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3-8362-2119-0", 85], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3836221191", 85], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 368], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3 423 21412 0", 368], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [13, 401], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [368, 423], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["978 4 87311 368 5", 423], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1319, 1319], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [21412, 1319], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, 2119], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 2119], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [978, 2119], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [21412, 2119], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3836221195, 2119], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1617290858", 2119], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-4-87311-368-5", 2119], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo", 8362], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [8, 21412], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [87311, 61729], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3-8362-2119-5", 61729], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978 3 8362 2119 1", 61729], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [2119, 87311], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3401013190, 87311], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3423214120, 87311], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3423214121, 87311], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["978 3 8362 2119 0", 87311], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978 3 8362 2119 1", 87311], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [8362, 726970], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 7269706], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [61729, 7269706], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["978-3-8362-2119-1", 7269706], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3401013190", 7269706], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-4-87311-368-5", 7269706], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783836221191", 7269706], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-401-01319-X", 1617290858], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-423-21412-1", 3401013190], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3401013190", 3401013190], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0007269706", 3423214120], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 3423214121], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(legacy syntax)", 3423214121], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-423-21412-1", 3423214121], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783836221190", 3423214121], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9784873113685", 3423214121], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, 3836221191], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1617290858, 3836221191], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0007269706", 3836221191], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3423214120", 3836221191], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783401013190", 3836221191], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [401, 3836221195], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3-401-01319-X", 3836221195], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-8362-2119-5", 3836221195], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3423214120", 3836221195], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [423, 9783401013190], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3836221191, 9783401013190], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8362, 9783836221190], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1617290858, 9783836221190], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["978 3401013190", 9783836221190], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [10, 9783836221191], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [978, 9783836221191], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3-423-21412-0", 9783836221191], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-4-87311-368-5", 9783836221191], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [4, 9784873113685], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, 9784873113685], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3423214120, 9784873113685], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9783836221191, 9784873113685], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(legacy syntax)", 9784873113685], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3423214120", 9784873113685], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783836221191", 9784873113685], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0 00 726970 6", "(legacy syntax)"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-401-01319-X", "(legacy syntax)"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [368, "0 00 726970 6"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8362, "0-00-726970-6"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3423214121, "0-00-726970-6"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "0-00-726970-6"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0007269706", "0-00-726970-6"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1-61729-085-8", "0-00-726970-6"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [8, "0007269706"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["978 4 87311 368 5", "0007269706"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [4, "01234567890ab"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [726970, "01234567890ab"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3-423-21412-1", "01234567890ab"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["foo", "01234567890ab"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3423214121, "1 61729 085-8"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9783401013190, "1 61729 085-8"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["978-3-8362-2119-1", "1 61729 085-8"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9784873113685", "1 61729 085-8"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should validate ISBNs", "1 61729 085-8"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-423-21412-0", "1-61729-085-8"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1319, "123456789a"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3423214121, "123456789a"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3836221195, "1617290858"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["978 3 8362 2119 1", "1617290858"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0007269706", "3 401 01319 X"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783836221191", "3 401 01319 X"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [85, "3 423 21412 0"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [7269706, "3 423 21412 0"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["340101319X", "3 423 21412 0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3836221195", "3 423 21412 0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978 4 87311 368 5", "3 423 21412 0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [978, "3 423 21412 1"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [87311, "3 8362 2119 5"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1617290858, "3 8362 2119 5"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["0 00 726970 6", "3 8362 2119 5"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0-00-726970-6", "3 8362 2119 5"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0007269706", "3 8362 2119 5"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [401, "3-401-01319-X"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["(legacy syntax)", "3-401-01319-X"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3 423 21412 0", "3-423-21412-1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-8362-2119-5", "3-423-21412-1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3423214120", "3-423-21412-1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["(legacy syntax)", "3-8362-2119-5"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0007269706", "3-8362-2119-5"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-401-01319-X", "3-8362-2119-5"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3 423 21412 0", "340101319X"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [978, "3423214120"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3423214120, "3423214120"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3-401-01319-X", "3423214120"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-423-21412-1", "3423214120"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783401013190", "3423214120"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [9783401013190, "3423214121"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1617290858", "3423214121"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3401013190, "3836221195"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8, "978 3 8362 2119 0"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3836221195", "978 3 8362 2119 0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [368, "978 3 8362 2119 1"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [423, "978 3 8362 2119 1"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3401013190, "978 3 8362 2119 1"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["340101319X", "978 3 8362 2119 1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [978, "978 3401013190"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["978-3-8362-2119-0", "978 3401013190"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-4-87311-368-5", "978 3401013190"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, "978 4 87311 368 5"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [10, "978 4 87311 368 5"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [13, "978 4 87311 368 5"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3836221191, "978 4 87311 368 5"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9784873113685", "978 4 87311 368 5"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [6, "978-3-8362-2119-0"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [9783836221191, "978-3-8362-2119-0"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3-8362-2119-5", "978-3-8362-2119-0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3423214121", "978-3-8362-2119-0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3401013190", "978-3-8362-2119-0"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "978-3-8362-2119-1"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3836221195, "978-3-8362-2119-1"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3-423-21412-0", "978-3401013190"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [6, "978-3836221191"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [401, "978-3836221191"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3 8362 2119 5", "978-3836221191"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["3-8362-2119-5", "978-3836221191"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "978-4-87311-368-5"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [6, "978-4-87311-368-5"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [423, "978-4-87311-368-5"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["1617290858", "978-4-87311-368-5"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [3401013190, "9783836221190"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "9783836221190"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0007269706", "9783836221190"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783836221190", "9783836221190"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [5, "9783836221191"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [978, "9783836221191"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8362, "9783836221191"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["9784873113685", "9783836221191"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [21412, "9784873113685"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3423214121, "9784873113685"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["123456789a", "9784873113685"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["340101319X", "9784873113685"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [726970, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [3836221191, "foo"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["3423214121", "foo"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["9783401013190", "foo"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [9783836221191, "isISBN"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["978-3401013190", "isISBN"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["978-3836221191", "isISBN"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1617290858, "should validate ISBNs"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "should validate ISBNs"], "fn": "default"}, "expect": {"ok": false}}

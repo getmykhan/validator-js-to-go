@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 476581, "source": "src/lib/isDataURI.js", "source_sha256": "2f76bef54dbb6c6796007359708ff0621d0c6a5685bb08802f892774644803db", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 506162, "source": "src/lib/isDataURI.js", "source_sha256": "2f76bef54dbb6c6796007359708ff0621d0c6a5685bb08802f892774644803db", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQAQMAAAAlPW0iAAAABlBMVEUAAAD///+l2Z/dAAAAM0lEQVR4nGP4/5/h/1+G/58ZDrAz3D/McH8yw83NDDeNGe4Ug9C9zwz3gVLMDA/A6P9/AFGGFyjOXZtQAAAAAElFTkSuQmCC"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAIBAMAAAA2IaO4AAAAFVBMVEXk5OTn5+ft7e319fX29vb5+fn///++GUmVAAAALUlEQVQIHWNICnYLZnALTgpmMGYIFWYIZTA2ZFAzTTFlSDFVMwVyQhmAwsYMAKDaBy0axX/iAAAAAElFTkSuQmCC"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["data:application/media_control+xml;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAIBAMAAAA2IaO4AAAAFVBMVEXk5OTn5+ft7e319fX29vb5+fn///++GUmVAAAALUlEQVQIHWNICnYLZnALTgpmMGYIFWYIZTA2ZFAzTTFlSDFVMwVyQhmAwsYMAKDaBy0axX/iAAAAAElFTkSuQmCC"], "fn": "default"}, "expect": {"ok": true}}
@@ -135,3 +135,10 @@
 {"call": {"args": ["4,-:ad=,;bb"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["H"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["da=da"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [5], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [8], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [20], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [22], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [22100], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [", "], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isDataURI"], "fn": "default"}, "expect": {"ok": false}}

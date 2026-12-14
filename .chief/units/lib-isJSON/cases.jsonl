@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 1693755, "source": "src/lib/isJSON.js", "source_sha256": "7e2540a532465c6185d9481fdcccc514bd5c3008fd3f6f7fbd830422728a6560", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/includesArray.js": "0511359ff41312fdccfeafbe3cac1541a9e52b72d8baa3b7d0a02823c3587059", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
+{"$chief": {"elapsed_ns": 1566544, "source": "src/lib/isJSON.js", "source_sha256": "7e2540a532465c6185d9481fdcccc514bd5c3008fd3f6f7fbd830422728a6560", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb", "src/lib/util/includesArray.js": "0511359ff41312fdccfeafbe3cac1541a9e52b72d8baa3b7d0a02823c3587059", "src/lib/util/merge.js": "2ab25dba80b208cd8584ba0ced8ec7fa8480f4dfb9bfb4bee18c33581b483fdf"}, "version": 1}}
 {"call": {"args": ["{ \"key\": \"value\" }"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["{}"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["{ key: \"value\" }"], "fn": "default"}, "expect": {"ok": false}}
@@ -288,3 +288,21 @@
 {"call": {"args": ["n-[0ut}:.a", [0]], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["m", {}], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [0, {"allow_primitives": false}], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [0, [0]], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [42, null], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1234, []], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [" }", {"allow_primitives": true}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"RFC8259\"", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["\"nope\"", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["'nope'", {"allow_primitives": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["0", []], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["01234", {}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1234", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["42", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["false", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isJSON", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["null", {"allow_primitives": false}], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["true", [1]], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["{ \"key\": value }", null], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["{ key: \"value\" }", []], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["{}", [0]], "fn": "default"}, "expect": {"ok": true}}

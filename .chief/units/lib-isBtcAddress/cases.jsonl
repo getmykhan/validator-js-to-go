@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 411047, "source": "src/lib/isBtcAddress.js", "source_sha256": "d7c69d4a2696842c92891dc5a8e13d7702ac5734423a588b87f493df1ae497a5", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 341627, "source": "src/lib/isBtcAddress.js", "source_sha256": "d7c69d4a2696842c92891dc5a8e13d7702ac5734423a588b87f493df1ae497a5", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["1MUz4VMYui5qY1mxUiG8BQ1Luv6tqkvaiL"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["mucFNhKMYoBQYUAEsrFVscQ1YaFQPekBpg"], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy"], "fn": "default"}, "expect": {"ok": true}}
@@ -123,3 +123,4 @@
 {"call": {"args": ["5"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["E!7kc\ud83d\ude00"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["\u0130\ud83d\ude001Oe\u0301\u00df"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["isBtcAddress"], "fn": "default"}, "expect": {"ok": false}}

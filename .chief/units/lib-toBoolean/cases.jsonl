@@ -1,4 +1,4 @@
-{"$chief": {"elapsed_ns": 540671, "source": "src/lib/toBoolean.js", "source_sha256": "e2e4797a9d60a9895ebb55ebefe37dc4a5e8ad81b58d6406c700f573791aef4b", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
+{"$chief": {"elapsed_ns": 765173, "source": "src/lib/toBoolean.js", "source_sha256": "e2e4797a9d60a9895ebb55ebefe37dc4a5e8ad81b58d6406c700f573791aef4b", "upstream": {"src/lib/util/assertString.js": "e54a2f8bfeeabf30427cad6ee5369a7786b4c3e1189bb914ae063d3ccb966bbb"}, "version": 1}}
 {"call": {"args": ["TRUE", true], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["falsE"], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": ["fal\u017fe"], "fn": "default"}, "expect": {"ok": true}}
@@ -141,3 +141,76 @@
 {"call": {"args": ["+# ", null], "fn": "default"}, "expect": {"ok": true}}
 {"call": {"args": ["\u00b2W", 1], "fn": "default"}, "expect": {"ok": false}}
 {"call": {"args": [2, "a"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, 0], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["   ", 0], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["1", 0], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["function", 0], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["should export sanitizers", 0], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["should sanitize strings", 0], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["toBoolean", 0], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["   ", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1", 1], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["function", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should export sanitizers", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should sanitize strings", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["toBoolean", 1], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [1, ""], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["   ", ""], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["function", ""], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["should export sanitizers", ""], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["should sanitize strings", ""], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["toBoolean", ""], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": [0, "   "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "   "], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "   "], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["   ", "   "], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1", "   "], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["function", "   "], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should export sanitizers", "   "], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should sanitize strings", "   "], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["toBoolean", "   "], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "1"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "1"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["   ", "1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1", "1"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["function", "1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should export sanitizers", "1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should sanitize strings", "1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["toBoolean", "1"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "function"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "function"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "function"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["   ", "function"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1", "function"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["function", "function"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should export sanitizers", "function"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should sanitize strings", "function"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["toBoolean", "function"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "should export sanitizers"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "should export sanitizers"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "should export sanitizers"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["   ", "should export sanitizers"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1", "should export sanitizers"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["function", "should export sanitizers"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should export sanitizers", "should export sanitizers"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should sanitize strings", "should export sanitizers"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["toBoolean", "should export sanitizers"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "should sanitize strings"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "should sanitize strings"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "should sanitize strings"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["   ", "should sanitize strings"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1", "should sanitize strings"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["function", "should sanitize strings"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should export sanitizers", "should sanitize strings"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should sanitize strings", "should sanitize strings"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["toBoolean", "should sanitize strings"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": [0, "toBoolean"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": [1, "toBoolean"], "fn": "default"}, "expect": {"err": "TypeError"}}
+{"call": {"args": ["", "toBoolean"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["   ", "toBoolean"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["1", "toBoolean"], "fn": "default"}, "expect": {"ok": true}}
+{"call": {"args": ["function", "toBoolean"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should export sanitizers", "toBoolean"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["should sanitize strings", "toBoolean"], "fn": "default"}, "expect": {"ok": false}}
+{"call": {"args": ["toBoolean", "toBoolean"], "fn": "default"}, "expect": {"ok": false}}
